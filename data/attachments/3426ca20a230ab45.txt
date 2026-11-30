@@ -1,0 +1,30 @@
+[2026-11-30T20:34:22.911Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-11-30T20:34:25.723Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-11-30T20:34:25.723Z] [STEP] Verifying Plan & Billing page content
+[2026-11-30T20:34:25.820Z] [SUCCESS] Plan & Billing page verified
+[2026-11-30T20:34:25.820Z] [ASSERT] "Group options" for "PW_Group_20261130_201729_w3r07380bl" lists ["Cancel & Delete Group","Downgrade to Listing"]
+[2026-11-30T20:34:25.820Z] [STEP] Opening "Group options" menu for group "PW_Group_20261130_201729_w3r07380bl"
+[2026-11-30T20:34:25.888Z] [INFO] Popover wait fell through — proceeding to item lookup
+[2026-11-30T20:34:26.532Z] [SUCCESS] CD-01 PASSED: "PW_Group_20261130_201729_w3r07380bl" Active — ready to delete
+[2026-11-30T20:34:26.532Z] [STEP] Clicking "Cancel & Delete Group" for group "PW_Group_20261130_201729_w3r07380bl"
+[2026-11-30T20:34:26.532Z] [STEP] Opening "Group options" menu for group "PW_Group_20261130_201729_w3r07380bl"
+[2026-11-30T20:34:26.592Z] [INFO] Popover wait fell through — proceeding to item lookup
+[2026-11-30T20:34:26.943Z] [ASSERT] Outer Cancel & Delete modal (2-button) is visible
+[2026-11-30T20:34:27.222Z] [SUCCESS] CD-02 PASSED: outer modal opened ([Downgrade to Listing] + [Delete Group])
+[2026-11-30T20:34:27.223Z] [STEP] Outer modal: clicking "Delete Group" to open Reason modal
+[2026-11-30T20:34:27.386Z] [ASSERT] Reason-selection modal is visible
+[2026-11-30T20:34:27.651Z] [SUCCESS] CD-03 PASSED: "Why Are You Leaving?" reason modal opened
+[2026-11-30T20:34:27.652Z] [ASSERT] "Continue to Delete" is disabled before a reason is selected
+[2026-11-30T20:34:27.679Z] [STEP] Selecting first reason checkbox to enable Continue to Delete
+[2026-11-30T20:34:27.750Z] [ASSERT] "Continue to Delete" is enabled after a reason is selected
+[2026-11-30T20:34:27.784Z] [SUCCESS] CD-04 PASSED: reason-gating verified (disabled → enabled)
+[2026-11-30T20:34:27.785Z] [STEP] Clicking "Continue to Delete" — confirming destructive delete
+[2026-11-30T20:34:27.968Z] [ASSERT] "PW_Group_20261130_201729_w3r07380bl" is deleted ("The group has been deleted." toast, or gone from Plan & Billing)
+[2026-11-30T20:34:29.354Z] [SUCCESS] "The group has been deleted." toast confirmed
+[2026-11-30T20:34:29.354Z] [SUCCESS] CD-05 PASSED: group deleted
+[2026-11-30T20:34:29.355Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-11-30T20:34:32.264Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-11-30T20:34:32.265Z] [STEP] Verifying Plan & Billing page content
+[2026-11-30T20:34:32.356Z] [SUCCESS] Plan & Billing page verified
+[2026-11-30T20:34:32.526Z] [INFO] Group cards on Plan & Billing: ["PW_Group_20261130_201709_w3r02213r3","PW_Group_20261130_201653_w3r01768bu"]
+[2026-11-30T20:34:32.533Z] [SUCCESS] CD-06 PASSED: "PW_Group_20261130_201729_w3r07380bl" deleted — removed from the active list

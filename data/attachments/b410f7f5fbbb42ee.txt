@@ -1,0 +1,10 @@
+[2026-11-30T20:31:12.092Z] [STEP] Clicking Unregister on feed card: PW_Session_20261130_202455_w0r00979c9
+[2026-11-30T20:31:14.000Z] [ASSERT] Verifying unregister confirmation for: PW_Session_20261130_202455_w0r00979c9
+[2026-11-30T20:31:14.070Z] [STEP] Confirming unregister ("Yes, cancel")
+[2026-11-30T20:31:16.140Z] [ASSERT] Verifying toast message matching: no longer registered for this session
+[2026-11-30T20:31:16.148Z] [ASSERT] Verifying "PW_Session_20261130_202455_w0r00979c9" feed card shows "Register for session"
+[2026-11-30T20:31:16.182Z] [SUCCESS] Feed card shows "Register for session"
+[2026-11-30T20:31:16.183Z] [STEP] Opening session details from feed: PW_Session_20261130_202455_w0r00979c9
+[2026-11-30T20:31:19.131Z] [STEP] Opening My Sessions ?tab=registered&status=upcoming
+[2026-11-30T20:31:23.487Z] [ASSERT] Verifying "PW_Session_20261130_202455_w0r00979c9" is not in My Sessions
+[2026-11-30T20:31:23.660Z] [SUCCESS] Not listed
