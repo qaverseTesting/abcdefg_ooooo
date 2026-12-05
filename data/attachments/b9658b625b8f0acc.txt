@@ -1,0 +1,45 @@
+[2026-12-05T16:22:58.763Z] [INFO] [SETUP] Registering fresh member: pw_auto_mh_05162258repa@mentalhappy.com
+[2026-12-05T16:22:58.764Z] [STEP] Submitting member registration form for: pw_auto_mh_05162258repa@mentalhappy.com
+[2026-12-05T16:22:58.765Z] [STEP] Navigating to Registration Page
+[2026-12-05T16:22:59.980Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:00.251Z] [SUCCESS] Registration Page loaded
+[2026-12-05T16:23:00.252Z] [STEP] Filling registration form for: pw_auto_mh_05162258repa@mentalhappy.com
+[2026-12-05T16:23:02.242Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:02.279Z] [STEP] Submitting registration form
+[2026-12-05T16:23:02.979Z] [SUCCESS] Registration form submitted
+[2026-12-05T16:23:02.980Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-05T16:23:05.715Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-05T16:23:05.715Z] [SUCCESS] Registration form submitted, OTP page reached
+[2026-12-05T16:23:05.715Z] [STEP] Verifying email for: pw_auto_mh_05162258repa@mentalhappy.com
+[2026-12-05T16:23:05.715Z] [INFO] [OTP] Bypass active for pw_auto_mh_05162258repa@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-05T16:23:05.736Z] [STEP] Entering OTP: 456321
+[2026-12-05T16:23:05.736Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:06.157Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:06.580Z] [SUCCESS] OTP entered
+[2026-12-05T16:23:06.580Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-05T16:23:06.592Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-05T16:23:08.409Z] [SUCCESS] Email verification (OTP) successful
+[2026-12-05T16:23:08.409Z] [STEP] Selecting Member role on Welcome page
+[2026-12-05T16:23:08.410Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-05T16:23:08.414Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:08.671Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-05T16:23:08.671Z] [STEP] Selecting path: Explore Support Groups
+[2026-12-05T16:23:08.671Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:09.351Z] [INFO] Clicked Explore support groups
+[2026-12-05T16:23:09.375Z] [SUCCESS] Explore Support Groups path selected
+[2026-12-05T16:23:09.375Z] [STEP] Clicking Welcome Continue button
+[2026-12-05T16:23:09.375Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:09.605Z] [SUCCESS] Welcome Continue clicked
+[2026-12-05T16:23:09.605Z] [SUCCESS] Role selection completed
+[2026-12-05T16:23:09.605Z] [STEP] Completing Member onboarding via SKIP path
+[2026-12-05T16:23:09.631Z] [STEP] Completing Member onboarding via SKIP
+[2026-12-05T16:23:09.631Z] [STEP] Clicking Onboarding Skip button
+[2026-12-05T16:23:09.631Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-05T16:23:11.400Z] [SUCCESS] Redirected to Dashboard via Skip
+[2026-12-05T16:23:11.400Z] [SUCCESS] Member onboarding (Skip) completed
+[2026-12-05T16:23:11.400Z] [SUCCESS] [SETUP] Fresh member ready — entering group join flow
+[2026-12-05T16:23:13.147Z] [SUCCESS] Login successful and dashboard loaded
+[2026-12-05T16:23:13.147Z] [STEP] Clicking on Find a support group
+[2026-12-05T16:23:14.646Z] [STEP] Verifying Explore landing view (category shelves)
+[2026-12-05T16:23:16.138Z] [SUCCESS] Explore landing view verified
+[2026-12-05T16:23:16.139Z] [SUCCESS] Landed on Explore Groups page
