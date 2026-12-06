@@ -1,0 +1,39 @@
+[2026-12-06T16:39:13.526Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-06T16:39:16.363Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-06T16:39:20.536Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-06T16:39:20.536Z] [STEP] Verifying Plan & Billing page content
+[2026-12-06T16:39:21.048Z] [SUCCESS] Plan & Billing page verified
+[2026-12-06T16:39:21.184Z] [INFO] Group cards on Plan & Billing: ["PW_Group_20261206_162617_w5r0869y2t"]
+[2026-12-06T16:39:21.184Z] [INFO] [LIFECYCLE] Active Plan + 1 group starting state — group "PW_Group_20261206_162617_w5r0869y2t"
+[2026-12-06T16:39:22.242Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-06T16:39:26.944Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-06T16:39:26.944Z] [STEP] Verifying Plan & Billing page content
+[2026-12-06T16:39:27.243Z] [SUCCESS] Plan & Billing page verified
+[2026-12-06T16:39:27.243Z] [STEP] Verifying subscription with price $19 is visible
+[2026-12-06T16:39:27.265Z] [SUCCESS] Subscription details verified
+[2026-12-06T16:39:27.311Z] [INFO] Next billing date: January 6, 2027
+[2026-12-06T16:39:27.312Z] [ASSERT] "PW_Group_20261206_162617_w5r0869y2t" reads "Active" on Plan & Billing
+[2026-12-06T16:39:27.322Z] [SUCCESS] DL-01 PASSED: $19 Active Plan, next billing January 6, 2027, "PW_Group_20261206_162617_w5r0869y2t" Active
+[2026-12-06T16:39:27.322Z] [ASSERT] "Subscription options" lists ["Cancel Subscription"]
+[2026-12-06T16:39:28.024Z] [ASSERT] "Group options" for "PW_Group_20261206_162617_w5r0869y2t" lists ["Cancel & Delete Group","Downgrade to Listing"]
+[2026-12-06T16:39:28.024Z] [STEP] Opening "Group options" menu for group "PW_Group_20261206_162617_w5r0869y2t"
+[2026-12-06T16:39:28.589Z] [SUCCESS] DL-02 PASSED: plan and group menus verified
+[2026-12-06T16:39:28.590Z] [STEP] Clicking "Downgrade to Listing" for group "PW_Group_20261206_162617_w5r0869y2t"
+[2026-12-06T16:39:28.590Z] [STEP] Opening "Group options" menu for group "PW_Group_20261206_162617_w5r0869y2t"
+[2026-12-06T16:39:29.003Z] [ASSERT] Move Group to Listing modal is visible
+[2026-12-06T16:39:29.153Z] [ASSERT] Move-to-Listing modal names the group "PW_Group_20261206_162617_w5r0869y2t"
+[2026-12-06T16:39:29.226Z] [SUCCESS] DL-03 PASSED: Move to Listing modal opened for the group
+[2026-12-06T16:39:29.227Z] [ASSERT] Move-to-Listing warning bullets are visible
+[2026-12-06T16:39:29.284Z] [SUCCESS] DL-04 PASSED: Modal warning bullets verified
+[2026-12-06T16:39:29.284Z] [STEP] Clicking "Downgrade to Listing" — confirming downgrade
+[2026-12-06T16:39:29.409Z] [ASSERT] Toast "The group is now a listing group. Your plan ends on January 6, 2027 unless you make a group active." is visible
+[2026-12-06T16:39:30.817Z] [SUCCESS] DL-05 PASSED: group moved; plan set to end
+[2026-12-06T16:39:30.817Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-06T16:39:33.541Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-06T16:39:33.541Z] [STEP] Verifying Plan & Billing page content
+[2026-12-06T16:39:33.630Z] [SUCCESS] Plan & Billing page verified
+[2026-12-06T16:39:33.630Z] [STEP] Verifying subscription with price $19 is visible
+[2026-12-06T16:39:33.641Z] [SUCCESS] Subscription details verified
+[2026-12-06T16:39:33.641Z] [ASSERT] Plan card reads "Your plan ends on January 6, 2027 because no group is active. Make a group active before then to keep it."
+[2026-12-06T16:39:33.666Z] [ASSERT] "Subscription options" lists ["Keep My Plan"]
+[2026-12-06T16:39:34.295Z] [SUCCESS] DL-06 PASSED: plan runs to the period end, then ends
