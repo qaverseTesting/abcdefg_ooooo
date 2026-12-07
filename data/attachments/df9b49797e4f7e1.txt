@@ -1,0 +1,291 @@
+[2026-12-07T12:06:14.231Z] [STEP] [SETUP] Leader: register and pay for the Multi-Group plan
+[2026-12-07T12:06:14.231Z] [STEP] Registering new leader with email: pw_auto_mh_0712061434ui@mentalhappy.com
+[2026-12-07T12:06:14.240Z] [STEP] Navigating to Registration Page
+[2026-12-07T12:06:18.213Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:19.504Z] [SUCCESS] Registration Page loaded
+[2026-12-07T12:06:19.505Z] [STEP] Filling registration form for: pw_auto_mh_0712061434ui@mentalhappy.com
+[2026-12-07T12:06:22.367Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:22.412Z] [STEP] Submitting registration form
+[2026-12-07T12:06:23.327Z] [SUCCESS] Registration form submitted
+[2026-12-07T12:06:23.328Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-07T12:06:27.826Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-07T12:06:27.827Z] [INFO] [OTP] Bypass active for pw_auto_mh_0712061434ui@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-07T12:06:27.873Z] [STEP] Entering OTP: 456321
+[2026-12-07T12:06:27.873Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:28.799Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:29.617Z] [SUCCESS] OTP entered
+[2026-12-07T12:06:29.617Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-07T12:06:29.637Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-07T12:06:32.031Z] [SUCCESS] Leader registration and OTP verification completed
+[2026-12-07T12:06:32.031Z] [STEP] Selecting Leader role on Welcome page
+[2026-12-07T12:06:32.037Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-07T12:06:32.037Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:32.173Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-07T12:06:32.173Z] [STEP] Selecting path: Continue as a Group Leader
+[2026-12-07T12:06:32.173Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:32.903Z] [INFO] Clicked Continue as a Group Leader
+[2026-12-07T12:06:32.965Z] [SUCCESS] Group Leader path selected
+[2026-12-07T12:06:32.965Z] [STEP] Clicking Welcome Continue button
+[2026-12-07T12:06:32.965Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:33.397Z] [SUCCESS] Welcome Continue clicked
+[2026-12-07T12:06:33.397Z] [SUCCESS] Leader role selection completed
+[2026-12-07T12:06:33.397Z] [STEP] Completing Leader onboarding via SKIP path
+[2026-12-07T12:06:33.397Z] [STEP] Completing Leader onboarding via SKIP (Deep Check Flow)
+[2026-12-07T12:06:33.489Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:33.537Z] [INFO] Checking for Screen 2 (Survey) Skip option...
+[2026-12-07T12:06:33.600Z] [STEP] Clicking Onboarding Skip button
+[2026-12-07T12:06:33.600Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:06:38.132Z] [SUCCESS] Onboarding cleared successfully
+[2026-12-07T12:06:38.132Z] [SUCCESS] Leader onboarding (Skip) completed
+[2026-12-07T12:06:38.132Z] [STEP] Selecting Multi-Group Plan ($49)
+[2026-12-07T12:06:39.982Z] [STEP] Verifying Hosting Plan page content
+[2026-12-07T12:06:44.255Z] [SUCCESS] Hosting Plan page verification successful
+[2026-12-07T12:06:44.255Z] [STEP] Selecting Multi-Group Plan
+[2026-12-07T12:06:44.457Z] [STEP] Verifying the plan selection landed on the checkout
+[2026-12-07T12:06:44.730Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-07T12:06:44.931Z] [SUCCESS] Checkout page reached
+[2026-12-07T12:06:44.931Z] [SUCCESS] Multi-Group plan selected, landed on the checkout
+[2026-12-07T12:06:44.931Z] [STEP] Completing Stripe Payment
+[2026-12-07T12:06:44.932Z] [STEP] Verifying Stripe form visibility
+[2026-12-07T12:06:59.191Z] [SUCCESS] Stripe form verified — ready after 14.3s
+[2026-12-07T12:06:59.191Z] [STEP] Filling Stripe payment details
+[2026-12-07T12:06:59.462Z] [STEP] Selecting country: US
+[2026-12-07T12:06:59.583Z] [SUCCESS] Country settled on US
+[2026-12-07T12:07:05.103Z] [SUCCESS] Stripe payment details filled
+[2026-12-07T12:07:05.110Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-07T12:07:08.938Z] [SUCCESS] Payment submitted
+[2026-12-07T12:07:08.944Z] [INFO] [PAYMENT] Stripe: succeeded, 4900 usd cents, 1 confirm request(s)
+[2026-12-07T12:07:08.944Z] [SUCCESS] Stripe payment submitted
+[2026-12-07T12:07:08.945Z] [STEP] Verifying Payment Success (Redirect or Popup)
+[2026-12-07T12:07:11.221Z] [INFO] Payment landing state: popup — https://staging.mentalhappy.com/welcome/hosting-payment?plan=MULTI_GROUP&period=monthly&returnTo=%2Fgroups
+[2026-12-07T12:07:11.221Z] [STEP] Verifying Payment Success popup visibility
+[2026-12-07T12:07:11.421Z] [SUCCESS] Payment Success popup verified
+[2026-12-07T12:07:11.421Z] [STEP] Clicking "Do this later"
+[2026-12-07T12:07:14.913Z] [SUCCESS] Success popup dismissed via Do this later
+[2026-12-07T12:07:14.921Z] [SUCCESS] Subscription completed and reached target page.
+[2026-12-07T12:07:14.921Z] [STEP] [SETUP] Leader: other group + one session
+[2026-12-07T12:07:14.922Z] [STEP] Creating group: PW_Group_20261207_120612_w0r079426t
+[2026-12-07T12:07:14.925Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-07T12:07:18.206Z] [ASSERT] Create Group page is loaded
+[2026-12-07T12:07:18.206Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:07:21.396Z] [STEP] Filling Group Name
+[2026-12-07T12:07:21.899Z] [STEP] Filling Group Description
+[2026-12-07T12:07:23.932Z] [STEP] Uploading Cover Image
+[2026-12-07T12:07:24.052Z] [SUCCESS] Cover image uploaded
+[2026-12-07T12:07:24.052Z] [STEP] Choosing the main topic (first option)
+[2026-12-07T12:07:24.469Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-07T12:07:24.934Z] [SUCCESS] Main topic and tag chosen
+[2026-12-07T12:07:24.934Z] [STEP] Clicking Continue
+[2026-12-07T12:07:25.217Z] [INFO] Professional Background tab detected — completing required fields
+[2026-12-07T12:07:25.220Z] [STEP] Filling Professional Background tab
+[2026-12-07T12:07:25.221Z] [STEP] Uploading Profile Photo
+[2026-12-07T12:07:25.322Z] [SUCCESS] Profile photo uploaded
+[2026-12-07T12:07:25.322Z] [STEP] Selecting Professional Role
+[2026-12-07T12:07:25.598Z] [SUCCESS] Professional Role selected
+[2026-12-07T12:07:25.598Z] [STEP] Filling Professional Bio
+[2026-12-07T12:07:26.851Z] [SUCCESS] Professional Bio filled
+[2026-12-07T12:07:26.852Z] [STEP] Clicking Continue
+[2026-12-07T12:07:27.021Z] [INFO] Pricing Model tab detected — selecting "Free"
+[2026-12-07T12:07:27.021Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-07T12:07:27.167Z] [SUCCESS] Free pricing model selected
+[2026-12-07T12:07:27.167Z] [STEP] Clicking Continue
+[2026-12-07T12:07:27.415Z] [STEP] Clicking Launch Group
+[2026-12-07T12:07:27.644Z] [SUCCESS] Group creation flow completed for: PW_Group_20261207_120612_w0r079426t
+[2026-12-07T12:07:27.645Z] [STEP] Navigating to Sessions from Group Details
+[2026-12-07T12:07:27.645Z] [STEP] Navigating to Sessions tab
+[2026-12-07T12:07:34.756Z] [SUCCESS] Sessions tab active
+[2026-12-07T12:07:34.766Z] [STEP] Starting Session Creation flow for: PW_Session_20261207_120612_w0r0794emh
+[2026-12-07T12:07:34.766Z] [STEP] Opening Schedule Session modal
+[2026-12-07T12:07:36.193Z] [STEP] Waiting for Create Session modal
+[2026-12-07T12:07:37.068Z] [SUCCESS] Create Session modal visible
+[2026-12-07T12:07:37.068Z] [STEP] Filling Create Session form
+[2026-12-07T12:07:37.068Z] [STEP] Setting session date to next day
+[2026-12-07T12:07:39.732Z] [INFO] Session date set to 08 December, 2026
+[2026-12-07T12:07:39.733Z] [STEP] Ensuring timezone is selected
+[2026-12-07T12:07:40.152Z] [INFO] Searching for timezone "Pacific"
+[2026-12-07T12:07:40.793Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-07T12:07:40.793Z] [STEP] Setting session time
+[2026-12-07T12:07:42.861Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-07T12:07:42.961Z] [INFO] Filling description editor
+[2026-12-07T12:07:45.061Z] [STEP] Setting session visibility: Private
+[2026-12-07T12:07:45.473Z] [STEP] Setting session price: Free
+[2026-12-07T12:07:45.706Z] [SUCCESS] Form filling completed
+[2026-12-07T12:07:45.706Z] [STEP] Submitting session
+[2026-12-07T12:07:46.196Z] [STEP] Verifying session creation (modal closed)
+[2026-12-07T12:07:48.238Z] [SUCCESS] Session "PW_Session_20261207_120612_w0r0794emh" submitted.
+[2026-12-07T12:07:48.238Z] [STEP] [SETUP] Leader: main group + tomorrow's session
+[2026-12-07T12:07:48.238Z] [STEP] Creating group: PW_Group_20261207_120612_w0r079435m
+[2026-12-07T12:07:48.241Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-07T12:07:53.033Z] [ASSERT] Create Group page is loaded
+[2026-12-07T12:07:53.033Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:07:54.844Z] [STEP] Filling Group Name
+[2026-12-07T12:07:55.237Z] [STEP] Filling Group Description
+[2026-12-07T12:07:56.583Z] [STEP] Uploading Cover Image
+[2026-12-07T12:07:56.731Z] [SUCCESS] Cover image uploaded
+[2026-12-07T12:07:56.731Z] [STEP] Choosing the main topic (first option)
+[2026-12-07T12:07:57.341Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-07T12:07:58.412Z] [SUCCESS] Main topic and tag chosen
+[2026-12-07T12:07:58.413Z] [STEP] Clicking Continue
+[2026-12-07T12:08:03.791Z] [INFO] Professional Background tab not present
+[2026-12-07T12:08:03.802Z] [INFO] Pricing Model tab detected — selecting "Free"
+[2026-12-07T12:08:03.802Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-07T12:08:03.855Z] [SUCCESS] Free pricing model selected
+[2026-12-07T12:08:03.855Z] [STEP] Clicking Continue
+[2026-12-07T12:08:04.242Z] [STEP] Clicking Launch Group
+[2026-12-07T12:08:04.610Z] [SUCCESS] Group creation flow completed for: PW_Group_20261207_120612_w0r079435m
+[2026-12-07T12:08:04.610Z] [STEP] Navigating to Sessions from Group Details
+[2026-12-07T12:08:04.610Z] [STEP] Navigating to Sessions tab
+[2026-12-07T12:08:12.874Z] [SUCCESS] Sessions tab active
+[2026-12-07T12:08:12.874Z] [INFO] Group slug resolved from URL: pw_group_20261207_120612_w0r079435m
+[2026-12-07T12:08:12.875Z] [STEP] Starting Session Creation flow for: PW_Session_20261207_120612_w0r0794u4m
+[2026-12-07T12:08:12.875Z] [STEP] Opening Schedule Session modal
+[2026-12-07T12:08:14.492Z] [STEP] Waiting for Create Session modal
+[2026-12-07T12:08:15.048Z] [SUCCESS] Create Session modal visible
+[2026-12-07T12:08:15.048Z] [STEP] Filling Create Session form
+[2026-12-07T12:08:15.048Z] [STEP] Setting session date to next day
+[2026-12-07T12:08:17.782Z] [INFO] Session date set to 08 December, 2026
+[2026-12-07T12:08:17.783Z] [STEP] Ensuring timezone is selected
+[2026-12-07T12:08:18.666Z] [INFO] Searching for timezone "Pacific"
+[2026-12-07T12:08:19.810Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-07T12:08:19.810Z] [STEP] Setting session time
+[2026-12-07T12:08:22.575Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-07T12:08:22.655Z] [INFO] Filling description editor
+[2026-12-07T12:08:24.555Z] [STEP] Setting session visibility: Private
+[2026-12-07T12:08:24.785Z] [STEP] Setting session price: Free
+[2026-12-07T12:08:25.106Z] [SUCCESS] Form filling completed
+[2026-12-07T12:08:25.106Z] [STEP] Submitting session
+[2026-12-07T12:08:25.654Z] [STEP] Verifying session creation (modal closed)
+[2026-12-07T12:08:27.726Z] [SUCCESS] Session "PW_Session_20261207_120612_w0r0794u4m" submitted.
+[2026-12-07T12:08:28.118Z] [STEP] [SETUP] Fresh member: register; join the other group and register for its session
+[2026-12-07T12:08:28.129Z] [STEP] Submitting member registration form for: pw_auto_mh_07120828am2x@mentalhappy.com
+[2026-12-07T12:08:28.131Z] [STEP] Navigating to Registration Page
+[2026-12-07T12:08:31.017Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:31.693Z] [SUCCESS] Registration Page loaded
+[2026-12-07T12:08:31.693Z] [STEP] Filling registration form for: pw_auto_mh_07120828am2x@mentalhappy.com
+[2026-12-07T12:08:36.049Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:36.086Z] [STEP] Submitting registration form
+[2026-12-07T12:08:36.704Z] [SUCCESS] Registration form submitted
+[2026-12-07T12:08:36.704Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-07T12:08:41.357Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-07T12:08:41.357Z] [SUCCESS] Registration form submitted, OTP page reached
+[2026-12-07T12:08:41.357Z] [STEP] Verifying email for: pw_auto_mh_07120828am2x@mentalhappy.com
+[2026-12-07T12:08:41.358Z] [INFO] [OTP] Bypass active for pw_auto_mh_07120828am2x@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-07T12:08:41.378Z] [STEP] Entering OTP: 456321
+[2026-12-07T12:08:41.378Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:42.404Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:43.283Z] [SUCCESS] OTP entered
+[2026-12-07T12:08:43.283Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-07T12:08:43.289Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-07T12:08:45.286Z] [SUCCESS] Email verification (OTP) successful
+[2026-12-07T12:08:45.287Z] [STEP] Selecting Member role on Welcome page
+[2026-12-07T12:08:45.287Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-07T12:08:45.287Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:45.389Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-07T12:08:45.389Z] [STEP] Selecting path: Explore Support Groups
+[2026-12-07T12:08:45.389Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:45.913Z] [INFO] Clicked Explore support groups
+[2026-12-07T12:08:45.937Z] [SUCCESS] Explore Support Groups path selected
+[2026-12-07T12:08:45.937Z] [STEP] Clicking Welcome Continue button
+[2026-12-07T12:08:45.937Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:46.566Z] [SUCCESS] Welcome Continue clicked
+[2026-12-07T12:08:46.566Z] [SUCCESS] Role selection completed
+[2026-12-07T12:08:46.566Z] [STEP] Completing Member onboarding via SKIP path
+[2026-12-07T12:08:46.604Z] [STEP] Completing Member onboarding via SKIP
+[2026-12-07T12:08:46.604Z] [STEP] Clicking Onboarding Skip button
+[2026-12-07T12:08:46.604Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-07T12:08:49.625Z] [SUCCESS] Redirected to Dashboard via Skip
+[2026-12-07T12:08:49.633Z] [SUCCESS] Member onboarding (Skip) completed
+[2026-12-07T12:08:49.633Z] [STEP] Searching for "PW_Group_20261207_120612_w0r079426t" — up to 5 attempts (fresh groups index slowly)
+[2026-12-07T12:08:49.634Z] [STEP] Searching for group: PW_Group_20261207_120612_w0r079426t
+[2026-12-07T12:08:55.413Z] [INFO] Search "PW_Group_20261207_120612_w0r079426t" settled: explore-grid data-state="ready"
+[2026-12-07T12:08:55.490Z] [SUCCESS] Group "PW_Group_20261207_120612_w0r079426t" found in Explore search (attempt 1/5)
+[2026-12-07T12:08:55.490Z] [STEP] Opening the group and joining via the side panel
+[2026-12-07T12:08:55.490Z] [STEP] Clicking join and waiting for payment redirect
+[2026-12-07T12:08:55.528Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261207_120612_w0r079426t
+[2026-12-07T12:08:55.528Z] [STEP] Clicking group card: PW_Group_20261207_120612_w0r079426t
+[2026-12-07T12:08:56.704Z] [SUCCESS] Group card clicked: PW_Group_20261207_120612_w0r079426t
+[2026-12-07T12:08:57.699Z] [SUCCESS] Redirected to payment page
+[2026-12-07T12:08:57.699Z] [STEP] Completing Stripe Payment
+[2026-12-07T12:08:57.700Z] [STEP] Verifying Stripe form visibility
+[2026-12-07T12:09:09.737Z] [SUCCESS] Stripe form verified — ready after 12.0s
+[2026-12-07T12:09:09.737Z] [STEP] Filling Stripe payment details
+[2026-12-07T12:09:09.935Z] [STEP] Selecting country: US
+[2026-12-07T12:09:10.116Z] [SUCCESS] Country settled on US
+[2026-12-07T12:09:14.508Z] [SUCCESS] Stripe payment details filled
+[2026-12-07T12:09:14.511Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-07T12:09:19.352Z] [SUCCESS] Payment submitted
+[2026-12-07T12:09:19.362Z] [INFO] [PAYMENT] Stripe: succeeded, 300 usd cents, 1 confirm request(s)
+[2026-12-07T12:09:19.362Z] [SUCCESS] Stripe payment submitted
+[2026-12-07T12:09:19.363Z] [STEP] Waiting for group page to load after payment redirect
+[2026-12-07T12:09:19.366Z] [SUCCESS] Group page loaded
+[2026-12-07T12:09:19.373Z] [STEP] Checking for post-join success modal
+[2026-12-07T12:09:20.019Z] [SUCCESS] Success modal handled
+[2026-12-07T12:09:20.019Z] [STEP] Clicking Conversations tab
+[2026-12-07T12:09:20.541Z] [SUCCESS] Conversations tab already active
+[2026-12-07T12:09:25.863Z] [STEP] Registering for session: PW_Session_20261207_120612_w0r0794emh
+[2026-12-07T12:09:26.272Z] [SUCCESS] Register for session clicked
+[2026-12-07T12:09:26.272Z] [ASSERT] Verifying session registration confirmed: PW_Session_20261207_120612_w0r0794emh
+[2026-12-07T12:09:27.162Z] [SUCCESS] Session registration confirmed — card now offers Unregister
+[2026-12-07T12:09:27.162Z] [STEP] [SETUP] Fresh member: join the main group
+[2026-12-07T12:09:27.162Z] [STEP] Searching for "PW_Group_20261207_120612_w0r079435m" — up to 5 attempts (fresh groups index slowly)
+[2026-12-07T12:09:27.163Z] [STEP] Searching for group: PW_Group_20261207_120612_w0r079435m
+[2026-12-07T12:09:47.199Z] [STEP] Opening dashboard
+[2026-12-07T12:09:49.877Z] [STEP] Searching for group: PW_Group_20261207_120612_w0r079435m
+[2026-12-07T12:09:55.740Z] [INFO] Search "PW_Group_20261207_120612_w0r079435m" settled: explore-grid data-state="ready"
+[2026-12-07T12:09:55.907Z] [SUCCESS] Group "PW_Group_20261207_120612_w0r079435m" found in Explore search (attempt 2/5)
+[2026-12-07T12:09:55.908Z] [STEP] Opening the group and joining via the side panel
+[2026-12-07T12:09:55.908Z] [STEP] Clicking join and waiting for payment redirect
+[2026-12-07T12:09:56.138Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261207_120612_w0r079435m
+[2026-12-07T12:09:56.138Z] [STEP] Clicking group card: PW_Group_20261207_120612_w0r079435m
+[2026-12-07T12:09:57.181Z] [SUCCESS] Group card clicked: PW_Group_20261207_120612_w0r079435m
+[2026-12-07T12:09:58.235Z] [SUCCESS] Redirected to payment page
+[2026-12-07T12:09:58.235Z] [STEP] Completing Stripe Payment
+[2026-12-07T12:09:58.235Z] [STEP] Verifying Stripe form visibility
+[2026-12-07T12:10:11.367Z] [SUCCESS] Stripe form verified — ready after 13.1s
+[2026-12-07T12:10:11.368Z] [STEP] Filling Stripe payment details
+[2026-12-07T12:10:11.571Z] [STEP] Selecting country: US
+[2026-12-07T12:10:11.685Z] [SUCCESS] Country settled on US
+[2026-12-07T12:10:15.920Z] [SUCCESS] Stripe payment details filled
+[2026-12-07T12:10:15.921Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-07T12:10:20.178Z] [SUCCESS] Payment submitted
+[2026-12-07T12:10:20.183Z] [INFO] [PAYMENT] Stripe: succeeded, 300 usd cents, 1 confirm request(s)
+[2026-12-07T12:10:20.183Z] [SUCCESS] Stripe payment submitted
+[2026-12-07T12:10:20.183Z] [STEP] Waiting for group page to load after payment redirect
+[2026-12-07T12:10:20.186Z] [SUCCESS] Group page loaded
+[2026-12-07T12:10:20.186Z] [STEP] Checking for post-join success modal
+[2026-12-07T12:10:20.460Z] [SUCCESS] Success modal handled
+[2026-12-07T12:10:20.461Z] [STEP] Opening My Sessions ?tab=registered
+[2026-12-07T12:10:23.054Z] [STEP] [SETUP] Leader: starting-soon session
+[2026-12-07T12:10:23.054Z] [STEP] Opening group room "pw_group_20261207_120612_w0r079435m" on tab=sessions
+[2026-12-07T12:10:24.150Z] [SUCCESS] Group room open on tab=sessions
+[2026-12-07T12:10:24.150Z] [STEP] Waiting for session list to settle
+[2026-12-07T12:10:27.201Z] [SUCCESS] Session list settled — 1 session(s)
+[2026-12-07T12:10:27.204Z] [STEP] Creating starting-soon session: PW_Session_20261207_120612_w0r07947m3
+[2026-12-07T12:10:27.204Z] [STEP] Opening Schedule Session modal
+[2026-12-07T12:10:28.558Z] [STEP] Waiting for Create Session modal
+[2026-12-07T12:10:28.840Z] [SUCCESS] Create Session modal visible
+[2026-12-07T12:10:28.841Z] [STEP] Filling Create Session form
+[2026-12-07T12:10:28.841Z] [STEP] Setting session date to next day
+[2026-12-07T12:10:31.633Z] [INFO] Session date set to 08 December, 2026
+[2026-12-07T12:10:31.633Z] [STEP] Selecting a timezone on the browser's offset
+[2026-12-07T12:10:34.231Z] [INFO] Timezone Africa/Abidjan (browser: UTC)
+[2026-12-07T12:10:34.231Z] [STEP] Setting session time
+[2026-12-07T12:10:37.244Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-07T12:10:37.396Z] [INFO] Filling description editor
+[2026-12-07T12:10:39.226Z] [STEP] Setting session visibility: Private
+[2026-12-07T12:10:39.409Z] [STEP] Setting session price: Free
+[2026-12-07T12:10:39.696Z] [SUCCESS] Form filling completed
+[2026-12-07T12:10:43.545Z] [INFO] Session set to 07 December, 2026 12:17 PM–12:47 PM Africa/Abidjan (starts in 377s)
+[2026-12-07T12:10:43.546Z] [STEP] Submitting session
+[2026-12-07T12:10:43.897Z] [STEP] Verifying session creation (modal closed)
+[2026-12-07T12:10:45.985Z] [SUCCESS] Session "PW_Session_20261207_120612_w0r07947m3" submitted.
+[2026-12-07T12:10:45.994Z] [SUCCESS] [SETUP] Ready — PW_Group_20261207_120612_w0r079435m; live session starts in 375s
+[2026-12-07T12:11:00.674Z] [STEP] Opening group room "pw_group_20261207_120612_w0r079435m" on tab=conversations
+[2026-12-07T12:11:01.884Z] [SUCCESS] Group room open on tab=conversations
+[2026-12-07T12:11:06.855Z] [ASSERT] Verifying "PW_Session_20261207_120612_w0r0794u4m" feed card shows "Register for session"
+[2026-12-07T12:11:07.019Z] [SUCCESS] Feed card shows "Register for session"
+[2026-12-07T12:11:07.019Z] [STEP] Registering for session: PW_Session_20261207_120612_w0r0794u4m
+[2026-12-07T12:11:07.283Z] [SUCCESS] Register for session clicked
+[2026-12-07T12:11:07.283Z] [ASSERT] Verifying toast message matching: successfully registered to the session
+[2026-12-07T12:11:08.340Z] [ASSERT] Verifying session registration confirmed: PW_Session_20261207_120612_w0r0794u4m
+[2026-12-07T12:11:08.408Z] [SUCCESS] Session registration confirmed — card now offers Unregister
