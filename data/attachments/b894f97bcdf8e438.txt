@@ -1,0 +1,20 @@
+[2026-12-07T21:13:06.342Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-07T21:13:11.499Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-07T21:13:11.499Z] [STEP] Verifying Plan & Billing page content
+[2026-12-07T21:13:12.248Z] [SUCCESS] Plan & Billing page verified
+[2026-12-07T21:13:12.248Z] [STEP] "Subscription options" → "Keep My Plan"
+[2026-12-07T21:13:14.006Z] [SUCCESS] K-01 PASSED: plan kept
+[2026-12-07T21:13:14.009Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-07T21:13:18.534Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-07T21:13:18.534Z] [STEP] Verifying Plan & Billing page content
+[2026-12-07T21:13:19.336Z] [SUCCESS] Plan & Billing page verified
+[2026-12-07T21:13:19.541Z] [INFO] Next billing date: January 7, 2027
+[2026-12-07T21:13:19.546Z] [ASSERT] "Subscription options" lists ["Cancel Subscription"]
+[2026-12-07T21:13:20.449Z] [SUCCESS] K-02 PASSED: no change scheduled any more
+[2026-12-07T21:13:20.450Z] [STEP] Navigating to Hosting Plan Page
+[2026-12-07T21:13:23.208Z] [SUCCESS] Hosting Plan Page loaded
+[2026-12-07T21:13:23.208Z] [STEP] Verifying current plan card shows "Current Plan" (disabled state)
+[2026-12-07T21:13:23.482Z] [SUCCESS] "Current Plan" label verified
+[2026-12-07T21:13:23.482Z] [STEP] Verifying Downgrade CTA is visible on Free plan card
+[2026-12-07T21:13:23.984Z] [SUCCESS] Downgrade CTA verified visible
+[2026-12-07T21:13:23.984Z] [SUCCESS] K-03 PASSED: Active Plan unchanged
