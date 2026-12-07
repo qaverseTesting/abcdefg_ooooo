@@ -1,0 +1,29 @@
+[2026-12-07T13:11:00.599Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-07T13:11:04.985Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-07T13:11:04.985Z] [STEP] Verifying Plan & Billing page content
+[2026-12-07T13:11:05.386Z] [SUCCESS] Plan & Billing page verified
+[2026-12-07T13:11:05.386Z] [STEP] Verifying subscription with price $49 is visible
+[2026-12-07T13:11:05.436Z] [SUCCESS] Subscription details verified
+[2026-12-07T13:11:05.582Z] [INFO] Next billing date: January 7, 2027
+[2026-12-07T13:11:05.803Z] [INFO] Group cards on Plan & Billing: ["PW_Group_20261207_124709_w3r0903kcc","PW_Group_20261207_124655_w3r0633co5"]
+[2026-12-07T13:11:05.806Z] [ASSERT] "PW_Group_20261207_124709_w3r0903kcc" reads "Active" on Plan & Billing
+[2026-12-07T13:11:05.832Z] [ASSERT] "PW_Group_20261207_124655_w3r0633co5" reads "Active" on Plan & Billing
+[2026-12-07T13:11:05.848Z] [SUCCESS] PC-01 PASSED: $49 plan, next billing January 7, 2027, 2 active groups
+[2026-12-07T13:11:05.848Z] [STEP] "Subscription options" → "Cancel Subscription"
+[2026-12-07T13:11:06.427Z] [ASSERT] "Cancel Subscription?" confirmation modal is visible
+[2026-12-07T13:11:06.625Z] [ASSERT] Cancel-subscription warnings name January 7, 2027 and 2 active group(s)
+[2026-12-07T13:11:06.765Z] [SUCCESS] PC-02 PASSED: "Cancel Subscription?" modal + warnings verified
+[2026-12-07T13:11:06.766Z] [STEP] Confirming "Cancel Subscription" — scheduling the end of the plan
+[2026-12-07T13:11:08.901Z] [SUCCESS] Subscription cancellation scheduled — modal dismissed
+[2026-12-07T13:11:08.934Z] [SUCCESS] PC-03 PASSED: plan end scheduled
+[2026-12-07T13:11:08.935Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-07T13:11:13.900Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-07T13:11:13.900Z] [STEP] Verifying Plan & Billing page content
+[2026-12-07T13:11:14.490Z] [SUCCESS] Plan & Billing page verified
+[2026-12-07T13:11:14.490Z] [STEP] Verifying subscription with price $49 is visible
+[2026-12-07T13:11:14.523Z] [SUCCESS] Subscription details verified
+[2026-12-07T13:11:14.524Z] [ASSERT] Plan card reads "Your plan ends on January 7, 2027. You will not be charged again."
+[2026-12-07T13:11:14.584Z] [ASSERT] "PW_Group_20261207_124709_w3r0903kcc" reads "Active" on Plan & Billing
+[2026-12-07T13:11:14.613Z] [ASSERT] "PW_Group_20261207_124655_w3r0633co5" reads "Active" on Plan & Billing
+[2026-12-07T13:11:14.644Z] [ASSERT] "Subscription options" lists ["Keep My Plan"]
+[2026-12-07T13:11:15.323Z] [SUCCESS] PC-04 PASSED: cancellation scheduled; nothing changes before the date

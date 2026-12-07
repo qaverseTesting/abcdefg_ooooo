@@ -1,0 +1,36 @@
+[2026-12-07T13:10:06.050Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-07T13:10:08.678Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-07T13:10:11.759Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-07T13:10:11.759Z] [STEP] Verifying Plan & Billing page content
+[2026-12-07T13:10:12.548Z] [SUCCESS] Plan & Billing page verified
+[2026-12-07T13:10:12.741Z] [INFO] Group cards on Plan & Billing: ["PW_Group_20261207_124727_w3r094401h","PW_Group_20261207_124709_w3r0903kcc","PW_Group_20261207_124655_w3r0633co5"]
+[2026-12-07T13:10:12.741Z] [INFO] [LIFECYCLE] Multi-Group transition target group: "PW_Group_20261207_124727_w3r094401h" (of 3)
+[2026-12-07T13:10:13.390Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-07T13:10:18.801Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-07T13:10:18.801Z] [STEP] Verifying Plan & Billing page content
+[2026-12-07T13:10:19.161Z] [SUCCESS] Plan & Billing page verified
+[2026-12-07T13:10:19.164Z] [SUCCESS] DL-01 PASSED: target group "PW_Group_20261207_124727_w3r094401h" present
+[2026-12-07T13:10:19.165Z] [ASSERT] "Group options" for "PW_Group_20261207_124727_w3r094401h" lists ["Cancel & Delete Group","Downgrade to Listing"]
+[2026-12-07T13:10:19.165Z] [STEP] Opening "Group options" menu for group "PW_Group_20261207_124727_w3r094401h"
+[2026-12-07T13:10:19.431Z] [INFO] Popover wait fell through — proceeding to item lookup
+[2026-12-07T13:10:20.008Z] [SUCCESS] DL-02 PASSED: Active-state group menu confirmed (Downgrade to Listing + Cancel & Delete Group)
+[2026-12-07T13:10:20.009Z] [STEP] Clicking "Downgrade to Listing" for group "PW_Group_20261207_124727_w3r094401h"
+[2026-12-07T13:10:20.009Z] [STEP] Opening "Group options" menu for group "PW_Group_20261207_124727_w3r094401h"
+[2026-12-07T13:10:20.322Z] [INFO] Popover wait fell through — proceeding to item lookup
+[2026-12-07T13:10:20.731Z] [ASSERT] Move Group to Listing modal is visible
+[2026-12-07T13:10:21.053Z] [ASSERT] Move-to-Listing modal names the group "PW_Group_20261207_124727_w3r094401h"
+[2026-12-07T13:10:21.133Z] [SUCCESS] DL-03 PASSED: "Move Group to Listing Mode?" modal opened for "PW_Group_20261207_124727_w3r094401h"
+[2026-12-07T13:10:21.134Z] [ASSERT] Move-to-Listing warning bullets are visible
+[2026-12-07T13:10:21.236Z] [SUCCESS] DL-04 PASSED: Modal warning bullets verified
+[2026-12-07T13:10:21.236Z] [STEP] Clicking "Downgrade to Listing" — confirming downgrade
+[2026-12-07T13:10:21.352Z] [ASSERT] Toast "The group is now a listing group." is visible
+[2026-12-07T13:10:22.479Z] [SUCCESS] DL-05 PASSED: Group downgraded — success toast confirmed
+[2026-12-07T13:10:22.480Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-07T13:10:27.564Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-07T13:10:27.564Z] [STEP] Verifying Plan & Billing page content
+[2026-12-07T13:10:27.943Z] [SUCCESS] Plan & Billing page verified
+[2026-12-07T13:10:27.944Z] [ASSERT] "PW_Group_20261207_124727_w3r094401h" reads "Listing" on Plan & Billing
+[2026-12-07T13:10:27.981Z] [ASSERT] "Group options" for "PW_Group_20261207_124727_w3r094401h" lists ["Cancel & Delete Group","Upgrade to Active Group"]
+[2026-12-07T13:10:27.981Z] [STEP] Opening "Group options" menu for group "PW_Group_20261207_124727_w3r094401h"
+[2026-12-07T13:10:28.210Z] [INFO] Popover wait fell through — proceeding to item lookup
+[2026-12-07T13:10:28.884Z] [SUCCESS] DL-06 PASSED: "PW_Group_20261207_124727_w3r094401h" is a Listing group
