@@ -1,0 +1,17 @@
+[2026-12-08T19:41:22.862Z] [STEP] Opening group room "pw_group_20261208_193559_w0r0712cdl" on tab=conversations
+[2026-12-08T19:41:24.992Z] [SUCCESS] Group room open on tab=conversations
+[2026-12-08T19:41:28.053Z] [STEP] Opening session details from feed: PW_Session_20261208_193559_w0r0712kxq
+[2026-12-08T19:41:29.016Z] [STEP] Verifying session details page: PW_Session_20261208_193559_w0r0712kxq
+[2026-12-08T19:41:31.144Z] [ASSERT] Verifying the session page says "For members of PW_Group_20261208_193559_w0r0712cdl. Joining the group is free."
+[2026-12-08T19:41:31.273Z] [STEP] Copying the session link
+[2026-12-08T19:41:31.802Z] [SUCCESS] Copied https://staging.mentalhappy.com/session/event/6b185cabec6f5a862f997f4d
+[2026-12-08T19:41:32.605Z] [ASSERT] Verifying "PW_Session_20261208_193559_w0r0712kxq" is not shown to this viewer
+[2026-12-08T19:41:37.896Z] [STEP] Opening group room "pw_group_20261208_193559_w0r0712cdl" on tab=sessions
+[2026-12-08T19:41:39.629Z] [SUCCESS] Group room open on tab=sessions
+[2026-12-08T19:41:39.629Z] [STEP] Waiting for session list to settle
+[2026-12-08T19:41:41.028Z] [SUCCESS] Session list settled — 6 session(s)
+[2026-12-08T19:41:43.530Z] [ASSERT] Verifying the session page says "For members of PW_Group_20261208_193559_w0r0712cdl. Joining the group is free."
+[2026-12-08T19:41:43.545Z] [ASSERT] Verifying a non-member is asked to join the group before registering
+[2026-12-08T19:41:43.578Z] [STEP] Clicking Join Group to Register
+[2026-12-08T19:41:43.772Z] [ASSERT] Verifying the public page of "pw_group_20261208_193559_w0r0712cdl" offers "Join Group"
+[2026-12-08T19:41:43.983Z] [SUCCESS] The public page offers "Join Group"

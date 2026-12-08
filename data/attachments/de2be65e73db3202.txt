@@ -1,0 +1,20 @@
+[2026-12-08T19:58:55.031Z] [STEP] Testing Successful Transaction (Happy Path)
+[2026-12-08T19:58:55.031Z] [STEP] Completing Stripe Payment
+[2026-12-08T19:58:55.031Z] [STEP] Verifying Stripe form visibility
+[2026-12-08T19:58:55.376Z] [SUCCESS] Stripe form verified — ready after 0.3s
+[2026-12-08T19:58:55.377Z] [STEP] Filling Stripe payment details
+[2026-12-08T19:58:55.477Z] [STEP] Selecting country: US
+[2026-12-08T19:58:55.516Z] [SUCCESS] Country settled on US
+[2026-12-08T19:58:57.618Z] [SUCCESS] Stripe payment details filled
+[2026-12-08T19:58:57.620Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-08T19:58:59.779Z] [SUCCESS] Payment submitted
+[2026-12-08T19:58:59.782Z] [INFO] [PAYMENT] Stripe: succeeded, 1900 usd cents, 1 confirm request(s)
+[2026-12-08T19:58:59.783Z] [SUCCESS] Stripe payment submitted
+[2026-12-08T19:58:59.783Z] [STEP] Verifying Payment Success (Redirect or Popup)
+[2026-12-08T19:59:02.462Z] [INFO] Payment landing state: popup — https://staging.mentalhappy.com/welcome/hosting-payment?plan=ACTIVE_GROUP&period=monthly&returnTo=%2F
+[2026-12-08T19:59:02.462Z] [STEP] Verifying Payment Success popup visibility
+[2026-12-08T19:59:02.502Z] [SUCCESS] Payment Success popup verified
+[2026-12-08T19:59:02.502Z] [STEP] Clicking "Do this later"
+[2026-12-08T19:59:03.142Z] [SUCCESS] Success popup dismissed via Do this later
+[2026-12-08T19:59:03.187Z] [SUCCESS] Subscription completed and reached target page.
+[2026-12-08T19:59:03.188Z] [SUCCESS] Stripe Payment Validation suite completed successfully
