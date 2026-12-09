@@ -1,0 +1,33 @@
+[2026-12-09T12:54:32.538Z] [STEP] Opening group Settings tab for: pw_group_20261209_125340_w14r0457kas
+[2026-12-09T12:54:37.017Z] [SUCCESS] Group Settings tab loaded
+[2026-12-09T12:54:37.017Z] [STEP] Clicking "Change Pricing Model"
+[2026-12-09T12:54:37.192Z] [SUCCESS] "Change Pricing Model" clicked
+[2026-12-09T12:54:37.192Z] [STEP] Verifying Update Group Pricing page loaded
+[2026-12-09T12:54:38.183Z] [SUCCESS] Update Group Pricing page loaded
+[2026-12-09T12:54:38.184Z] [STEP] Selecting "Monthly Subscription" pricing model
+[2026-12-09T12:54:38.441Z] [SUCCESS] Monthly Subscription selected
+[2026-12-09T12:54:38.441Z] [ASSERT] Verifying monthly price input min/max/step constraints
+[2026-12-09T12:54:38.518Z] [SUCCESS] Monthly price input constraints verified
+[2026-12-09T12:54:38.518Z] [STEP] Selecting "One-Time Payment" pricing model
+[2026-12-09T12:54:38.688Z] [SUCCESS] One-Time Payment selected
+[2026-12-09T12:54:38.688Z] [ASSERT] Verifying one-time price input min/max/step constraints
+[2026-12-09T12:54:38.767Z] [SUCCESS] One-time price input constraints verified
+[2026-12-09T12:54:38.768Z] [STEP] Selecting "Monthly Subscription" pricing model
+[2026-12-09T12:54:38.995Z] [SUCCESS] Monthly Subscription selected
+[2026-12-09T12:54:38.995Z] [ASSERT] A monthly price of $4.99 is refused
+[2026-12-09T12:54:39.309Z] [ASSERT] A monthly price of $10000 is refused
+[2026-12-09T12:54:39.480Z] [SUCCESS] Prices outside $5–$9,999 are refused
+[2026-12-09T12:54:39.480Z] [STEP] Clearing monthly price input
+[2026-12-09T12:54:39.538Z] [SUCCESS] Monthly price input cleared
+[2026-12-09T12:54:39.538Z] [ASSERT] Verifying "Update Pricing" is disabled
+[2026-12-09T12:54:39.554Z] [SUCCESS] "Update Pricing" is disabled as expected
+[2026-12-09T12:54:39.555Z] [STEP] Entering monthly price: $10
+[2026-12-09T12:54:39.633Z] [SUCCESS] Monthly price set to $10
+[2026-12-09T12:54:39.634Z] [STEP] Clicking "Update Pricing"
+[2026-12-09T12:54:39.915Z] [SUCCESS] "Update Pricing" clicked — confirmation dialog opened
+[2026-12-09T12:54:39.915Z] [STEP] Clicking "Cancel" on the pricing confirmation dialog
+[2026-12-09T12:54:40.349Z] [SUCCESS] Confirmation dialog dismissed via Cancel — no change applied
+[2026-12-09T12:54:40.349Z] [STEP] Verifying Update Group Pricing page loaded
+[2026-12-09T12:54:40.406Z] [SUCCESS] Update Group Pricing page loaded
+[2026-12-09T12:54:40.407Z] [SUCCESS] [PRICING JOURNEY VERIFIED] - Group: PW_Group_20261209_125340_w14r0457kas
+[2026-12-09T12:54:40.621Z] [INFO] [PRICING DONE] - Group: PW_Group_20261209_125340_w14r0457kas

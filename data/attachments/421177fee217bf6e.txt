@@ -1,0 +1,24 @@
+[2026-12-09T13:01:11.875Z] [STEP] Submitting member registration form for: pw_auto_mh_09130111vbbd@mentalhappy.com
+[2026-12-09T13:01:11.875Z] [STEP] Navigating to Registration Page
+[2026-12-09T13:01:12.937Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:01:13.168Z] [SUCCESS] Registration Page loaded
+[2026-12-09T13:01:13.168Z] [STEP] Filling registration form for: pw_auto_mh_09130111vbbd@mentalhappy.com
+[2026-12-09T13:01:13.887Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:01:13.897Z] [STEP] Submitting registration form
+[2026-12-09T13:01:14.256Z] [SUCCESS] Registration form submitted
+[2026-12-09T13:01:14.256Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-09T13:01:17.329Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-09T13:01:17.329Z] [SUCCESS] Registration form submitted, OTP page reached
+[2026-12-09T13:01:17.329Z] [STEP] Verifying email for: pw_auto_mh_09130111vbbd@mentalhappy.com
+[2026-12-09T13:01:17.330Z] [INFO] [OTP] Bypass active for pw_auto_mh_09130111vbbd@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-09T13:01:17.332Z] [STEP] Entering OTP: 456321
+[2026-12-09T13:01:17.332Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:01:17.507Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:01:17.712Z] [SUCCESS] OTP entered
+[2026-12-09T13:01:17.712Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-09T13:01:17.715Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-09T13:01:19.931Z] [SUCCESS] Email verification (OTP) successful
+[2026-12-09T13:01:19.931Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-09T13:01:19.936Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:01:20.165Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-09T13:01:20.181Z] [SUCCESS] Member landing on Welcome page verified

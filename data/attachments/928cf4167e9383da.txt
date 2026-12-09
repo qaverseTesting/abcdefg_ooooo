@@ -1,0 +1,33 @@
+[2026-12-09T13:00:49.833Z] [STEP] Registering new leader with email: pw_auto_mh_091300493h9j@mentalhappy.com
+[2026-12-09T13:00:49.833Z] [STEP] Navigating to Registration Page
+[2026-12-09T13:00:50.972Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:00:51.055Z] [SUCCESS] Registration Page loaded
+[2026-12-09T13:00:51.055Z] [STEP] Filling registration form for: pw_auto_mh_091300493h9j@mentalhappy.com
+[2026-12-09T13:00:51.936Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:00:51.961Z] [STEP] Submitting registration form
+[2026-12-09T13:00:52.319Z] [SUCCESS] Registration form submitted
+[2026-12-09T13:00:52.320Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-09T13:00:55.429Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-09T13:00:55.429Z] [INFO] [OTP] Bypass active for pw_auto_mh_091300493h9j@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-09T13:00:55.434Z] [STEP] Entering OTP: 456321
+[2026-12-09T13:00:55.434Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:00:55.597Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:00:55.803Z] [SUCCESS] OTP entered
+[2026-12-09T13:00:55.804Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-09T13:00:55.810Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-09T13:00:57.978Z] [SUCCESS] Leader registration and OTP verification completed
+[2026-12-09T13:00:57.979Z] [STEP] Selecting Leader role on Welcome page
+[2026-12-09T13:00:57.979Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-09T13:00:57.979Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:00:58.171Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-09T13:00:58.171Z] [STEP] Selecting path: Continue as a Group Leader
+[2026-12-09T13:00:58.171Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:00:58.296Z] [INFO] Clicked Continue as a Group Leader
+[2026-12-09T13:00:58.303Z] [SUCCESS] Group Leader path selected
+[2026-12-09T13:00:58.303Z] [STEP] Clicking Welcome Continue button
+[2026-12-09T13:00:58.303Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:00:58.394Z] [SUCCESS] Welcome Continue clicked
+[2026-12-09T13:00:58.394Z] [SUCCESS] Leader role selection completed
+[2026-12-09T13:00:58.394Z] [STEP] Verifying Leader onboarding intro screen is visible
+[2026-12-09T13:00:58.413Z] [SUCCESS] Leader onboarding intro confirmed
+[2026-12-09T13:00:58.413Z] [SUCCESS] Leader Onboarding intro screen verified

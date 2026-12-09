@@ -1,0 +1,20 @@
+[2026-12-09T12:58:25.166Z] [INFO] [ResetLink] Requesting password reset link for mh_forgotpass@mailinator.com via Mailinator
+[2026-12-09T12:58:25.289Z] [STEP] Opening Mailinator inbox: https://www.mailinator.com/v4/public/inboxes.jsp?to=mh_forgotpass
+[2026-12-09T12:58:27.113Z] [SUCCESS] Mailinator inbox loaded
+[2026-12-09T12:58:27.114Z] [STEP] Searching for keywords: reset, password, forgot in Inbox: https://www.mailinator.com/v4/public/inboxes.jsp?to=mh_forgotpass (Timeout: 90000ms)
+[2026-12-09T12:58:27.206Z] [SUCCESS] Matched email: "	MentalHappy	Password reset requested	just now..."
+[2026-12-09T12:58:27.616Z] [INFO] Message body rendered in iframe: #html_msg_body
+[2026-12-09T12:58:27.616Z] [STEP] Clicking reset link
+[2026-12-09T12:58:27.730Z] [INFO] Message body rendered in iframe: #html_msg_body
+[2026-12-09T12:58:27.784Z] [INFO] Using iframe: #html_msg_body
+[2026-12-09T12:58:27.870Z] [INFO] Clicking Reset Link found in iframe: https://u8010474.ct.sendgrid.net/ls/click?upn=u001.amIoa00VBXzGb-2FR7MbBTTvTrJY0ZFEJduoZ1A0YFR3-2BDZo73wh2efVM0uTqO2De5PW7o1A-2B5Ljs-2FORGh0Surmi-2FsO-2BokJ-2BWJt74C8KTrbzCm6hY-2BkyrFVBr8B-2BFXZibjXKhl_Ibx7e5gfWGG-2BSRiyYnbQWVrCwy-2Bsm-2Fu7cGvL7Rfj79jfxywfBnN-2BhzmEaRSIY4vw-2B8qofTDOwhUpHzzZmCT3uUiY3740kBPuYHxJ6-2FIfj-2FfuxJf5EpjGQakpbsn2-2B7kUvp02WUXUdO2dy7DOXIrirtiRG77Vf-2FA6Jxf30yCGNjEDJUPGJ-2BXvZRShIBVm4aqvCr0S-2FkKkB0kWZhuNlpACdQd-2B1xkFaEH3y2g4crhyGtIoD3-2B3AaKVrOnO8IzJgcAKM-2FcCdHQMfZ3nxrErR-2BFVmPe46he4VRXZwNZm2741Ov-2FvyFfWfKK6vhhhD0t5WdHDvQrIUcZv2yxo6RPlCxT4Ua9PbP5I0ASs6mqqzYTJVHLLrPdxueKtwe-2Femjr3wEuI
+[2026-12-09T12:58:27.959Z] [SUCCESS] Reset link interaction completed
+[2026-12-09T12:58:29.372Z] [SUCCESS] Reset page identified: https://staging.mentalhappy.com/reset/f9cbdcb0-f4be-4f4d-a4cd-ffb183747a08
+[2026-12-09T12:58:30.514Z] [INFO] Entering new password (21 chars)
+[2026-12-09T12:58:30.794Z] [INFO] Entering confirm password
+[2026-12-09T12:58:31.066Z] [INFO] Clicking Confirm Password button
+[2026-12-09T12:58:31.200Z] [ASSERT] Verifying toast message matching: Success: Password Changed Successfully
+[2026-12-09T12:58:32.110Z] [SUCCESS] Password updated successfully
+[2026-12-09T12:58:35.701Z] [INFO] Reset link refused, no password form shown
+[2026-12-09T12:58:35.756Z] [INFO] Attempting login for user: mh_forgotpass@mailinator.com | Password: [hidden, 21 chars] (expectSuccess: true)
+[2026-12-09T12:58:38.442Z] [SUCCESS] Login successful. Landed on: https://staging.mentalhappy.com/groups

@@ -1,0 +1,15 @@
+[2026-12-09T12:44:39.869Z] [STEP] Exiting group "PW_Group_20261209_124216_w12r06285lq" as a member
+[2026-12-09T12:44:39.869Z] [STEP] Opening group room "pw_group_20261209_124216_w12r06285lq" on tab=settings
+[2026-12-09T12:44:41.107Z] [SUCCESS] Group room open on tab=settings
+[2026-12-09T12:44:47.004Z] [SUCCESS] Exited "PW_Group_20261209_124216_w12r06285lq"
+[2026-12-09T12:44:47.011Z] [STEP] Navigating to My Groups page
+[2026-12-09T12:44:47.970Z] [STEP] Waiting for My Groups page content
+[2026-12-09T12:44:48.736Z] [STEP] Clicking filter: Joined
+[2026-12-09T12:44:50.868Z] [SUCCESS] Filter "Joined" selected
+[2026-12-09T12:44:50.868Z] [ASSERT] Verifying "PW_Group_20261209_124216_w12r06285lq" is not listed on the active tab
+[2026-12-09T12:44:50.868Z] [STEP] Waiting for group list to settle
+[2026-12-09T12:44:51.457Z] [SUCCESS] Group list settled — 0 card(s) on the active tab
+[2026-12-09T12:44:51.466Z] [SUCCESS] Confirmed absent: PW_Group_20261209_124216_w12r06285lq
+[2026-12-09T12:44:51.467Z] [ASSERT] Verifying the room link of "PW_Group_20261209_124216_w12r06285lq" (tab=conversations) does not let this user in
+[2026-12-09T12:44:53.917Z] [SUCCESS] Refused: the room link of "PW_Group_20261209_124216_w12r06285lq" sent this user to /groups/pw_group_20261209_124216_w12r06285lq
+[2026-12-09T12:44:53.917Z] [SUCCESS] [SL-4 VERIFIED] pw_auto_mh_09124247sg1l@mentalhappy.com exited "PW_Group_20261209_124216_w12r06285lq" (priced Free) and lost access

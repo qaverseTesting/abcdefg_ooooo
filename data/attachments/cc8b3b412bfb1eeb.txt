@@ -1,0 +1,11 @@
+[2026-12-09T12:59:41.774Z] [STEP] Verifying OTP page persistence on refresh
+[2026-12-09T12:59:43.276Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-09T12:59:44.246Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-09T12:59:44.246Z] [INFO] [OTP] Bypass active for pw_auto_mh_09125935np1d@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-09T12:59:44.252Z] [STEP] Entering OTP: 456321
+[2026-12-09T12:59:44.252Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T12:59:44.668Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T12:59:45.220Z] [SUCCESS] OTP entered
+[2026-12-09T12:59:45.220Z] [STEP] Submitting OTP and verifying redirect
+[2026-12-09T12:59:45.507Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-09T12:59:46.701Z] [SUCCESS] Step 2 Complete: User verified and reached Welcome page.

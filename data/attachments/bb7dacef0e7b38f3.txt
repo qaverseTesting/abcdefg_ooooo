@@ -1,0 +1,46 @@
+[2026-12-09T13:03:36.012Z] [STEP] Registering new leader with email: pw_auto_mh_09130336oq9o@mentalhappy.com
+[2026-12-09T13:03:36.012Z] [STEP] Navigating to Registration Page
+[2026-12-09T13:03:37.046Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:37.238Z] [SUCCESS] Registration Page loaded
+[2026-12-09T13:03:37.239Z] [STEP] Filling registration form for: pw_auto_mh_09130336oq9o@mentalhappy.com
+[2026-12-09T13:03:38.040Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:38.051Z] [STEP] Submitting registration form
+[2026-12-09T13:03:38.386Z] [SUCCESS] Registration form submitted
+[2026-12-09T13:03:38.387Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-09T13:03:42.007Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-09T13:03:42.007Z] [INFO] [OTP] Bypass active for pw_auto_mh_09130336oq9o@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-09T13:03:42.012Z] [STEP] Entering OTP: 456321
+[2026-12-09T13:03:42.012Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:42.547Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:42.972Z] [SUCCESS] OTP entered
+[2026-12-09T13:03:42.972Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-09T13:03:42.973Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-09T13:03:44.578Z] [SUCCESS] Leader registration and OTP verification completed
+[2026-12-09T13:03:44.578Z] [STEP] Selecting Leader role on Welcome page
+[2026-12-09T13:03:44.578Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-09T13:03:44.578Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:44.851Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-09T13:03:44.851Z] [STEP] Selecting path: Continue as a Group Leader
+[2026-12-09T13:03:44.852Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:45.029Z] [INFO] Clicked Continue as a Group Leader
+[2026-12-09T13:03:45.053Z] [SUCCESS] Group Leader path selected
+[2026-12-09T13:03:45.054Z] [STEP] Clicking Welcome Continue button
+[2026-12-09T13:03:45.056Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:45.218Z] [SUCCESS] Welcome Continue clicked
+[2026-12-09T13:03:45.218Z] [SUCCESS] Leader role selection completed
+[2026-12-09T13:03:45.219Z] [STEP] Completing Leader onboarding via SKIP path
+[2026-12-09T13:03:45.219Z] [STEP] Completing Leader onboarding via SKIP (Deep Check Flow)
+[2026-12-09T13:03:45.258Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:45.286Z] [INFO] Checking for Screen 2 (Survey) Skip option...
+[2026-12-09T13:03:45.299Z] [STEP] Clicking Onboarding Skip button
+[2026-12-09T13:03:45.299Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-09T13:03:49.306Z] [SUCCESS] Onboarding cleared successfully
+[2026-12-09T13:03:49.306Z] [SUCCESS] Leader onboarding (Skip) completed
+[2026-12-09T13:03:49.306Z] [STEP] Navigating to Hosting Plan Page
+[2026-12-09T13:03:52.435Z] [SUCCESS] Hosting Plan Page loaded
+[2026-12-09T13:03:52.435Z] [STEP] Verifying Hosting Plan page content
+[2026-12-09T13:03:52.524Z] [SUCCESS] Hosting Plan page verification successful
+[2026-12-09T13:03:53.409Z] [STEP] Selecting Free Group Plan
+[2026-12-09T13:03:53.625Z] [SUCCESS] Free Plan selection click sent (forced)
+[2026-12-09T13:03:53.625Z] [STEP] Verifying Free Group popup visibility
+[2026-12-09T13:03:55.246Z] [SUCCESS] Free Group popup verified
