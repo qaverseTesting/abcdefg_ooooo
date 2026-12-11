@@ -1,0 +1,43 @@
+[2026-12-11T00:19:49.823Z] [INFO] [PAID GROUP INIT] group="PW_Group_20261211_001949_w12r0641pj8"
+[2026-12-11T00:19:51.755Z] [INFO] Attempting login for user: pw_auto_mh_leader@mailinator.com | Password: [hidden, 8 chars] (expectSuccess: true)
+[2026-12-11T00:19:53.875Z] [SUCCESS] Login successful. Landed on: https://staging.mentalhappy.com/groups
+[2026-12-11T00:19:53.881Z] [STEP] Navigating to Profile → Earnings
+[2026-12-11T00:19:57.494Z] [SUCCESS] Earnings page loaded
+[2026-12-11T00:19:57.760Z] [INFO] Earnings — available: $4060.78, pending: $0
+[2026-12-11T00:19:57.760Z] [INFO] [REFUND] Pending balance before the test: $0
+[2026-12-11T00:19:57.786Z] [INFO] Stripe connected for this leader: true
+[2026-12-11T00:19:57.787Z] [INFO] [LEDGER] Recorded "PW_Group_20261211_001949_w12r0641pj8" for cleanup.
+[2026-12-11T00:19:57.787Z] [STEP] Initializing Group Creation
+[2026-12-11T00:19:57.787Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-11T00:20:00.956Z] [ASSERT] Create Group page is loaded
+[2026-12-11T00:20:00.957Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-11T00:20:02.422Z] [SUCCESS] Group Creation page loaded
+[2026-12-11T00:20:02.423Z] [STEP] Tab 1: Filling Basic Details for group: PW_Group_20261211_001949_w12r0641pj8
+[2026-12-11T00:20:02.423Z] [STEP] Filling Group Name
+[2026-12-11T00:20:02.725Z] [STEP] Filling Group Description
+[2026-12-11T00:20:04.340Z] [STEP] Uploading Cover Image
+[2026-12-11T00:20:04.613Z] [SUCCESS] Cover image uploaded
+[2026-12-11T00:20:04.613Z] [STEP] Choosing the main topic (first option)
+[2026-12-11T00:20:05.055Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-11T00:20:05.529Z] [SUCCESS] Main topic and tag chosen
+[2026-12-11T00:20:05.529Z] [STEP] Clicking Continue
+[2026-12-11T00:20:05.661Z] [SUCCESS] Tab 1 (Basic Details) completed
+[2026-12-11T00:20:05.661Z] [STEP] Tab 2: Checking for Optional Professional Background
+[2026-12-11T00:20:10.673Z] [INFO] Optional Tab: Professional Background not presented - Skipping
+[2026-12-11T00:20:10.673Z] [STEP] Tab 3: Setting Group Pricing (Mandatory)
+[2026-12-11T00:20:10.687Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-11T00:20:10.751Z] [SUCCESS] Free pricing model selected
+[2026-12-11T00:20:10.751Z] [STEP] Clicking Continue
+[2026-12-11T00:20:10.989Z] [SUCCESS] Tab 3 (Pricing) completed
+[2026-12-11T00:20:10.989Z] [STEP] Tab 4: Finalizing Group Creation (Launch)
+[2026-12-11T00:20:10.990Z] [STEP] Clicking Launch Group
+[2026-12-11T00:20:11.212Z] [ASSERT] Verifying redirect to Group Details
+[2026-12-11T00:20:11.253Z] [SUCCESS] Group Lifecycle: Launch successful, redirected to details
+[2026-12-11T00:20:11.254Z] [STEP] Verifying Group Details page loaded for: PW_Group_20261211_001949_w12r0641pj8
+[2026-12-11T00:20:14.421Z] [SUCCESS] Group Details page verified
+[2026-12-11T00:20:14.422Z] [INFO] Group slug resolved from URL: pw_group_20261211_001949_w12r0641pj8
+[2026-12-11T00:20:14.428Z] [STEP] Opening group Settings tab for: pw_group_20261211_001949_w12r0641pj8
+[2026-12-11T00:20:18.238Z] [SUCCESS] Group Settings tab loaded
+[2026-12-11T00:20:18.238Z] [ASSERT] Verifying group pricing model summary is: Free
+[2026-12-11T00:20:18.278Z] [SUCCESS] Pricing model summary verified: Free
+[2026-12-11T00:20:18.278Z] [SUCCESS] [COVERED] Group created and confirmed Free on the leader side
