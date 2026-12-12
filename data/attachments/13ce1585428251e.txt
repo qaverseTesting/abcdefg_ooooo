@@ -1,0 +1,19 @@
+[2026-12-12T00:53:39.739Z] [STEP] Clicking Save My Spot
+[2026-12-12T00:53:42.178Z] [STEP] Picking the first date
+[2026-12-12T00:53:42.436Z] [STEP] Continuing to payment
+[2026-12-12T00:53:44.571Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-12T00:53:45.145Z] [SUCCESS] Stripe iframe verified
+[2026-12-12T00:53:45.145Z] [STEP] Filling Stripe payment details
+[2026-12-12T00:53:46.046Z] [STEP] Selecting country: US
+[2026-12-12T00:53:46.538Z] [SUCCESS] Country settled on US
+[2026-12-12T00:53:48.711Z] [SUCCESS] Stripe payment details filled
+[2026-12-12T00:53:48.712Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-12T00:53:50.770Z] [SUCCESS] Payment submitted
+[2026-12-12T00:53:50.771Z] [INFO] [PAYMENT] Stripe: succeeded, 500 usd cents, 1 confirm request(s)
+[2026-12-12T00:53:50.773Z] [SUCCESS] [CHARGED] paid session: Stripe took exactly $5.00
+[2026-12-12T00:53:50.773Z] [ASSERT] Verifying toast message matching: Your place is booked
+[2026-12-12T00:53:51.166Z] [ASSERT] Verifying the page shows the member booked for one date
+[2026-12-12T00:53:52.683Z] [ASSERT] Verifying the page shows the member booked for one date
+[2026-12-12T00:53:55.622Z] [STEP] Opening My Sessions ?tab=registered
+[2026-12-12T00:53:57.991Z] [ASSERT] Verifying "PW_Session_20261212_005251_w0r0979kow" is in My Sessions as Booked
+[2026-12-12T00:53:58.079Z] [SUCCESS] Listed with the Booked badge

@@ -1,0 +1,20 @@
+[2026-12-12T00:51:23.640Z] [STEP] Logging in as member
+[2026-12-12T00:51:23.641Z] [STEP] Ensuring clean session state (Force Logout)
+[2026-12-12T00:51:23.641Z] [INFO] Already on an anonymous page. Skipping logout logic.
+[2026-12-12T00:51:23.649Z] [NAV] Navigating to Login
+[2026-12-12T00:51:24.694Z] [INFO] Attempting login for user: pw_auto_mh_member@mailinator.com | Password: [hidden, 8 chars] (expectSuccess: true)
+[2026-12-12T00:51:27.220Z] [SUCCESS] Login successful. Landed on: https://staging.mentalhappy.com/groups
+[2026-12-12T00:51:27.220Z] [ASSERT] Verifying dashboard is loaded
+[2026-12-12T00:51:28.442Z] [SUCCESS] Dashboard load verified
+[2026-12-12T00:51:28.443Z] [STEP] Performing Logout to establish post-auth state
+[2026-12-12T00:51:28.443Z] [STEP] User is logging out...
+[2026-12-12T00:51:28.443Z] [STEP] Clicking on Profile Icon (User menu)
+[2026-12-12T00:51:30.611Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-12T00:51:30.715Z] [STEP] Waiting for Logout menuitem to be visible
+[2026-12-12T00:51:30.786Z] [STEP] Clicking Logout from menu
+[2026-12-12T00:51:31.061Z] [STEP] Handling Logout Confirmation Modal
+[2026-12-12T00:51:32.348Z] [STEP] Ensuring redirection to Login page
+[2026-12-12T00:51:32.516Z] [SUCCESS] Logout action completed and verified
+[2026-12-12T00:51:32.732Z] [STEP] Attempting to navigate back to the dashboard after logout
+[2026-12-12T00:51:33.407Z] [ASSERT] Verifying the restored page is in a guest state
+[2026-12-12T00:51:35.366Z] [SUCCESS] Security Verified: Back does not restore the logged-in session.
