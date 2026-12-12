@@ -1,0 +1,46 @@
+[2026-12-12T23:22:40.626Z] [STEP] Opening dashboard
+[2026-12-12T23:22:43.053Z] [STEP] Searching for "PW_Group_20261212_231908_w12r000209n" — up to 5 attempts (fresh groups index slowly)
+[2026-12-12T23:22:43.053Z] [STEP] Searching for group: PW_Group_20261212_231908_w12r000209n
+[2026-12-12T23:22:47.792Z] [INFO] Search "PW_Group_20261212_231908_w12r000209n" settled: explore-grid data-state="ready"
+[2026-12-12T23:22:47.879Z] [SUCCESS] Group "PW_Group_20261212_231908_w12r000209n" found in Explore search (attempt 1/5)
+[2026-12-12T23:22:47.879Z] [STEP] Verifying group card content for: PW_Group_20261212_231908_w12r000209n
+[2026-12-12T23:22:48.170Z] [SUCCESS] Group card content verified: PW_Group_20261212_231908_w12r000209n
+[2026-12-12T23:22:55.365Z] [INFO] [FOLLOW CHECK] PW_Group_20261212_231908_w12r000209n: isUpcoming=false · Follow=false · Unfollow=false · Join=true · https://staging.mentalhappy.com/groups/pw_group_20261212_231908_w12r000209n
+[2026-12-12T23:22:55.424Z] [STEP] Clicking join on "PW_Group_20261212_231908_w12r000209n" — detecting destination (checkout or group)
+[2026-12-12T23:22:55.494Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261212_231908_w12r000209n
+[2026-12-12T23:22:55.494Z] [STEP] Clicking group card: PW_Group_20261212_231908_w12r000209n
+[2026-12-12T23:22:56.893Z] [SUCCESS] Group card clicked: PW_Group_20261212_231908_w12r000209n
+[2026-12-12T23:22:58.369Z] [SUCCESS] Join destination for "PW_Group_20261212_231908_w12r000209n": checkout
+[2026-12-12T23:22:58.373Z] [STEP] Verifying checkout summary for: PW_Group_20261212_231908_w12r000209n
+[2026-12-12T23:23:11.082Z] [SUCCESS] Checkout summary verified
+[2026-12-12T23:23:11.082Z] [STEP] Verifying $3 platform fee is disclosed and added to the total
+[2026-12-12T23:23:13.974Z] [SUCCESS] Platform fee verified: $3 disclosed and included in the $3 total
+[2026-12-12T23:23:13.975Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-12T23:23:14.421Z] [SUCCESS] Stripe iframe verified
+[2026-12-12T23:23:14.421Z] [STEP] Filling Stripe payment details
+[2026-12-12T23:23:14.779Z] [STEP] Selecting country: US
+[2026-12-12T23:23:14.916Z] [SUCCESS] Country settled on US
+[2026-12-12T23:23:18.719Z] [SUCCESS] Stripe payment details filled
+[2026-12-12T23:23:18.720Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-12T23:23:23.804Z] [SUCCESS] Payment submitted
+[2026-12-12T23:23:23.828Z] [INFO] [PAYMENT] Stripe: succeeded, 300 usd cents, 1 confirm request(s)
+[2026-12-12T23:23:23.845Z] [SUCCESS] [CHARGED] Donation join: Stripe took exactly $3.00
+[2026-12-12T23:23:23.846Z] [STEP] Waiting for group page to load after payment redirect
+[2026-12-12T23:23:23.859Z] [SUCCESS] Group page loaded
+[2026-12-12T23:23:23.859Z] [STEP] Checking for post-join success modal
+[2026-12-12T23:23:24.714Z] [SUCCESS] Success modal handled
+[2026-12-12T23:23:24.714Z] [STEP] Verifying Conversations tab is visible
+[2026-12-12T23:23:25.208Z] [SUCCESS] Conversations tab visible — membership access confirmed
+[2026-12-12T23:25:27.358Z] [SUCCESS] [COVERED] Donating $10 is charged as $10 — no second platform fee
+[2026-12-12T23:25:27.563Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-12T23:25:29.995Z] [SUCCESS] Stripe iframe verified
+[2026-12-12T23:25:29.996Z] [STEP] Filling Stripe payment details
+[2026-12-12T23:25:33.632Z] [STEP] Selecting country: US
+[2026-12-12T23:25:34.262Z] [SUCCESS] Country settled on US
+[2026-12-12T23:25:36.676Z] [SUCCESS] Stripe payment details filled
+[2026-12-12T23:25:36.681Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-12T23:25:38.849Z] [SUCCESS] Payment submitted
+[2026-12-12T23:25:38.852Z] [INFO] [PAYMENT] Stripe: succeeded, 1000 usd cents, 1 confirm request(s)
+[2026-12-12T23:25:38.855Z] [SUCCESS] [CHARGED] donation: Stripe took exactly $10.00
+[2026-12-12T23:25:38.985Z] [INFO] [DONATION] after paying, the member is on https://staging.mentalhappy.com/groups/pw_group_20261212_231908_w12r000209n/room
+[2026-12-12T23:25:40.714Z] [INFO] [MEMBERSHIP] {"groupId":"6b1dd686ec6f5a862fa92177","isMember":true,"status":"ACTIVE","isFollowing":false,"joinRequestStatus":null,"trial":{"available":false,"days":0.0104167},"openCheckout":null}
