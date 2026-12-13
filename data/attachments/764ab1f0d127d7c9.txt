@@ -1,0 +1,34 @@
+[2026-12-13T23:14:07.847Z] [STEP] Exiting group "PW_Group_20261213_230428_w12r0195rsi" as a member
+[2026-12-13T23:14:07.847Z] [STEP] Opening group room "pw_group_20261213_230428_w12r0195rsi" on tab=settings
+[2026-12-13T23:14:09.655Z] [SUCCESS] Group room open on tab=settings
+[2026-12-13T23:14:17.140Z] [SUCCESS] Exited "PW_Group_20261213_230428_w12r0195rsi"
+[2026-12-13T23:14:17.140Z] [STEP] Navigating to My Groups page
+[2026-12-13T23:14:19.323Z] [STEP] Waiting for My Groups page content
+[2026-12-13T23:14:21.242Z] [STEP] Clicking filter: Joined
+[2026-12-13T23:14:25.302Z] [SUCCESS] Filter "Joined" selected
+[2026-12-13T23:14:25.302Z] [ASSERT] Verifying "PW_Group_20261213_230428_w12r0195rsi" is not listed on the active tab
+[2026-12-13T23:14:25.302Z] [STEP] Waiting for group list to settle
+[2026-12-13T23:14:26.305Z] [SUCCESS] Group list settled — 0 card(s) on the active tab
+[2026-12-13T23:14:26.346Z] [SUCCESS] Confirmed absent: PW_Group_20261213_230428_w12r0195rsi
+[2026-12-13T23:14:26.347Z] [ASSERT] Verifying the room link of "PW_Group_20261213_230428_w12r0195rsi" (tab=conversations) does not let this user in
+[2026-12-13T23:14:28.897Z] [SUCCESS] Refused: the room link of "PW_Group_20261213_230428_w12r0195rsi" sent this user to /groups/pw_group_20261213_230428_w12r0195rsi
+[2026-12-13T23:14:28.897Z] [SUCCESS] [SL-4 VERIFIED] pw_auto_mh_13231309bjne@mentalhappy.com exited "PW_Group_20261213_230428_w12r0195rsi" (priced free trial) and lost access
+[2026-12-13T23:14:31.805Z] [INFO] [MEMBERSHIP] {"groupId":"6b1f2493ec6f5a862faa3ae2","isMember":false,"status":null,"isFollowing":false,"joinRequestStatus":null,"trial":{"available":false,"days":0.0104167},"openCheckout":null}
+[2026-12-13T23:14:31.826Z] [STEP] Opening dashboard
+[2026-12-13T23:14:34.949Z] [STEP] Searching for "PW_Group_20261213_230428_w12r0195rsi" — up to 5 attempts (fresh groups index slowly)
+[2026-12-13T23:14:34.949Z] [STEP] Searching for group: PW_Group_20261213_230428_w12r0195rsi
+[2026-12-13T23:14:40.889Z] [INFO] Search "PW_Group_20261213_230428_w12r0195rsi" settled: explore-grid data-state="ready"
+[2026-12-13T23:14:40.992Z] [SUCCESS] Group "PW_Group_20261213_230428_w12r0195rsi" found in Explore search (attempt 1/5)
+[2026-12-13T23:14:41.017Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261213_230428_w12r0195rsi
+[2026-12-13T23:14:41.017Z] [STEP] Clicking group card: PW_Group_20261213_230428_w12r0195rsi
+[2026-12-13T23:14:42.312Z] [SUCCESS] Group card clicked: PW_Group_20261213_230428_w12r0195rsi
+[2026-12-13T23:14:42.732Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2026-12-13T23:14:42.773Z] [INFO] [CTA] Monthly $5, trial used: button "Join Group", price "$5/month"
+[2026-12-13T23:14:42.783Z] [STEP] Clicking join and waiting for payment redirect
+[2026-12-13T23:14:43.705Z] [SUCCESS] Redirected to payment page
+[2026-12-13T23:14:45.450Z] [STEP] Verifying checkout summary for: PW_Group_20261213_230428_w12r0195rsi
+[2026-12-13T23:14:53.506Z] [SUCCESS] Checkout summary verified
+[2026-12-13T23:14:53.506Z] [STEP] Verifying $3 platform fee is disclosed and added to the total
+[2026-12-13T23:14:57.529Z] [SUCCESS] Platform fee verified: $3 disclosed and included in the $8 total
+[2026-12-13T23:15:01.496Z] [INFO] [MEMBERSHIP] {"groupId":"6b1f2493ec6f5a862faa3ae2","isMember":false,"status":null,"isFollowing":false,"joinRequestStatus":null,"trial":{"available":true,"days":0.0104167},"openCheckout":null}
+[2026-12-13T23:15:01.504Z] [INFO] [TRIAL] A member who was in "PW_Group_20261213_230428_w12r0195rsi" before (and paid) is offered the free trial.
