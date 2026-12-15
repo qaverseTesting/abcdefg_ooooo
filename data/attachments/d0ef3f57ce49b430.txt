@@ -1,0 +1,69 @@
+[2026-12-15T03:47:11.551Z] [STEP] Opening dashboard
+[2026-12-15T03:47:13.035Z] [STEP] Searching for "PW_Group_20261215_034629_w12r01746et" — up to 5 attempts (fresh groups index slowly)
+[2026-12-15T03:47:13.035Z] [STEP] Searching for group: PW_Group_20261215_034629_w12r01746et
+[2026-12-15T03:47:14.897Z] [INFO] Search "PW_Group_20261215_034629_w12r01746et" settled: explore-grid data-state="ready"
+[2026-12-15T03:47:14.929Z] [SUCCESS] Group "PW_Group_20261215_034629_w12r01746et" found in Explore search (attempt 1/5)
+[2026-12-15T03:47:14.930Z] [STEP] Verifying group card content for: PW_Group_20261215_034629_w12r01746et
+[2026-12-15T03:47:15.029Z] [SUCCESS] Group card content verified: PW_Group_20261215_034629_w12r01746et
+[2026-12-15T03:47:18.007Z] [INFO] [FOLLOW CHECK] PW_Group_20261215_034629_w12r01746et: isUpcoming=false · Follow=false · Unfollow=false · Join=true · https://staging.mentalhappy.com/groups/pw_group_20261215_034629_w12r01746et
+[2026-12-15T03:47:18.032Z] [STEP] Verifying join CTA is visible and enabled
+[2026-12-15T03:47:18.059Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261215_034629_w12r01746et
+[2026-12-15T03:47:18.060Z] [STEP] Clicking group card: PW_Group_20261215_034629_w12r01746et
+[2026-12-15T03:47:18.556Z] [SUCCESS] Group card clicked: PW_Group_20261215_034629_w12r01746et
+[2026-12-15T03:47:18.783Z] [SUCCESS] Join CTA verified
+[2026-12-15T03:47:18.840Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2026-12-15T03:47:18.862Z] [INFO] [CTA] Free: button "Join Group", price "Free"
+[2026-12-15T03:47:18.866Z] [ASSERT] Verifying side panel explains the price: "Monthly group fee set by the support group leader. Cancel anytime"
+[2026-12-15T03:47:28.868Z] [STEP] Clicking join on "PW_Group_20261215_034629_w12r01746et" — detecting destination (checkout or group)
+[2026-12-15T03:47:29.234Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-15T03:47:29.428Z] [SUCCESS] Join destination for "PW_Group_20261215_034629_w12r01746et": checkout
+[2026-12-15T03:47:29.433Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-15T03:47:33.205Z] [SUCCESS] Stripe iframe verified
+[2026-12-15T03:47:33.206Z] [STEP] Filling Stripe payment details
+[2026-12-15T03:47:38.310Z] [STEP] Selecting country: US
+[2026-12-15T03:47:39.045Z] [SUCCESS] Country settled on US
+[2026-12-15T03:47:42.281Z] [SUCCESS] Stripe payment details filled
+[2026-12-15T03:47:42.281Z] [STEP] Submitting a card the bank should refuse — expecting "Your card has been declined."
+[2026-12-15T03:47:44.200Z] [SUCCESS] Refused as expected: "Your card has been declined." — no charge, still on the payment page
+[2026-12-15T03:47:44.728Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-15T03:47:47.792Z] [SUCCESS] Stripe iframe verified
+[2026-12-15T03:47:47.792Z] [STEP] Filling Stripe payment details
+[2026-12-15T03:47:52.078Z] [STEP] Selecting country: US
+[2026-12-15T03:47:52.979Z] [SUCCESS] Country settled on US
+[2026-12-15T03:47:55.963Z] [SUCCESS] Stripe payment details filled
+[2026-12-15T03:47:55.963Z] [STEP] Submitting a card the bank should refuse — expecting "Your card has insufficient funds."
+[2026-12-15T03:47:58.617Z] [SUCCESS] Refused as expected: "Your card has insufficient funds." — no charge, still on the payment page
+[2026-12-15T03:47:59.159Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-15T03:48:02.249Z] [SUCCESS] Stripe iframe verified
+[2026-12-15T03:48:02.249Z] [STEP] Filling Stripe payment details
+[2026-12-15T03:48:07.056Z] [STEP] Selecting country: US
+[2026-12-15T03:48:08.740Z] [SUCCESS] Country settled on US
+[2026-12-15T03:48:12.721Z] [SUCCESS] Stripe payment details filled
+[2026-12-15T03:48:12.721Z] [STEP] Submitting a card the bank should refuse — expecting "We are unable to authenticate your payment method."
+[2026-12-15T03:48:13.201Z] [STEP] Answering Stripe's 3D Secure page: fail
+[2026-12-15T03:48:19.146Z] [SUCCESS] 3D Secure answered: fail
+[2026-12-15T03:48:21.565Z] [SUCCESS] Refused as expected: "We are unable to authenticate your payment method." — no charge, still on the payment page
+[2026-12-15T03:48:22.425Z] [ASSERT] Verifying the room link of "PW_Group_20261215_034629_w12r01746et" (tab=conversations) does not let this user in
+[2026-12-15T03:48:27.114Z] [SUCCESS] Refused: the room link of "PW_Group_20261215_034629_w12r01746et" sent this user to /groups/pw_group_20261215_034629_w12r01746et
+[2026-12-15T03:48:27.245Z] [STEP] Verifying checkout summary for: PW_Group_20261215_034629_w12r01746et
+[2026-12-15T03:48:31.130Z] [SUCCESS] Checkout summary verified
+[2026-12-15T03:48:31.130Z] [STEP] Verifying $3 platform fee is disclosed and added to the total
+[2026-12-15T03:48:31.467Z] [SUCCESS] Platform fee verified: $3 disclosed and included in the $3 total
+[2026-12-15T03:48:31.472Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-15T03:48:31.513Z] [SUCCESS] Stripe iframe verified
+[2026-12-15T03:48:31.513Z] [STEP] Filling Stripe payment details
+[2026-12-15T03:48:31.602Z] [STEP] Selecting country: US
+[2026-12-15T03:48:31.641Z] [SUCCESS] Country settled on US
+[2026-12-15T03:48:35.266Z] [SUCCESS] Stripe payment details filled
+[2026-12-15T03:48:35.273Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-15T03:48:40.010Z] [SUCCESS] Payment submitted
+[2026-12-15T03:48:40.015Z] [INFO] [PAYMENT] Stripe: succeeded, 300 usd cents, 1 confirm request(s)
+[2026-12-15T03:48:40.019Z] [SUCCESS] [CHARGED] Free join: Stripe took exactly $3.00
+[2026-12-15T03:48:40.019Z] [SUCCESS] Free group charged the $3 platform fee — JP-5 holds on the member side too
+[2026-12-15T03:48:40.021Z] [STEP] Waiting for group page to load after payment redirect
+[2026-12-15T03:48:40.026Z] [SUCCESS] Group page loaded
+[2026-12-15T03:48:40.026Z] [STEP] Checking for post-join success modal
+[2026-12-15T03:48:40.307Z] [SUCCESS] Success modal handled
+[2026-12-15T03:48:40.307Z] [STEP] Verifying Conversations tab is visible
+[2026-12-15T03:48:40.378Z] [SUCCESS] Conversations tab visible — membership access confirmed
+[2026-12-15T03:48:40.378Z] [SUCCESS] Member joined while Free: pw_auto_mh_15034657f9hd@mentalhappy.com
