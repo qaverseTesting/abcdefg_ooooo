@@ -1,0 +1,19 @@
+[2026-12-16T03:29:14.546Z] [STEP] Opening group room "amactivegroupv2" on tab=sessions
+[2026-12-16T03:29:15.771Z] [SUCCESS] Group room open on tab=sessions
+[2026-12-16T03:29:15.772Z] [STEP] Waiting for "PW_Session_20261216_032728_w0r0127zrw" to become live (up to 286s)
+[2026-12-16T03:31:22.699Z] [SUCCESS] "PW_Session_20261216_032728_w0r0127zrw" is live
+[2026-12-16T03:31:22.699Z] [ASSERT] Verifying "PW_Session_20261216_032728_w0r0127zrw" offers this viewer no Join Session
+[2026-12-16T03:31:23.189Z] [ASSERT] Verifying session status is "Live"
+[2026-12-16T03:31:25.442Z] [ASSERT] Verifying the member can no longer book this session
+[2026-12-16T03:31:25.553Z] [ASSERT] Verifying a member who did not book cannot get into the paid call by its link
+[2026-12-16T03:31:29.472Z] [SUCCESS] Refused: "You haven't booked this session", call key HTTP 403, 403
+[2026-12-16T03:31:30.409Z] [STEP] Verifying session details page
+[2026-12-16T03:31:32.763Z] [SUCCESS] Session details page loaded: https://staging.mentalhappy.com/session/event/6b22052aec6f5a862facfee1
+[2026-12-16T03:31:32.763Z] [STEP] Deleting session
+[2026-12-16T03:31:34.928Z] [SUCCESS] Session deleted — left its page
+[2026-12-16T03:31:34.928Z] [SUCCESS] [CLEANUP] Deleted paid session "PW_Session_20261216_032728_w0r012742f"
+[2026-12-16T03:31:35.539Z] [STEP] Verifying session details page
+[2026-12-16T03:31:37.886Z] [SUCCESS] Session details page loaded: https://staging.mentalhappy.com/session/event/6b220539ec6f5a862fad021a
+[2026-12-16T03:31:37.886Z] [STEP] Deleting session
+[2026-12-16T03:31:40.304Z] [SUCCESS] Session deleted — left its page
+[2026-12-16T03:31:40.304Z] [SUCCESS] [CLEANUP] Deleted paid session "PW_Session_20261216_032728_w0r0127zrw"
