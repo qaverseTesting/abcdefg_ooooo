@@ -1,0 +1,12 @@
+[2026-12-16T18:24:36.875Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-16T18:24:46.663Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-16T18:24:46.664Z] [STEP] Clicking "Cancel & Delete Group" for group "PW_Group_20261216_181218_w12r0949krb"
+[2026-12-16T18:24:46.664Z] [STEP] Opening "Group options" menu for group "PW_Group_20261216_181218_w12r0949krb"
+[2026-12-16T18:24:47.585Z] [INFO] Popover wait fell through — proceeding to item lookup
+[2026-12-16T18:24:48.121Z] [ASSERT] Outer Cancel & Delete modal (2-button) is visible
+[2026-12-16T18:24:48.493Z] [STEP] Outer modal: clicking "Delete Group" to open Reason modal
+[2026-12-16T18:24:49.025Z] [ASSERT] Reason-selection modal is visible
+[2026-12-16T18:24:49.747Z] [STEP] Selecting first reason checkbox to enable Continue to Delete
+[2026-12-16T18:24:50.210Z] [STEP] Clicking "Continue to Delete" — confirming destructive delete
+[2026-12-16T18:24:50.448Z] [ASSERT] "PW_Group_20261216_181218_w12r0949krb" is deleted ("The group has been deleted." toast, or gone from Plan & Billing)
+[2026-12-16T18:24:52.499Z] [SUCCESS] "The group has been deleted." toast confirmed
