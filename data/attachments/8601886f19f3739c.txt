@@ -1,0 +1,6 @@
+[2026-12-17T14:53:00.717Z] [ASSERT] Verifying the page shows the member booked for one date
+[2026-12-17T14:53:06.499Z] [STEP] Clicking Cancel on the booked date
+[2026-12-17T14:53:06.799Z] [ASSERT] Verifying the cancel dialog states the refund rule
+[2026-12-17T14:53:07.043Z] [STEP] Cancelling the booked date
+[2026-12-17T14:53:09.391Z] [ASSERT] Verifying toast message matching: Your date is cancelled. You're eligible for a refund: request it through in-app support.
+[2026-12-17T14:53:09.960Z] [ASSERT] Verifying the member is offered Save My Spot at $5 per session

@@ -1,0 +1,50 @@
+[2026-12-17T14:51:13.442Z] [STEP] Opening group room "amactivegroupv2" on tab=sessions
+[2026-12-17T14:51:14.590Z] [SUCCESS] Group room open on tab=sessions
+[2026-12-17T14:51:14.591Z] [STEP] Opening Schedule Session modal
+[2026-12-17T14:51:17.322Z] [STEP] Waiting for Create Session modal
+[2026-12-17T14:51:17.397Z] [SUCCESS] Create Session modal visible
+[2026-12-17T14:51:17.398Z] [STEP] Filling Create Session form
+[2026-12-17T14:51:17.398Z] [STEP] Setting session date to next day
+[2026-12-17T14:51:18.889Z] [INFO] Session date set to 18 December, 2026
+[2026-12-17T14:51:18.889Z] [STEP] Ensuring timezone is selected
+[2026-12-17T14:51:19.192Z] [INFO] Searching for timezone "Pacific"
+[2026-12-17T14:51:19.718Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-17T14:51:19.718Z] [STEP] Setting session time
+[2026-12-17T14:51:20.882Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-17T14:51:20.905Z] [INFO] Filling description editor
+[2026-12-17T14:51:21.665Z] [STEP] Setting session visibility: Private
+[2026-12-17T14:51:21.736Z] [STEP] Setting session price: Free
+[2026-12-17T14:51:21.878Z] [SUCCESS] Form filling completed
+[2026-12-17T14:51:21.878Z] [STEP] Setting session date to 3 days from today
+[2026-12-17T14:51:22.879Z] [INFO] Session date set to 20 December, 2026
+[2026-12-17T14:51:22.880Z] [STEP] Setting a paid price per session: ""
+[2026-12-17T14:51:22.880Z] [STEP] Setting session price: Paid
+[2026-12-17T14:51:23.103Z] [STEP] Leaving the price field — it must be refused with "Enter a price per session."
+[2026-12-17T14:51:23.329Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-17T14:51:23.347Z] [STEP] Setting a paid price per session: "4"
+[2026-12-17T14:51:23.347Z] [STEP] Setting session price: Paid
+[2026-12-17T14:51:23.504Z] [STEP] Leaving the price field — it must be refused with "Price must be at least $5."
+[2026-12-17T14:51:23.574Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-17T14:51:23.582Z] [STEP] Setting a paid price per session: "1001"
+[2026-12-17T14:51:23.582Z] [STEP] Setting session price: Paid
+[2026-12-17T14:51:23.674Z] [STEP] Leaving the price field — it must be refused with "Price can't be more than $1,000."
+[2026-12-17T14:51:23.740Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-17T14:51:23.747Z] [STEP] Setting a paid price per session: "5"
+[2026-12-17T14:51:23.748Z] [STEP] Setting session price: Paid
+[2026-12-17T14:51:23.840Z] [STEP] Submitting session
+[2026-12-17T14:51:24.141Z] [STEP] Verifying session creation (modal closed)
+[2026-12-17T14:51:26.073Z] [STEP] Navigating to Sessions tab
+[2026-12-17T14:51:26.092Z] [SUCCESS] Sessions tab active
+[2026-12-17T14:51:26.093Z] [STEP] Waiting for session list to settle
+[2026-12-17T14:51:26.107Z] [SUCCESS] Session list settled — 2 session(s)
+[2026-12-17T14:51:26.108Z] [ASSERT] Verifying "PW_Session_20261217_145113_w0r0295ax1" is listed as a paid session
+[2026-12-17T14:51:26.491Z] [STEP] Opening session details: PW_Session_20261217_145113_w0r0295ax1
+[2026-12-17T14:51:26.491Z] [STEP] Navigating to Sessions tab
+[2026-12-17T14:51:26.503Z] [SUCCESS] Sessions tab active
+[2026-12-17T14:51:26.503Z] [STEP] Waiting for session list to settle
+[2026-12-17T14:51:26.514Z] [SUCCESS] Session list settled — 3 session(s)
+[2026-12-17T14:51:27.058Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-17T14:51:27.107Z] [SUCCESS] Session details opened
+[2026-12-17T14:51:27.114Z] [ASSERT] Verifying the host's view of "PW_Session_20261217_145113_w0r0295ax1"
+[2026-12-17T14:51:28.705Z] [ASSERT] Verifying the leader sees 0 booked and 0 attendee(s)
+[2026-12-17T14:51:28.745Z] [INFO] Paid session 6b23f6ed9c50c2e96697fdd9: https://staging.mentalhappy.com/session/event/6b23f6ed9c50c2e96697fdd9

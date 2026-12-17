@@ -1,0 +1,37 @@
+[2026-12-17T14:45:39.493Z] [STEP] Opening dashboard
+[2026-12-17T14:45:42.748Z] [STEP] Searching for "PW_Group_20261217_143459_w12r0767zz0" — up to 5 attempts (fresh groups index slowly)
+[2026-12-17T14:45:42.749Z] [STEP] Searching for group: PW_Group_20261217_143459_w12r0767zz0
+[2026-12-17T14:45:50.709Z] [INFO] Search "PW_Group_20261217_143459_w12r0767zz0" settled: explore-grid data-state="ready"
+[2026-12-17T14:45:50.805Z] [SUCCESS] Group "PW_Group_20261217_143459_w12r0767zz0" found in Explore search (attempt 1/5)
+[2026-12-17T14:45:50.805Z] [STEP] Verifying group card content for: PW_Group_20261217_143459_w12r0767zz0
+[2026-12-17T14:45:51.153Z] [SUCCESS] Group card content verified: PW_Group_20261217_143459_w12r0767zz0
+[2026-12-17T14:45:51.215Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261217_143459_w12r0767zz0
+[2026-12-17T14:45:51.215Z] [STEP] Clicking group card: PW_Group_20261217_143459_w12r0767zz0
+[2026-12-17T14:45:52.901Z] [SUCCESS] Group card clicked: PW_Group_20261217_143459_w12r0767zz0
+[2026-12-17T14:45:53.396Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2026-12-17T14:45:53.450Z] [INFO] [CTA] Monthly $5: button "Join Group", price "$5/month"
+[2026-12-17T14:46:01.653Z] [INFO] [FOLLOW CHECK] PW_Group_20261217_143459_w12r0767zz0: isUpcoming=false · Follow=false · Unfollow=false · Join=true · https://staging.mentalhappy.com/groups/pw_group_20261217_143459_w12r0767zz0
+[2026-12-17T14:46:01.713Z] [STEP] Navigating to Profile → Earnings
+[2026-12-17T14:46:08.746Z] [SUCCESS] Earnings page loaded
+[2026-12-17T14:46:09.080Z] [INFO] Earnings — available: $4320.88, pending: $159.12
+[2026-12-17T14:46:09.080Z] [INFO] [REFUND] pending at run start $122.04, immediately before the monthly payment $159.12 — the difference is money the matrix block put there
+[2026-12-17T14:46:09.081Z] [STEP] Clicking join and waiting for payment redirect
+[2026-12-17T14:46:10.089Z] [SUCCESS] Redirected to payment page
+[2026-12-17T14:46:10.089Z] [STEP] Verifying $3 platform fee is disclosed and added to the total
+[2026-12-17T14:46:22.609Z] [SUCCESS] Platform fee verified: $3 disclosed and included in the $8 total
+[2026-12-17T14:46:22.621Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-17T14:46:25.412Z] [SUCCESS] Stripe iframe verified
+[2026-12-17T14:46:25.412Z] [STEP] Filling Stripe payment details
+[2026-12-17T14:46:28.281Z] [STEP] Selecting country: US
+[2026-12-17T14:46:30.649Z] [SUCCESS] Country settled on US
+[2026-12-17T14:46:36.186Z] [SUCCESS] Stripe payment details filled
+[2026-12-17T14:46:36.187Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-17T14:46:41.022Z] [SUCCESS] Payment submitted
+[2026-12-17T14:46:41.029Z] [INFO] [PAYMENT] Stripe: succeeded, 800 usd cents, 1 confirm request(s)
+[2026-12-17T14:46:41.046Z] [SUCCESS] [CHARGED] Monthly join: Stripe took exactly $8.00
+[2026-12-17T14:46:41.047Z] [SUCCESS] Member paid $5/month (+ platform fee) for "PW_Group_20261217_143459_w12r0767zz0"
+[2026-12-17T14:46:41.048Z] [STEP] Navigating to Profile → Earnings
+[2026-12-17T14:46:46.151Z] [SUCCESS] Earnings page loaded
+[2026-12-17T14:46:46.595Z] [INFO] Earnings — available: $4320.88, pending: $163.59
+[2026-12-17T14:46:46.595Z] [INFO] [REFUND] attempt 1/6 — pending $163.59, available $4320.88
+[2026-12-17T14:46:46.595Z] [INFO] [REFUND] pending beforeThisPayment=$159.12 afterPayment=$163.59 (run start was $122.04)
