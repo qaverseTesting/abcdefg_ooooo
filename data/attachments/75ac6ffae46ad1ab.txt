@@ -1,0 +1,19 @@
+[2026-12-19T13:42:07.988Z] [STEP] Navigating to My Groups page
+[2026-12-19T13:42:08.765Z] [STEP] Waiting for My Groups page content
+[2026-12-19T13:42:09.877Z] [STEP] Clicking on group: PW_Group_20261219_131750_w3r0096e5x
+[2026-12-19T13:42:09.877Z] [STEP] Waiting for group list to settle
+[2026-12-19T13:42:11.027Z] [SUCCESS] Group list settled — 3 card(s) on the active tab
+[2026-12-19T13:42:12.191Z] [SUCCESS] Group "PW_Group_20261219_131750_w3r0096e5x" clicked
+[2026-12-19T13:42:12.191Z] [SUCCESS] RA-01 PASSED: opened leader-space for "PW_Group_20261219_131750_w3r0096e5x"
+[2026-12-19T13:42:12.191Z] [STEP] Reactivating Listing group via "Upgrade to Active Group" (no payment on Multi-Group plan)
+[2026-12-19T13:42:17.848Z] [SUCCESS] Group reactivated — "Upgrade to Active Group" CTA no longer shown
+[2026-12-19T13:42:17.848Z] [SUCCESS] RA-02 PASSED: "PW_Group_20261219_131750_w3r0096e5x" reactivated to Active
+[2026-12-19T13:42:17.849Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-19T13:42:21.735Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-19T13:42:21.735Z] [STEP] Verifying Plan & Billing page content
+[2026-12-19T13:42:22.106Z] [SUCCESS] Plan & Billing page verified
+[2026-12-19T13:42:22.106Z] [ASSERT] "PW_Group_20261219_131750_w3r0096e5x" reads "Active" on Plan & Billing
+[2026-12-19T13:42:22.152Z] [ASSERT] "Group options" for "PW_Group_20261219_131750_w3r0096e5x" lists ["Cancel & Delete Group","Downgrade to Listing"]
+[2026-12-19T13:42:22.152Z] [STEP] Opening "Group options" menu for group "PW_Group_20261219_131750_w3r0096e5x"
+[2026-12-19T13:42:22.364Z] [INFO] Popover wait fell through — proceeding to item lookup
+[2026-12-19T13:42:22.938Z] [SUCCESS] RA-03 PASSED: "PW_Group_20261219_131750_w3r0096e5x" Active again — group menu restored

@@ -1,0 +1,56 @@
+[2026-12-19T13:45:46.847Z] [STEP] Prerequisite: Setting up new Leader for payment testing
+[2026-12-19T13:45:46.848Z] [STEP] Registering new leader with email: pw_auto_mh_191345465k1h@mentalhappy.com
+[2026-12-19T13:45:46.849Z] [STEP] Navigating to Registration Page
+[2026-12-19T13:45:48.682Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:48.909Z] [SUCCESS] Registration Page loaded
+[2026-12-19T13:45:48.909Z] [STEP] Filling registration form for: pw_auto_mh_191345465k1h@mentalhappy.com
+[2026-12-19T13:45:51.029Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:51.043Z] [STEP] Submitting registration form
+[2026-12-19T13:45:51.566Z] [SUCCESS] Registration form submitted
+[2026-12-19T13:45:51.566Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-19T13:45:55.775Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-19T13:45:55.775Z] [INFO] [OTP] Bypass active for pw_auto_mh_191345465k1h@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-19T13:45:55.786Z] [STEP] Entering OTP: 456321
+[2026-12-19T13:45:55.786Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:56.355Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:56.823Z] [SUCCESS] OTP entered
+[2026-12-19T13:45:56.823Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-19T13:45:56.829Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-19T13:45:58.975Z] [SUCCESS] Leader registration and OTP verification completed
+[2026-12-19T13:45:58.975Z] [STEP] Selecting Leader role on Welcome page
+[2026-12-19T13:45:58.975Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-19T13:45:58.975Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:59.065Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-19T13:45:59.066Z] [STEP] Selecting path: Continue as a Group Leader
+[2026-12-19T13:45:59.066Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:59.375Z] [INFO] Clicked Continue as a Group Leader
+[2026-12-19T13:45:59.427Z] [SUCCESS] Group Leader path selected
+[2026-12-19T13:45:59.427Z] [STEP] Clicking Welcome Continue button
+[2026-12-19T13:45:59.427Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:59.886Z] [SUCCESS] Welcome Continue clicked
+[2026-12-19T13:45:59.886Z] [SUCCESS] Leader role selection completed
+[2026-12-19T13:45:59.886Z] [STEP] Completing Leader onboarding via SKIP path
+[2026-12-19T13:45:59.887Z] [STEP] Completing Leader onboarding via SKIP (Deep Check Flow)
+[2026-12-19T13:45:59.952Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:45:59.985Z] [INFO] Checking for Screen 2 (Survey) Skip option...
+[2026-12-19T13:46:00.016Z] [STEP] Clicking Onboarding Skip button
+[2026-12-19T13:46:00.016Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:46:03.995Z] [SUCCESS] Onboarding cleared successfully
+[2026-12-19T13:46:03.995Z] [SUCCESS] Leader onboarding (Skip) completed
+[2026-12-19T13:46:03.995Z] [STEP] Selecting Active Plan ($19)
+[2026-12-19T13:46:05.000Z] [STEP] Verifying Hosting Plan page content
+[2026-12-19T13:46:06.831Z] [SUCCESS] Hosting Plan page verification successful
+[2026-12-19T13:46:06.831Z] [STEP] Selecting Active Group Plan
+[2026-12-19T13:46:07.273Z] [STEP] Verifying the plan selection landed on the checkout
+[2026-12-19T13:46:07.500Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-19T13:46:07.773Z] [SUCCESS] Checkout page reached
+[2026-12-19T13:46:07.773Z] [SUCCESS] Plan selected, landed on the checkout
+[2026-12-19T13:46:11.493Z] [STEP] Testing Declined Card scenario
+[2026-12-19T13:46:11.494Z] [STEP] Verifying Stripe form visibility
+[2026-12-19T13:46:19.466Z] [SUCCESS] Stripe form verified — ready after 8.0s
+[2026-12-19T13:46:19.466Z] [STEP] Filling Stripe payment details
+[2026-12-19T13:46:19.629Z] [STEP] Selecting country: US
+[2026-12-19T13:46:19.710Z] [SUCCESS] Country settled on US
+[2026-12-19T13:46:23.863Z] [SUCCESS] Stripe payment details filled
+[2026-12-19T13:46:23.863Z] [STEP] Submitting a card the bank should refuse — expecting "Your card has been declined."
+[2026-12-19T13:46:25.793Z] [SUCCESS] Refused as expected: "Your card has been declined." — no charge, still on the payment page

@@ -1,0 +1,95 @@
+[2026-12-19T13:18:19.290Z] [INFO] [SETUP] Provisioning Active ($19) leader with 1 group(s): pw_auto_mh_19131819j8dv@mentalhappy.com
+[2026-12-19T13:18:19.303Z] [STEP] Registering new leader with email: pw_auto_mh_19131819j8dv@mentalhappy.com
+[2026-12-19T13:18:19.311Z] [STEP] Navigating to Registration Page
+[2026-12-19T13:18:21.969Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:22.275Z] [SUCCESS] Registration Page loaded
+[2026-12-19T13:18:22.275Z] [STEP] Filling registration form for: pw_auto_mh_19131819j8dv@mentalhappy.com
+[2026-12-19T13:18:24.536Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:24.589Z] [STEP] Submitting registration form
+[2026-12-19T13:18:25.670Z] [SUCCESS] Registration form submitted
+[2026-12-19T13:18:25.671Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-19T13:18:29.701Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-19T13:18:29.702Z] [INFO] [OTP] Bypass active for pw_auto_mh_19131819j8dv@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-19T13:18:29.734Z] [STEP] Entering OTP: 456321
+[2026-12-19T13:18:29.734Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:30.391Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:30.955Z] [SUCCESS] OTP entered
+[2026-12-19T13:18:30.955Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-19T13:18:30.963Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-19T13:18:33.179Z] [SUCCESS] Leader registration and OTP verification completed
+[2026-12-19T13:18:33.180Z] [STEP] Selecting Leader role on Welcome page
+[2026-12-19T13:18:33.180Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-19T13:18:33.180Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:33.305Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-19T13:18:33.305Z] [STEP] Selecting path: Continue as a Group Leader
+[2026-12-19T13:18:33.305Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:33.854Z] [INFO] Clicked Continue as a Group Leader
+[2026-12-19T13:18:33.911Z] [SUCCESS] Group Leader path selected
+[2026-12-19T13:18:33.912Z] [STEP] Clicking Welcome Continue button
+[2026-12-19T13:18:33.912Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:34.352Z] [SUCCESS] Welcome Continue clicked
+[2026-12-19T13:18:34.353Z] [SUCCESS] Leader role selection completed
+[2026-12-19T13:18:34.353Z] [STEP] Completing Leader onboarding via SKIP path
+[2026-12-19T13:18:34.353Z] [STEP] Completing Leader onboarding via SKIP (Deep Check Flow)
+[2026-12-19T13:18:34.446Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:34.528Z] [INFO] Checking for Screen 2 (Survey) Skip option...
+[2026-12-19T13:18:34.582Z] [STEP] Clicking Onboarding Skip button
+[2026-12-19T13:18:34.582Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:18:39.030Z] [SUCCESS] Onboarding cleared successfully
+[2026-12-19T13:18:39.030Z] [SUCCESS] Leader onboarding (Skip) completed
+[2026-12-19T13:18:39.037Z] [STEP] Selecting Active Plan ($19)
+[2026-12-19T13:18:40.007Z] [STEP] Verifying Hosting Plan page content
+[2026-12-19T13:18:42.361Z] [SUCCESS] Hosting Plan page verification successful
+[2026-12-19T13:18:42.361Z] [STEP] Selecting Active Group Plan
+[2026-12-19T13:18:42.810Z] [STEP] Verifying the plan selection landed on the checkout
+[2026-12-19T13:18:43.084Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-19T13:18:43.355Z] [SUCCESS] Checkout page reached
+[2026-12-19T13:18:43.355Z] [SUCCESS] Plan selected, landed on the checkout
+[2026-12-19T13:18:43.357Z] [STEP] Completing Stripe Payment
+[2026-12-19T13:18:43.357Z] [STEP] Verifying Stripe form visibility
+[2026-12-19T13:18:55.536Z] [SUCCESS] Stripe form verified — ready after 12.2s
+[2026-12-19T13:18:55.537Z] [STEP] Filling Stripe payment details
+[2026-12-19T13:18:55.785Z] [STEP] Selecting country: US
+[2026-12-19T13:18:55.960Z] [SUCCESS] Country settled on US
+[2026-12-19T13:19:00.219Z] [SUCCESS] Stripe payment details filled
+[2026-12-19T13:19:00.228Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-19T13:19:03.820Z] [SUCCESS] Payment submitted
+[2026-12-19T13:19:03.832Z] [INFO] [PAYMENT] Stripe: succeeded, 1900 usd cents, 1 confirm request(s)
+[2026-12-19T13:19:03.832Z] [SUCCESS] Stripe payment submitted
+[2026-12-19T13:19:03.832Z] [STEP] Verifying Payment Success (Redirect or Popup)
+[2026-12-19T13:19:05.722Z] [INFO] Payment landing state: popup — https://staging.mentalhappy.com/welcome/hosting-payment?plan=ACTIVE_GROUP&period=monthly&returnTo=%2F
+[2026-12-19T13:19:05.722Z] [STEP] Verifying Payment Success popup visibility
+[2026-12-19T13:19:05.982Z] [SUCCESS] Payment Success popup verified
+[2026-12-19T13:19:05.982Z] [STEP] Clicking "Do this later"
+[2026-12-19T13:19:08.462Z] [SUCCESS] Success popup dismissed via Do this later
+[2026-12-19T13:19:08.473Z] [SUCCESS] Subscription completed and reached target page.
+[2026-12-19T13:19:09.023Z] [STEP] Creating group: PW_Group_20261219_131909_w6r0023d5w
+[2026-12-19T13:19:09.031Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-19T13:19:13.302Z] [ASSERT] Create Group page is loaded
+[2026-12-19T13:19:13.303Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-19T13:19:15.144Z] [STEP] Filling Group Name
+[2026-12-19T13:19:15.219Z] [STEP] Filling Group Description
+[2026-12-19T13:19:15.990Z] [STEP] Uploading Cover Image
+[2026-12-19T13:19:16.115Z] [SUCCESS] Cover image uploaded
+[2026-12-19T13:19:16.116Z] [STEP] Choosing the main topic (first option)
+[2026-12-19T13:19:16.375Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-19T13:19:16.723Z] [SUCCESS] Main topic and tag chosen
+[2026-12-19T13:19:16.723Z] [STEP] Clicking Continue
+[2026-12-19T13:19:16.864Z] [INFO] Professional Background tab detected — completing required fields
+[2026-12-19T13:19:16.864Z] [STEP] Filling Professional Background tab
+[2026-12-19T13:19:16.865Z] [STEP] Uploading Profile Photo
+[2026-12-19T13:19:16.919Z] [SUCCESS] Profile photo uploaded
+[2026-12-19T13:19:16.919Z] [STEP] Selecting Professional Role
+[2026-12-19T13:19:17.150Z] [SUCCESS] Professional Role selected
+[2026-12-19T13:19:17.150Z] [STEP] Filling Professional Bio
+[2026-12-19T13:19:18.015Z] [SUCCESS] Professional Bio filled
+[2026-12-19T13:19:18.015Z] [STEP] Clicking Continue
+[2026-12-19T13:19:18.148Z] [INFO] Pricing Model tab detected — selecting "Free"
+[2026-12-19T13:19:18.148Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-19T13:19:18.242Z] [SUCCESS] Free pricing model selected
+[2026-12-19T13:19:18.242Z] [STEP] Clicking Continue
+[2026-12-19T13:19:18.411Z] [STEP] Clicking Launch Group
+[2026-12-19T13:19:18.577Z] [SUCCESS] Group creation flow completed for: PW_Group_20261219_131909_w6r0023d5w
+[2026-12-19T13:19:22.148Z] [SUCCESS] [SETUP] Group 1/1 created: PW_Group_20261219_131909_w6r0023d5w
+[2026-12-19T13:19:22.148Z] [NAV] Navigating to Dashboard
+[2026-12-19T13:19:25.063Z] [SUCCESS] [SETUP] State captured at /home/runner/work/playwright-enterprise-framework/playwright-enterprise-framework/storage/auth/leader_active_plan_transition.json — groups: PW_Group_20261219_131909_w6r0023d5w

@@ -1,0 +1,17 @@
+[2026-12-19T13:31:22.558Z] [STEP] Opening group Settings tab for: pw_group_20261219_132820_w12r0929bkh
+[2026-12-19T13:31:29.565Z] [SUCCESS] Group Settings tab loaded
+[2026-12-19T13:31:29.566Z] [STEP] Clicking "Change Pricing Model"
+[2026-12-19T13:31:29.894Z] [SUCCESS] "Change Pricing Model" clicked
+[2026-12-19T13:31:29.894Z] [STEP] Verifying Update Group Pricing page loaded
+[2026-12-19T13:31:32.038Z] [SUCCESS] Update Group Pricing page loaded
+[2026-12-19T13:31:32.038Z] [STEP] Selecting "Donation-Based" pricing model
+[2026-12-19T13:31:33.145Z] [SUCCESS] Donation-Based selected
+[2026-12-19T13:31:33.146Z] [STEP] Clicking "Update Pricing"
+[2026-12-19T13:31:33.726Z] [SUCCESS] "Update Pricing" clicked — confirmation dialog opened
+[2026-12-19T13:31:33.802Z] [STEP] Clicking "Apply Changes"
+[2026-12-19T13:31:36.942Z] [SUCCESS] "Apply Changes" clicked — confirmation dialog closed
+[2026-12-19T13:31:36.942Z] [STEP] Opening group Settings tab for: pw_group_20261219_132820_w12r0929bkh
+[2026-12-19T13:31:42.765Z] [SUCCESS] Group Settings tab loaded
+[2026-12-19T13:31:42.765Z] [ASSERT] Verifying group pricing model summary is: Donation
+[2026-12-19T13:31:42.945Z] [SUCCESS] Pricing model summary verified: Donation
+[2026-12-19T13:31:42.945Z] [SUCCESS] [COVERED] Donation-Based is set and persisted on the leader side
