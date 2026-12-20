@@ -1,0 +1,15 @@
+[2026-12-20T13:48:20.458Z] [ASSERT] Verifying the member is offered Save My Spot at $5 per session
+[2026-12-20T13:48:23.718Z] [STEP] Clicking Save My Spot
+[2026-12-20T13:48:23.921Z] [ASSERT] Verifying "Choose your dates" offers dates at $5 and asks for one first
+[2026-12-20T13:48:24.114Z] [STEP] Picking the first date
+[2026-12-20T13:48:24.326Z] [STEP] Continuing to payment
+[2026-12-20T13:48:26.478Z] [ASSERT] Verifying the checkout asks $5 for one date
+[2026-12-20T13:48:28.842Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-20T13:48:29.024Z] [SUCCESS] Stripe iframe verified
+[2026-12-20T13:48:29.024Z] [STEP] Filling Stripe payment details
+[2026-12-20T13:48:30.184Z] [STEP] Selecting country: US
+[2026-12-20T13:48:30.276Z] [SUCCESS] Country settled on US
+[2026-12-20T13:48:32.714Z] [SUCCESS] Stripe payment details filled
+[2026-12-20T13:48:32.714Z] [STEP] Submitting a card the bank should refuse — expecting "Your card has been declined."
+[2026-12-20T13:48:34.416Z] [SUCCESS] Refused as expected: "Your card has been declined." — no charge, still on the payment page
+[2026-12-20T13:48:34.872Z] [ASSERT] Verifying the member is offered Save My Spot at $5 per session
