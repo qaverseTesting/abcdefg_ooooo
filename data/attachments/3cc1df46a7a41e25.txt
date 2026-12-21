@@ -1,0 +1,85 @@
+[2026-12-21T17:18:54.572Z] [INFO] [LIFECYCLE] Shared context initialised — Multi-Group ($49) + 3 groups starting state
+[2026-12-21T17:18:54.751Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-21T17:18:56.815Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-21T17:19:01.266Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-21T17:19:01.266Z] [STEP] Verifying Plan & Billing page content
+[2026-12-21T17:19:01.818Z] [SUCCESS] Plan & Billing page verified
+[2026-12-21T17:19:01.819Z] [STEP] Verifying subscription with price $49 is visible
+[2026-12-21T17:19:01.870Z] [SUCCESS] Subscription details verified
+[2026-12-21T17:19:01.929Z] [INFO] Next billing date: January 21, 2027
+[2026-12-21T17:19:01.929Z] [SUCCESS] MGD-01 PASSED: $49 Multi-Group, next billing January 21, 2027
+[2026-12-21T17:19:01.930Z] [STEP] Clicking Change Plan → navigating to Hosting Plan page
+[2026-12-21T17:19:02.456Z] [SUCCESS] Redirected to Hosting Plan page
+[2026-12-21T17:19:02.456Z] [STEP] Verifying Hosting Plan page content
+[2026-12-21T17:19:03.448Z] [SUCCESS] Hosting Plan page verification successful
+[2026-12-21T17:19:03.448Z] [STEP] Verifying current plan card shows "Current Plan" (disabled state)
+[2026-12-21T17:19:03.549Z] [SUCCESS] "Current Plan" label verified
+[2026-12-21T17:19:03.549Z] [SUCCESS] MGD-02 PASSED: Multi-Group is the current plan
+[2026-12-21T17:19:03.550Z] [STEP] Verifying "Downgrade" CTA is visible on the Active Group ($19) card (user is on Multi-Group)
+[2026-12-21T17:19:03.707Z] [SUCCESS] "Downgrade" CTA on Active Group card verified visible
+[2026-12-21T17:19:03.707Z] [STEP] Clicking Downgrade on the Active Group card — expecting group-selection page
+[2026-12-21T17:19:03.875Z] [SUCCESS] Downgrade (to Active) clicked — expecting group-selection page
+[2026-12-21T17:19:03.881Z] [STEP] Verifying the "Move to Active Group" page loaded
+[2026-12-21T17:19:04.566Z] [SUCCESS] "Move to Active Group" page verified
+[2026-12-21T17:19:04.638Z] [INFO] Plan changes on: January 21, 2027
+[2026-12-21T17:19:04.639Z] [STEP] Verifying the page says what happens on that date
+[2026-12-21T17:19:04.656Z] [SUCCESS] Consequences (sessions canceled, members stop paying) are stated
+[2026-12-21T17:19:04.656Z] [SUCCESS] MGD-03 PASSED: change scheduled for January 21, 2027; nothing charged today
+[2026-12-21T17:19:04.657Z] [ASSERT] The page asks for 1 group to keep and says nothing is deleted
+[2026-12-21T17:19:04.805Z] [INFO] Groups offered: ["PW_Group_20261221_165637_w5r0394di4","PW_Group_20261221_165618_w5r0972bde","PW_Group_20261221_165559_w5r07776rm"]
+[2026-12-21T17:19:05.114Z] [SUCCESS] MGD-04 PASSED: keep prompt and statuses verified
+[2026-12-21T17:19:05.115Z] [ASSERT] Downgrade is disabled until a group is chosen
+[2026-12-21T17:19:05.140Z] [SUCCESS] MGD-05 PASSED: Downgrade disabled with no group chosen
+[2026-12-21T17:19:05.141Z] [STEP] Ticking/unticking "PW_Group_20261221_165637_w5r0394di4"
+[2026-12-21T17:19:05.412Z] [ASSERT] Only "PW_Group_20261221_165637_w5r0394di4" can be chosen — the other boxes are locked
+[2026-12-21T17:19:05.575Z] [ASSERT] Downgrade is enabled once a group is chosen
+[2026-12-21T17:19:05.599Z] [SUCCESS] MGD-06 PASSED: "PW_Group_20261221_165637_w5r0394di4" stays active; only one group can be kept
+[2026-12-21T17:19:05.600Z] [STEP] Ticking/unticking "PW_Group_20261221_165637_w5r0394di4"
+[2026-12-21T17:19:05.857Z] [ASSERT] Downgrade is disabled until a group is chosen
+[2026-12-21T17:19:05.888Z] [STEP] Ticking/unticking "PW_Group_20261221_165637_w5r0394di4"
+[2026-12-21T17:19:05.983Z] [ASSERT] Downgrade is enabled once a group is chosen
+[2026-12-21T17:19:06.032Z] [SUCCESS] MGD-07 PASSED: choice toggles the action
+[2026-12-21T17:19:06.033Z] [STEP] Clicking Downgrade — expecting the "Downgrade Plan" confirmation
+[2026-12-21T17:19:06.538Z] [STEP] Verifying the "Downgrade Plan" dialog (2 group(s) to Listing on January 21, 2027)
+[2026-12-21T17:19:07.206Z] [SUCCESS] "Downgrade Plan" dialog verified
+[2026-12-21T17:19:07.443Z] [SUCCESS] MGD-08 PASSED: dialog lists every group with its outcome
+[2026-12-21T17:19:07.446Z] [STEP] Clicking Cancel on the "Downgrade Plan" dialog
+[2026-12-21T17:19:07.867Z] [SUCCESS] Dialog dismissed via Cancel
+[2026-12-21T17:19:07.902Z] [ASSERT] Downgrade is enabled once a group is chosen
+[2026-12-21T17:19:07.927Z] [STEP] Clicking Downgrade — expecting the "Downgrade Plan" confirmation
+[2026-12-21T17:19:08.165Z] [STEP] Verifying the "Downgrade Plan" dialog (2 group(s) to Listing on January 21, 2027)
+[2026-12-21T17:19:08.682Z] [SUCCESS] "Downgrade Plan" dialog verified
+[2026-12-21T17:19:08.682Z] [SUCCESS] MGD-09 PASSED: cancel keeps the choice
+[2026-12-21T17:19:08.687Z] [STEP] Clicking Downgrade — scheduling the plan change
+[2026-12-21T17:19:11.593Z] [SUCCESS] Plan change scheduled — back on Plan & Billing
+[2026-12-21T17:19:15.408Z] [SUCCESS] MGD-10 PASSED: plan change scheduled
+[2026-12-21T17:19:15.411Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-21T17:19:21.182Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-21T17:19:21.183Z] [STEP] Verifying Plan & Billing page content
+[2026-12-21T17:19:21.569Z] [SUCCESS] Plan & Billing page verified
+[2026-12-21T17:19:21.569Z] [STEP] Verifying subscription with price $49 is visible
+[2026-12-21T17:19:21.612Z] [SUCCESS] Subscription details verified
+[2026-12-21T17:19:21.612Z] [ASSERT] Plan card reads "Your plan changes to Active Group monthly on January 21, 2027."
+[2026-12-21T17:19:21.690Z] [ASSERT] "PW_Group_20261221_165637_w5r0394di4" reads "Active" on Plan & Billing
+[2026-12-21T17:19:21.733Z] [ASSERT] "PW_Group_20261221_165618_w5r0972bde" reads "Active" on Plan & Billing
+[2026-12-21T17:19:21.782Z] [ASSERT] "PW_Group_20261221_165559_w5r07776rm" reads "Active" on Plan & Billing
+[2026-12-21T17:19:21.836Z] [ASSERT] "Subscription options" lists ["Keep My Plan"]
+[2026-12-21T17:19:22.811Z] [SUCCESS] MGD-11 PASSED: nothing changes before the date
+[2026-12-21T17:19:22.812Z] [STEP] Verifying 3 group(s) are still on My Groups
+[2026-12-21T17:19:22.812Z] [STEP] Navigating to My Groups page
+[2026-12-21T17:19:23.928Z] [STEP] Waiting for My Groups page content
+[2026-12-21T17:19:24.749Z] [STEP] Waiting for group list to settle
+[2026-12-21T17:19:26.035Z] [SUCCESS] Group list settled — 3 card(s) on the active tab
+[2026-12-21T17:19:26.164Z] [SUCCESS] Confirmed: every group is still on My Groups
+[2026-12-21T17:19:26.164Z] [SUCCESS] MGD-12 PASSED: all groups kept
+[2026-12-21T17:19:26.170Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-21T17:19:30.279Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-21T17:19:30.280Z] [STEP] Verifying Plan & Billing page content
+[2026-12-21T17:19:31.058Z] [SUCCESS] Plan & Billing page verified
+[2026-12-21T17:19:31.058Z] [STEP] "Subscription options" → "Keep My Plan"
+[2026-12-21T17:19:33.027Z] [STEP] Navigating to Profile → Plan & Billing
+[2026-12-21T17:19:38.945Z] [SUCCESS] Profile Plan & Billing page loaded
+[2026-12-21T17:19:38.945Z] [STEP] Verifying Plan & Billing page content
+[2026-12-21T17:19:39.704Z] [SUCCESS] Plan & Billing page verified
+[2026-12-21T17:19:39.875Z] [INFO] Next billing date: January 21, 2027
+[2026-12-21T17:19:39.877Z] [SUCCESS] MGD-13 PASSED: scheduled downgrade undone
