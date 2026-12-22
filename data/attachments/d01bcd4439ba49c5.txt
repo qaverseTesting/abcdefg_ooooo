@@ -1,0 +1,7 @@
+[2026-12-22T15:25:07.794Z] [STEP] Attempting to access /groups/my as Guest
+[2026-12-22T15:25:09.475Z] [ASSERT] Verifying /groups/my redirects to /login
+[2026-12-22T15:25:09.691Z] [STEP] Attempting to access /profile as Guest
+[2026-12-22T15:25:10.953Z] [ASSERT] Verifying /profile redirects to /login
+[2026-12-22T15:25:11.044Z] [STEP] Attempting to access /user/profile/plan-billing as Guest
+[2026-12-22T15:25:13.067Z] [ASSERT] Verifying /user/profile/plan-billing redirects to /login
+[2026-12-22T15:25:13.155Z] [SUCCESS] Guest protection verified on every private route

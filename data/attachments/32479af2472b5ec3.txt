@@ -1,0 +1,68 @@
+[2026-12-22T15:07:47.943Z] [STEP] Opening group room "pw_group_20261222_150427_w0r0001706" on tab=sessions
+[2026-12-22T15:07:49.078Z] [SUCCESS] Group room open on tab=sessions
+[2026-12-22T15:07:49.084Z] [STEP] Starting Session Creation flow for: PW_Session_20261222_150427_w0r00019le
+[2026-12-22T15:07:49.084Z] [STEP] Opening Schedule Session modal
+[2026-12-22T15:07:51.963Z] [STEP] Waiting for Create Session modal
+[2026-12-22T15:07:52.281Z] [SUCCESS] Create Session modal visible
+[2026-12-22T15:07:52.281Z] [STEP] Filling Create Session form
+[2026-12-22T15:07:52.281Z] [STEP] Setting session date to next day
+[2026-12-22T15:07:53.472Z] [INFO] Session date set to 23 December, 2026
+[2026-12-22T15:07:53.472Z] [STEP] Ensuring timezone is selected
+[2026-12-22T15:07:53.705Z] [INFO] Searching for timezone "Pacific"
+[2026-12-22T15:07:54.216Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-22T15:07:54.216Z] [STEP] Setting session time
+[2026-12-22T15:07:55.976Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-22T15:07:56.014Z] [INFO] Filling description editor
+[2026-12-22T15:07:57.059Z] [STEP] Setting session visibility: Private
+[2026-12-22T15:07:57.187Z] [STEP] Setting session price: Free
+[2026-12-22T15:07:57.352Z] [SUCCESS] Form filling completed
+[2026-12-22T15:07:57.352Z] [STEP] Setting session visibility: Discoverable
+[2026-12-22T15:07:57.532Z] [STEP] Submitting session
+[2026-12-22T15:07:57.850Z] [STEP] Verifying session creation (modal closed)
+[2026-12-22T15:07:59.870Z] [SUCCESS] Session "PW_Session_20261222_150427_w0r00019le" submitted.
+[2026-12-22T15:07:59.870Z] [STEP] Opening session details: PW_Session_20261222_150427_w0r00019le
+[2026-12-22T15:07:59.870Z] [STEP] Navigating to Sessions tab
+[2026-12-22T15:07:59.991Z] [SUCCESS] Sessions tab active
+[2026-12-22T15:07:59.991Z] [STEP] Waiting for session list to settle
+[2026-12-22T15:08:00.070Z] [SUCCESS] Session list settled — 5 session(s)
+[2026-12-22T15:08:01.027Z] [SUCCESS] Session details opened
+[2026-12-22T15:08:01.027Z] [STEP] Clicking Manage Session
+[2026-12-22T15:08:03.391Z] [ASSERT] Verifying the edit form is open for "PW_Session_20261222_150427_w0r00019le"
+[2026-12-22T15:08:03.689Z] [ASSERT] Verifying the form shows visibility "Discoverable"
+[2026-12-22T15:08:03.733Z] [ASSERT] Verifying "Who can see this session?" offers only: Private, Discoverable
+[2026-12-22T15:08:03.846Z] [STEP] Closing Create Session modal
+[2026-12-22T15:08:04.064Z] [SUCCESS] Create Session modal closed
+[2026-12-22T15:08:04.066Z] [STEP] Opening group room "pw_group_20261222_150427_w0r0001706" on tab=sessions
+[2026-12-22T15:08:05.055Z] [SUCCESS] Group room open on tab=sessions
+[2026-12-22T15:08:05.055Z] [STEP] Starting Session Creation flow for: PW_Session_20261222_150427_w0r0001q6a
+[2026-12-22T15:08:05.055Z] [STEP] Opening Schedule Session modal
+[2026-12-22T15:08:08.056Z] [STEP] Waiting for Create Session modal
+[2026-12-22T15:08:08.521Z] [SUCCESS] Create Session modal visible
+[2026-12-22T15:08:08.521Z] [STEP] Filling Create Session form
+[2026-12-22T15:08:08.521Z] [STEP] Setting session date to next day
+[2026-12-22T15:08:09.873Z] [INFO] Session date set to 23 December, 2026
+[2026-12-22T15:08:09.874Z] [STEP] Ensuring timezone is selected
+[2026-12-22T15:08:10.212Z] [INFO] Searching for timezone "Pacific"
+[2026-12-22T15:08:10.859Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-22T15:08:10.859Z] [STEP] Setting session time
+[2026-12-22T15:08:12.406Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-22T15:08:12.425Z] [INFO] Filling description editor
+[2026-12-22T15:08:13.194Z] [STEP] Setting session visibility: Private
+[2026-12-22T15:08:13.264Z] [STEP] Setting session price: Free
+[2026-12-22T15:08:13.390Z] [SUCCESS] Form filling completed
+[2026-12-22T15:08:13.390Z] [STEP] Setting session visibility: Discoverable
+[2026-12-22T15:08:13.462Z] [STEP] Submitting session
+[2026-12-22T15:08:13.686Z] [STEP] Verifying session creation (modal closed)
+[2026-12-22T15:08:15.704Z] [SUCCESS] Session "PW_Session_20261222_150427_w0r0001q6a" submitted.
+[2026-12-22T15:08:15.704Z] [STEP] Opening session details: PW_Session_20261222_150427_w0r0001q6a
+[2026-12-22T15:08:15.704Z] [STEP] Navigating to Sessions tab
+[2026-12-22T15:08:15.880Z] [SUCCESS] Sessions tab active
+[2026-12-22T15:08:15.881Z] [STEP] Waiting for session list to settle
+[2026-12-22T15:08:15.983Z] [SUCCESS] Session list settled — 6 session(s)
+[2026-12-22T15:08:16.909Z] [SUCCESS] Session details opened
+[2026-12-22T15:08:16.912Z] [STEP] Clicking Manage Session
+[2026-12-22T15:08:18.972Z] [ASSERT] Verifying the edit form is open for "PW_Session_20261222_150427_w0r0001q6a"
+[2026-12-22T15:08:19.439Z] [ASSERT] Verifying the form shows visibility "Discoverable"
+[2026-12-22T15:08:19.530Z] [ASSERT] Verifying "Who can see this session?" offers only: Private, Discoverable
+[2026-12-22T15:08:19.754Z] [STEP] Closing Create Session modal
+[2026-12-22T15:08:20.156Z] [SUCCESS] Create Session modal closed

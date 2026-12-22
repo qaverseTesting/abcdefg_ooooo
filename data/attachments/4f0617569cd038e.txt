@@ -1,0 +1,26 @@
+[2026-12-22T15:26:18.069Z] [STEP] Opening group room "amactivegroupv2" on tab=sessions
+[2026-12-22T15:26:19.259Z] [SUCCESS] Group room open on tab=sessions
+[2026-12-22T15:26:19.259Z] [STEP] Opening Schedule Session modal
+[2026-12-22T15:26:21.430Z] [STEP] Waiting for Create Session modal
+[2026-12-22T15:26:21.548Z] [SUCCESS] Create Session modal visible
+[2026-12-22T15:26:21.549Z] [STEP] Filling Create Session form
+[2026-12-22T15:26:21.551Z] [STEP] Setting session date to next day
+[2026-12-22T15:26:22.901Z] [INFO] Session date set to 23 December, 2026
+[2026-12-22T15:26:22.902Z] [STEP] Selecting a timezone on the browser's offset
+[2026-12-22T15:26:23.897Z] [INFO] Timezone Africa/Abidjan (browser: UTC)
+[2026-12-22T15:26:23.897Z] [STEP] Setting session time
+[2026-12-22T15:26:24.939Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-22T15:26:24.962Z] [INFO] Filling description editor
+[2026-12-22T15:26:25.680Z] [STEP] Setting session visibility: Private
+[2026-12-22T15:26:25.736Z] [STEP] Setting session price: Free
+[2026-12-22T15:26:25.891Z] [SUCCESS] Form filling completed
+[2026-12-22T15:26:27.633Z] [INFO] Session set to 22 December, 2026 3:30 PM–4:00 PM Africa/Abidjan (starts in 213s)
+[2026-12-22T15:26:27.633Z] [STEP] Setting a paid price per session: "5"
+[2026-12-22T15:26:27.633Z] [STEP] Setting session price: Paid
+[2026-12-22T15:26:27.946Z] [STEP] Submitting session
+[2026-12-22T15:26:28.114Z] [STEP] Verifying session creation (modal closed)
+[2026-12-22T15:26:30.007Z] [STEP] Navigating to Sessions tab
+[2026-12-22T15:26:30.017Z] [SUCCESS] Sessions tab active
+[2026-12-22T15:26:30.017Z] [STEP] Waiting for session list to settle
+[2026-12-22T15:26:30.025Z] [SUCCESS] Session list settled — 3 session(s)
+[2026-12-22T15:26:31.093Z] [ASSERT] Verifying the member can no longer book this session
