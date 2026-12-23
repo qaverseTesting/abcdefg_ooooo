@@ -1,0 +1,135 @@
+[2026-12-23T14:54:58.244Z] [INFO] [SETUP] Provisioning Multi-Group ($49) leader with 3 group(s): pw_auto_mh_23145458mlaa@mentalhappy.com
+[2026-12-23T14:54:58.259Z] [STEP] Registering new leader with email: pw_auto_mh_23145458mlaa@mentalhappy.com
+[2026-12-23T14:54:58.264Z] [STEP] Navigating to Registration Page
+[2026-12-23T14:55:00.123Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:00.660Z] [SUCCESS] Registration Page loaded
+[2026-12-23T14:55:00.661Z] [STEP] Filling registration form for: pw_auto_mh_23145458mlaa@mentalhappy.com
+[2026-12-23T14:55:02.556Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:02.626Z] [STEP] Submitting registration form
+[2026-12-23T14:55:03.038Z] [SUCCESS] Registration form submitted
+[2026-12-23T14:55:03.039Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-23T14:55:06.977Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-23T14:55:06.978Z] [INFO] [OTP] Bypass active for pw_auto_mh_23145458mlaa@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-23T14:55:07.005Z] [STEP] Entering OTP: 456321
+[2026-12-23T14:55:07.005Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:07.649Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:08.482Z] [SUCCESS] OTP entered
+[2026-12-23T14:55:08.482Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-23T14:55:08.492Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-23T14:55:10.610Z] [SUCCESS] Leader registration and OTP verification completed
+[2026-12-23T14:55:10.610Z] [STEP] Selecting Leader role on Welcome page
+[2026-12-23T14:55:10.617Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-23T14:55:10.617Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:10.739Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-23T14:55:10.739Z] [STEP] Selecting path: Continue as a Group Leader
+[2026-12-23T14:55:10.739Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:11.386Z] [INFO] Clicked Continue as a Group Leader
+[2026-12-23T14:55:11.451Z] [SUCCESS] Group Leader path selected
+[2026-12-23T14:55:11.451Z] [STEP] Clicking Welcome Continue button
+[2026-12-23T14:55:11.451Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:12.003Z] [SUCCESS] Welcome Continue clicked
+[2026-12-23T14:55:12.003Z] [SUCCESS] Leader role selection completed
+[2026-12-23T14:55:12.003Z] [STEP] Completing Leader onboarding via SKIP path
+[2026-12-23T14:55:12.004Z] [STEP] Completing Leader onboarding via SKIP (Deep Check Flow)
+[2026-12-23T14:55:12.093Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:12.169Z] [INFO] Checking for Screen 2 (Survey) Skip option...
+[2026-12-23T14:55:12.202Z] [STEP] Clicking Onboarding Skip button
+[2026-12-23T14:55:12.202Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:15.890Z] [SUCCESS] Onboarding cleared successfully
+[2026-12-23T14:55:15.890Z] [SUCCESS] Leader onboarding (Skip) completed
+[2026-12-23T14:55:15.892Z] [STEP] Selecting Multi-Group Plan ($49)
+[2026-12-23T14:55:17.048Z] [STEP] Verifying Hosting Plan page content
+[2026-12-23T14:55:18.357Z] [SUCCESS] Hosting Plan page verification successful
+[2026-12-23T14:55:18.357Z] [STEP] Selecting Multi-Group Plan
+[2026-12-23T14:55:18.746Z] [STEP] Verifying the plan selection landed on the checkout
+[2026-12-23T14:55:19.048Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-23T14:55:19.147Z] [SUCCESS] Checkout page reached
+[2026-12-23T14:55:19.147Z] [SUCCESS] Multi-Group plan selected, landed on the checkout
+[2026-12-23T14:55:19.147Z] [STEP] Completing Stripe Payment
+[2026-12-23T14:55:19.152Z] [STEP] Verifying Stripe form visibility
+[2026-12-23T14:55:30.391Z] [SUCCESS] Stripe form verified — ready after 11.2s
+[2026-12-23T14:55:30.392Z] [STEP] Filling Stripe payment details
+[2026-12-23T14:55:30.616Z] [STEP] Selecting country: US
+[2026-12-23T14:55:30.757Z] [SUCCESS] Country settled on US
+[2026-12-23T14:55:34.880Z] [SUCCESS] Stripe payment details filled
+[2026-12-23T14:55:34.887Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-23T14:55:38.540Z] [SUCCESS] Payment submitted
+[2026-12-23T14:55:38.550Z] [INFO] [PAYMENT] Stripe: succeeded, 4900 usd cents, 1 confirm request(s)
+[2026-12-23T14:55:38.550Z] [SUCCESS] Stripe payment submitted
+[2026-12-23T14:55:38.551Z] [STEP] Verifying Payment Success (Redirect or Popup)
+[2026-12-23T14:55:40.301Z] [INFO] Payment landing state: popup — https://staging.mentalhappy.com/welcome/hosting-payment?plan=MULTI_GROUP&period=monthly&returnTo=%2F
+[2026-12-23T14:55:40.302Z] [STEP] Verifying Payment Success popup visibility
+[2026-12-23T14:55:40.483Z] [SUCCESS] Payment Success popup verified
+[2026-12-23T14:55:40.483Z] [STEP] Clicking "Do this later"
+[2026-12-23T14:55:43.212Z] [SUCCESS] Success popup dismissed via Do this later
+[2026-12-23T14:55:43.237Z] [SUCCESS] Subscription completed and reached target page.
+[2026-12-23T14:55:43.594Z] [STEP] Creating group: PW_Group_20261223_145543_w3r059405x
+[2026-12-23T14:55:43.598Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-23T14:55:47.936Z] [ASSERT] Create Group page is loaded
+[2026-12-23T14:55:47.936Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:55:49.881Z] [STEP] Filling Group Name
+[2026-12-23T14:55:50.395Z] [STEP] Filling Group Description
+[2026-12-23T14:55:52.030Z] [STEP] Uploading Cover Image
+[2026-12-23T14:55:52.448Z] [SUCCESS] Cover image uploaded
+[2026-12-23T14:55:52.448Z] [STEP] Choosing the main topic (first option)
+[2026-12-23T14:55:53.107Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-23T14:55:53.718Z] [SUCCESS] Main topic and tag chosen
+[2026-12-23T14:55:53.718Z] [STEP] Clicking Continue
+[2026-12-23T14:55:54.020Z] [INFO] Professional Background tab detected — completing required fields
+[2026-12-23T14:55:54.020Z] [STEP] Filling Professional Background tab
+[2026-12-23T14:55:54.020Z] [STEP] Uploading Profile Photo
+[2026-12-23T14:55:54.219Z] [SUCCESS] Profile photo uploaded
+[2026-12-23T14:55:54.219Z] [STEP] Selecting Professional Role
+[2026-12-23T14:55:54.701Z] [SUCCESS] Professional Role selected
+[2026-12-23T14:55:54.703Z] [STEP] Filling Professional Bio
+[2026-12-23T14:55:56.291Z] [SUCCESS] Professional Bio filled
+[2026-12-23T14:55:56.291Z] [STEP] Clicking Continue
+[2026-12-23T14:55:56.426Z] [INFO] Pricing Model tab detected — selecting "Free"
+[2026-12-23T14:55:56.426Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-23T14:55:56.505Z] [SUCCESS] Free pricing model selected
+[2026-12-23T14:55:56.506Z] [STEP] Clicking Continue
+[2026-12-23T14:55:56.660Z] [STEP] Clicking Launch Group
+[2026-12-23T14:55:56.790Z] [SUCCESS] Group creation flow completed for: PW_Group_20261223_145543_w3r059405x
+[2026-12-23T14:56:00.152Z] [SUCCESS] [SETUP] Group 1/3 created: PW_Group_20261223_145543_w3r059405x
+[2026-12-23T14:56:00.153Z] [STEP] Creating group: PW_Group_20261223_145600_w3r01531xz
+[2026-12-23T14:56:00.153Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-23T14:56:05.310Z] [ASSERT] Create Group page is loaded
+[2026-12-23T14:56:05.310Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:56:07.140Z] [STEP] Filling Group Name
+[2026-12-23T14:56:07.745Z] [STEP] Filling Group Description
+[2026-12-23T14:56:09.381Z] [STEP] Uploading Cover Image
+[2026-12-23T14:56:09.627Z] [SUCCESS] Cover image uploaded
+[2026-12-23T14:56:09.628Z] [STEP] Choosing the main topic (first option)
+[2026-12-23T14:56:10.246Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-23T14:56:10.950Z] [SUCCESS] Main topic and tag chosen
+[2026-12-23T14:56:10.950Z] [STEP] Clicking Continue
+[2026-12-23T14:56:16.339Z] [INFO] Professional Background tab not present
+[2026-12-23T14:56:16.348Z] [INFO] Pricing Model tab detected — selecting "Free"
+[2026-12-23T14:56:16.348Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-23T14:56:16.402Z] [SUCCESS] Free pricing model selected
+[2026-12-23T14:56:16.402Z] [STEP] Clicking Continue
+[2026-12-23T14:56:16.740Z] [STEP] Clicking Launch Group
+[2026-12-23T14:56:17.109Z] [SUCCESS] Group creation flow completed for: PW_Group_20261223_145600_w3r01531xz
+[2026-12-23T14:56:20.849Z] [SUCCESS] [SETUP] Group 2/3 created: PW_Group_20261223_145600_w3r01531xz
+[2026-12-23T14:56:20.860Z] [STEP] Creating group: PW_Group_20261223_145620_w3r0860wm3
+[2026-12-23T14:56:20.861Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-23T14:56:25.185Z] [ASSERT] Create Group page is loaded
+[2026-12-23T14:56:25.185Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T14:56:26.954Z] [STEP] Filling Group Name
+[2026-12-23T14:56:27.347Z] [STEP] Filling Group Description
+[2026-12-23T14:56:28.438Z] [STEP] Uploading Cover Image
+[2026-12-23T14:56:28.604Z] [SUCCESS] Cover image uploaded
+[2026-12-23T14:56:28.604Z] [STEP] Choosing the main topic (first option)
+[2026-12-23T14:56:29.405Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-23T14:56:30.028Z] [SUCCESS] Main topic and tag chosen
+[2026-12-23T14:56:30.028Z] [STEP] Clicking Continue
+[2026-12-23T14:56:35.199Z] [INFO] Professional Background tab not present
+[2026-12-23T14:56:35.222Z] [INFO] Pricing Model tab detected — selecting "Free"
+[2026-12-23T14:56:35.222Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-23T14:56:35.337Z] [SUCCESS] Free pricing model selected
+[2026-12-23T14:56:35.337Z] [STEP] Clicking Continue
+[2026-12-23T14:56:35.616Z] [STEP] Clicking Launch Group
+[2026-12-23T14:56:35.896Z] [SUCCESS] Group creation flow completed for: PW_Group_20261223_145620_w3r0860wm3
+[2026-12-23T14:56:39.326Z] [SUCCESS] [SETUP] Group 3/3 created: PW_Group_20261223_145620_w3r0860wm3
+[2026-12-23T14:56:39.327Z] [NAV] Navigating to Dashboard
+[2026-12-23T14:56:42.091Z] [SUCCESS] [SETUP] State captured at /home/runner/work/playwright-enterprise-framework/playwright-enterprise-framework/storage/auth/leader_multi_group_transition.json — groups: PW_Group_20261223_145543_w3r059405x, PW_Group_20261223_145600_w3r01531xz, PW_Group_20261223_145620_w3r0860wm3

@@ -1,0 +1,60 @@
+[2026-12-23T15:14:44.510Z] [INFO] [MEMBER] Registering "trial" member: pw_auto_mh_23151444gjuq@mentalhappy.com
+[2026-12-23T15:14:44.510Z] [STEP] Submitting member registration form for: pw_auto_mh_23151444gjuq@mentalhappy.com
+[2026-12-23T15:14:44.511Z] [STEP] Navigating to Registration Page
+[2026-12-23T15:14:48.044Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:14:49.125Z] [SUCCESS] Registration Page loaded
+[2026-12-23T15:14:49.128Z] [STEP] Filling registration form for: pw_auto_mh_23151444gjuq@mentalhappy.com
+[2026-12-23T15:14:50.438Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:14:50.491Z] [STEP] Submitting registration form
+[2026-12-23T15:14:50.953Z] [SUCCESS] Registration form submitted
+[2026-12-23T15:14:50.954Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-23T15:14:55.513Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-23T15:14:55.514Z] [SUCCESS] Registration form submitted, OTP page reached
+[2026-12-23T15:14:55.514Z] [STEP] Verifying email for: pw_auto_mh_23151444gjuq@mentalhappy.com
+[2026-12-23T15:14:55.514Z] [INFO] [OTP] Bypass active for pw_auto_mh_23151444gjuq@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-23T15:14:55.526Z] [STEP] Entering OTP: 456321
+[2026-12-23T15:14:55.527Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:14:55.849Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:14:56.180Z] [SUCCESS] OTP entered
+[2026-12-23T15:14:56.181Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-23T15:14:56.184Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-23T15:14:57.443Z] [SUCCESS] Email verification (OTP) successful
+[2026-12-23T15:14:57.443Z] [STEP] Selecting Member role on Welcome page
+[2026-12-23T15:14:57.443Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-23T15:14:57.443Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:14:57.737Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-23T15:14:57.737Z] [STEP] Selecting path: Explore Support Groups
+[2026-12-23T15:14:57.737Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:14:57.937Z] [INFO] Clicked Explore support groups
+[2026-12-23T15:14:57.950Z] [SUCCESS] Explore Support Groups path selected
+[2026-12-23T15:14:57.951Z] [STEP] Clicking Welcome Continue button
+[2026-12-23T15:14:57.951Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:14:58.149Z] [SUCCESS] Welcome Continue clicked
+[2026-12-23T15:14:58.149Z] [SUCCESS] Role selection completed
+[2026-12-23T15:14:58.149Z] [STEP] Completing Member onboarding via SKIP path
+[2026-12-23T15:14:58.183Z] [STEP] Completing Member onboarding via SKIP
+[2026-12-23T15:14:58.183Z] [STEP] Clicking Onboarding Skip button
+[2026-12-23T15:14:58.183Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-23T15:15:00.295Z] [SUCCESS] Redirected to Dashboard via Skip
+[2026-12-23T15:15:00.295Z] [SUCCESS] Member onboarding (Skip) completed
+[2026-12-23T15:15:00.295Z] [SUCCESS] [MEMBER] "trial" member ready: pw_auto_mh_23151444gjuq@mentalhappy.com
+[2026-12-23T15:15:03.416Z] [INFO] [MEMBERSHIP] {"groupId":"6b2be39a9c50c2e966a07ce6","isMember":false,"status":null,"isFollowing":false,"joinRequestStatus":null,"trial":{"available":true,"days":0.0104167},"openCheckout":null}
+[2026-12-23T15:15:03.424Z] [STEP] Opening dashboard
+[2026-12-23T15:15:05.399Z] [STEP] Searching for "PW_Group_20261223_150645_w12r0332dp9" — up to 5 attempts (fresh groups index slowly)
+[2026-12-23T15:15:05.405Z] [STEP] Searching for group: PW_Group_20261223_150645_w12r0332dp9
+[2026-12-23T15:15:08.134Z] [INFO] Search "PW_Group_20261223_150645_w12r0332dp9" settled: explore-grid data-state="ready"
+[2026-12-23T15:15:08.157Z] [SUCCESS] Group "PW_Group_20261223_150645_w12r0332dp9" found in Explore search (attempt 1/5)
+[2026-12-23T15:15:08.170Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261223_150645_w12r0332dp9
+[2026-12-23T15:15:08.170Z] [STEP] Clicking group card: PW_Group_20261223_150645_w12r0332dp9
+[2026-12-23T15:15:08.981Z] [SUCCESS] Group card clicked: PW_Group_20261223_150645_w12r0332dp9
+[2026-12-23T15:15:09.250Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2026-12-23T15:15:09.581Z] [STEP] Starting the free trial of "PW_Group_20261223_150645_w12r0332dp9"
+[2026-12-23T15:15:10.713Z] [INFO] Trial join answered 201: {"groupId":"6b2be39a9c50c2e966a07ce6","status":"TRIALING","role":"GROUP_MEMBER","joinedAt":"2026-12-23T15:15:10.174Z","trialEndsAt":"2026-12-23T15:30:10.177Z"}
+[2026-12-23T15:15:11.747Z] [SUCCESS] Trial started for "PW_Group_20261223_150645_w12r0332dp9"
+[2026-12-23T15:15:11.755Z] [STEP] Waiting for group page to load after payment redirect
+[2026-12-23T15:15:11.761Z] [SUCCESS] Group page loaded
+[2026-12-23T15:15:11.763Z] [STEP] Checking for post-join success modal
+[2026-12-23T15:15:11.995Z] [SUCCESS] Success modal handled
+[2026-12-23T15:15:11.995Z] [STEP] Verifying Conversations tab is visible
+[2026-12-23T15:15:12.128Z] [SUCCESS] Conversations tab visible — membership access confirmed
+[2026-12-23T15:15:13.962Z] [INFO] [MEMBERSHIP] {"groupId":"6b2be39a9c50c2e966a07ce6","isMember":true,"status":"TRIALING","isFollowing":false,"joinRequestStatus":null,"trial":{"available":false,"days":0.0104167},"openCheckout":null}
