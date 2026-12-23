@@ -1,0 +1,11 @@
+[2026-12-23T09:16:03.018Z] [STEP] Navigating to My Groups page
+[2026-12-23T09:16:03.762Z] [STEP] Waiting for My Groups page content
+[2026-12-23T09:16:05.428Z] [STEP] Clicking filter: Joined
+[2026-12-23T09:16:10.398Z] [SUCCESS] Filter "Joined" selected
+[2026-12-23T09:16:10.398Z] [ASSERT] Verifying "PW_Group_20261223_090354_w12r0096lgs" is not listed on the active tab
+[2026-12-23T09:16:10.398Z] [STEP] Waiting for group list to settle
+[2026-12-23T09:16:11.459Z] [SUCCESS] Group list settled — 0 card(s) on the active tab
+[2026-12-23T09:16:11.509Z] [SUCCESS] Confirmed absent: PW_Group_20261223_090354_w12r0096lgs
+[2026-12-23T09:16:11.512Z] [ASSERT] Verifying the room link of "PW_Group_20261223_090354_w12r0096lgs" (tab=conversations) does not let this user in
+[2026-12-23T09:16:14.717Z] [SUCCESS] Refused: the room link of "PW_Group_20261223_090354_w12r0096lgs" sent this user to /groups
+[2026-12-23T09:16:14.717Z] [SUCCESS] [MEMBER ACCESS] Revoked for "PW_Group_20261223_090354_w12r0096lgs" after deletion
