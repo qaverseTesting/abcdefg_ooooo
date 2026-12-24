@@ -1,9 +1,0 @@
-[2026-12-23T15:10:25.375Z] [STEP] Opening My Sessions ?tab=registered&status=upcoming
-[2026-12-23T15:10:32.845Z] [ASSERT] Verifying "PW_Session_20261223_150316_w0r0624dwg" is in My Sessions as Registered
-[2026-12-23T15:10:33.234Z] [SUCCESS] Listed with the Registered badge
-[2026-12-23T15:10:33.234Z] [STEP] Clicking Unregister in My Sessions: PW_Session_20261223_150316_w0r0624dwg
-[2026-12-23T15:10:35.443Z] [ASSERT] Verifying unregister confirmation for: PW_Session_20261223_150316_w0r0624dwg
-[2026-12-23T15:10:35.569Z] [STEP] Confirming unregister ("Yes, cancel")
-[2026-12-23T15:10:36.735Z] [ASSERT] Verifying toast message matching: no longer registered for this session
-[2026-12-23T15:10:36.793Z] [ASSERT] Verifying "PW_Session_20261223_150316_w0r0624dwg" is not in My Sessions
-[2026-12-23T15:10:37.221Z] [SUCCESS] Not listed
