@@ -1,0 +1,43 @@
+[2026-12-25T15:07:25.451Z] [STEP] Opening dashboard
+[2026-12-25T15:07:27.574Z] [STEP] Searching for "PW_Group_20261225_150008_w12r080782k" — up to 5 attempts (fresh groups index slowly)
+[2026-12-25T15:07:27.574Z] [STEP] Searching for group: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:31.390Z] [INFO] Search "PW_Group_20261225_150008_w12r080782k" settled: explore-grid data-state="ready"
+[2026-12-25T15:07:31.461Z] [SUCCESS] Group "PW_Group_20261225_150008_w12r080782k" found in Explore search (attempt 1/5)
+[2026-12-25T15:07:31.461Z] [STEP] Verifying group card content for: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:31.791Z] [SUCCESS] Group card content verified: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:39.471Z] [INFO] [FOLLOW CHECK] PW_Group_20261225_150008_w12r080782k: isUpcoming=false · Follow=false · Unfollow=false · Join=true · https://staging.mentalhappy.com/groups/pw_group_20261225_150008_w12r080782k
+[2026-12-25T15:07:39.553Z] [STEP] Verifying group side panel is visible
+[2026-12-25T15:07:39.622Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:39.622Z] [STEP] Clicking group card: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:40.683Z] [SUCCESS] Group card clicked: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:40.930Z] [SUCCESS] Group side panel opened
+[2026-12-25T15:07:41.034Z] [ASSERT] Verifying member-facing one-time price "$10 One time" for group: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:41.190Z] [SUCCESS] Member-facing one-time price verified: $10 One time
+[2026-12-25T15:07:41.437Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2026-12-25T15:07:41.457Z] [INFO] [CTA] One-Time 10: button "Join Group", price "$10 One time"
+[2026-12-25T15:07:41.464Z] [ASSERT] Verifying side panel explains the price: "Monthly group fee set by the support group leader. Cancel anytime"
+[2026-12-25T15:07:51.468Z] [STEP] Clicking join on "PW_Group_20261225_150008_w12r080782k" — detecting destination (checkout or group)
+[2026-12-25T15:07:52.071Z] [SUCCESS] Join destination for "PW_Group_20261225_150008_w12r080782k": checkout
+[2026-12-25T15:07:52.074Z] [STEP] Verifying checkout summary for: PW_Group_20261225_150008_w12r080782k
+[2026-12-25T15:07:57.474Z] [SUCCESS] Checkout summary verified
+[2026-12-25T15:07:57.474Z] [STEP] Verifying $3 platform fee is disclosed and added to the total
+[2026-12-25T15:07:58.167Z] [SUCCESS] Platform fee verified: $3 disclosed and included in the $13 total
+[2026-12-25T15:07:58.168Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-25T15:07:58.329Z] [SUCCESS] Stripe iframe verified
+[2026-12-25T15:07:58.329Z] [STEP] Filling Stripe payment details
+[2026-12-25T15:07:58.989Z] [STEP] Selecting country: US
+[2026-12-25T15:07:59.040Z] [SUCCESS] Country settled on US
+[2026-12-25T15:08:01.278Z] [SUCCESS] Stripe payment details filled
+[2026-12-25T15:08:01.280Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-25T15:08:01.564Z] [STEP] Answering Stripe's 3D Secure page: complete
+[2026-12-25T15:08:07.444Z] [SUCCESS] 3D Secure answered: complete
+[2026-12-25T15:08:12.612Z] [SUCCESS] Payment submitted
+[2026-12-25T15:08:12.629Z] [INFO] [PAYMENT] Stripe: succeeded, 1300 usd cents, 1 confirm request(s)
+[2026-12-25T15:08:12.647Z] [SUCCESS] [CHARGED] One-Time join (3D Secure): Stripe took exactly $13.00
+[2026-12-25T15:08:12.655Z] [STEP] Waiting for group page to load after payment redirect
+[2026-12-25T15:08:12.661Z] [SUCCESS] Group page loaded
+[2026-12-25T15:08:12.661Z] [STEP] Checking for post-join success modal
+[2026-12-25T15:08:13.173Z] [SUCCESS] Success modal handled
+[2026-12-25T15:08:13.173Z] [STEP] Verifying Conversations tab is visible
+[2026-12-25T15:08:13.387Z] [SUCCESS] Conversations tab visible — membership access confirmed
+[2026-12-25T15:08:13.388Z] [SUCCESS] Member joined and paid $10 one-time (+ platform fee)

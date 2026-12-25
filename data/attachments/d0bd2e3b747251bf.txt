@@ -1,0 +1,16 @@
+[2026-12-25T15:18:53.027Z] [ASSERT] Verifying the host's view of "PW_Session_20261225_151713_w0r02202tw"
+[2026-12-25T15:18:57.915Z] [ASSERT] Verifying the leader sees 1 booked and 1 attendee(s)
+[2026-12-25T15:18:58.066Z] [STEP] Navigating to Profile → Earnings
+[2026-12-25T15:19:01.382Z] [SUCCESS] Earnings page loaded
+[2026-12-25T15:19:01.382Z] [ASSERT] Verifying Session earnings shows $5 and one booked booking
+[2026-12-25T15:19:03.550Z] [INFO] [SESSION EARNINGS] 6b2e8905fa010c803d89a104: $5 · no bookings
+[2026-12-25T15:19:06.103Z] [STEP] Verifying session details page
+[2026-12-25T15:19:10.745Z] [SUCCESS] Session details page loaded: https://staging.mentalhappy.com/session/event/6b2e8905fa010c803d89a104
+[2026-12-25T15:19:10.745Z] [STEP] Deleting session
+[2026-12-25T15:19:14.133Z] [SUCCESS] Session deleted — left its page
+[2026-12-25T15:19:14.133Z] [SUCCESS] [CLEANUP] Deleted paid session "PW_Session_20261225_151713_w0r02202tw"
+[2026-12-25T15:19:15.079Z] [STEP] Verifying session details page
+[2026-12-25T15:19:18.654Z] [SUCCESS] Session details page loaded: https://staging.mentalhappy.com/session/event/6b2e8916fa010c803d89a45a
+[2026-12-25T15:19:18.654Z] [STEP] Deleting session
+[2026-12-25T15:19:21.321Z] [SUCCESS] Session deleted — left its page
+[2026-12-25T15:19:21.321Z] [SUCCESS] [CLEANUP] Deleted paid session "PW_Session_20261225_151713_w0r02212f3"
