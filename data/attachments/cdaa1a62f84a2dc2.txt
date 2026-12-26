@@ -1,0 +1,12 @@
+[2026-12-26T14:35:46.470Z] [STEP] Waiting for the resend cooldown to end
+[2026-12-26T14:35:46.492Z] [INFO] Countdown on screen: Resend In 00:00
+[2026-12-26T14:37:44.601Z] [SUCCESS] Resend OTP button clicked
+[2026-12-26T14:37:44.602Z] [ASSERT] Verifying toast message matching: /email sent/i
+[2026-12-26T14:37:45.097Z] [INFO] New countdown: Resend In 01:59
+[2026-12-26T14:37:45.098Z] [INFO] [OTP] Bypass active for pw_auto_mh_26143540tqhj@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-26T14:37:45.098Z] [STEP] Entering OTP: 456321
+[2026-12-26T14:37:45.098Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:37:45.212Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:37:45.470Z] [SUCCESS] OTP entered
+[2026-12-26T14:37:45.816Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-26T14:37:48.397Z] [SUCCESS] Phase 2 Complete: New OTP verified successfully.

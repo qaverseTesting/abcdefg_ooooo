@@ -1,0 +1,207 @@
+[2026-12-26T14:17:27.646Z] [STEP] Registering new leader with email: pw_auto_mh_26141727xn0d@mentalhappy.com
+[2026-12-26T14:17:27.647Z] [STEP] Navigating to Registration Page
+[2026-12-26T14:17:28.997Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:29.183Z] [SUCCESS] Registration Page loaded
+[2026-12-26T14:17:29.183Z] [STEP] Filling registration form for: pw_auto_mh_26141727xn0d@mentalhappy.com
+[2026-12-26T14:17:29.963Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:29.983Z] [STEP] Submitting registration form
+[2026-12-26T14:17:30.879Z] [SUCCESS] Registration form submitted
+[2026-12-26T14:17:30.879Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-26T14:17:34.747Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-26T14:17:34.747Z] [INFO] [OTP] Bypass active for pw_auto_mh_26141727xn0d@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-26T14:17:34.758Z] [STEP] Entering OTP: 456321
+[2026-12-26T14:17:34.758Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:35.509Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:36.066Z] [SUCCESS] OTP entered
+[2026-12-26T14:17:36.066Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-26T14:17:36.067Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-26T14:17:38.181Z] [SUCCESS] Leader registration and OTP verification completed
+[2026-12-26T14:17:38.181Z] [STEP] Selecting Leader role on Welcome page
+[2026-12-26T14:17:38.181Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-26T14:17:38.181Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:38.350Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-26T14:17:38.350Z] [STEP] Selecting path: Continue as a Group Leader
+[2026-12-26T14:17:38.350Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:38.555Z] [INFO] Clicked Continue as a Group Leader
+[2026-12-26T14:17:38.589Z] [SUCCESS] Group Leader path selected
+[2026-12-26T14:17:38.589Z] [STEP] Clicking Welcome Continue button
+[2026-12-26T14:17:38.589Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:39.184Z] [SUCCESS] Welcome Continue clicked
+[2026-12-26T14:17:39.184Z] [SUCCESS] Leader role selection completed
+[2026-12-26T14:17:39.184Z] [STEP] Completing Leader onboarding via SKIP path
+[2026-12-26T14:17:39.184Z] [STEP] Completing Leader onboarding via SKIP (Deep Check Flow)
+[2026-12-26T14:17:39.225Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:39.280Z] [INFO] Checking for Screen 2 (Survey) Skip option...
+[2026-12-26T14:17:39.308Z] [STEP] Clicking Onboarding Skip button
+[2026-12-26T14:17:39.308Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:17:45.538Z] [SUCCESS] Onboarding cleared successfully
+[2026-12-26T14:17:45.538Z] [SUCCESS] Leader onboarding (Skip) completed
+[2026-12-26T14:17:45.538Z] [STEP] Selecting Active Plan ($19)
+[2026-12-26T14:17:46.877Z] [STEP] Verifying Hosting Plan page content
+[2026-12-26T14:17:48.971Z] [SUCCESS] Hosting Plan page verification successful
+[2026-12-26T14:17:48.971Z] [STEP] Selecting Active Group Plan
+[2026-12-26T14:17:49.704Z] [STEP] Verifying the plan selection landed on the checkout
+[2026-12-26T14:17:50.033Z] [SUCCESS] Checkout page reached
+[2026-12-26T14:17:50.033Z] [SUCCESS] Plan selected, landed on the checkout
+[2026-12-26T14:17:50.033Z] [STEP] Completing Stripe Payment
+[2026-12-26T14:17:50.033Z] [STEP] Verifying Stripe form visibility
+[2026-12-26T14:17:59.990Z] [SUCCESS] Stripe form verified — ready after 10.0s
+[2026-12-26T14:17:59.990Z] [STEP] Filling Stripe payment details
+[2026-12-26T14:18:00.105Z] [STEP] Selecting country: US
+[2026-12-26T14:18:00.223Z] [SUCCESS] Country settled on US
+[2026-12-26T14:18:03.625Z] [SUCCESS] Stripe payment details filled
+[2026-12-26T14:18:03.626Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-26T14:18:07.038Z] [SUCCESS] Payment submitted
+[2026-12-26T14:18:07.046Z] [INFO] [PAYMENT] Stripe: succeeded, 1900 usd cents, 1 confirm request(s)
+[2026-12-26T14:18:07.046Z] [SUCCESS] Stripe payment submitted
+[2026-12-26T14:18:07.046Z] [STEP] Verifying Payment Success (Redirect or Popup)
+[2026-12-26T14:18:09.588Z] [INFO] Payment landing state: popup — https://staging.mentalhappy.com/welcome/hosting-payment?plan=ACTIVE_GROUP&period=monthly&returnTo=%2Fgroups
+[2026-12-26T14:18:09.588Z] [STEP] Verifying Payment Success popup visibility
+[2026-12-26T14:18:09.763Z] [SUCCESS] Payment Success popup verified
+[2026-12-26T14:18:09.763Z] [STEP] Clicking "Do this later"
+[2026-12-26T14:18:11.345Z] [SUCCESS] Success popup dismissed via Do this later
+[2026-12-26T14:18:11.350Z] [SUCCESS] Subscription completed and reached target page.
+[2026-12-26T14:18:11.351Z] [STEP] Creating group: PW_Group_20261226_141727_w9r0646voo
+[2026-12-26T14:18:11.351Z] [STEP] Opening Profile → Earnings and clicking Create Group
+[2026-12-26T14:18:15.302Z] [ASSERT] Create Group page is loaded
+[2026-12-26T14:18:15.302Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-26T14:18:16.944Z] [STEP] Filling Group Name
+[2026-12-26T14:18:17.247Z] [STEP] Filling Group Description
+[2026-12-26T14:18:18.375Z] [STEP] Uploading Cover Image
+[2026-12-26T14:18:18.609Z] [SUCCESS] Cover image uploaded
+[2026-12-26T14:18:18.609Z] [STEP] Choosing the main topic (first option)
+[2026-12-26T14:18:18.975Z] [STEP] Choosing a tag of that topic (first option)
+[2026-12-26T14:18:19.538Z] [SUCCESS] Main topic and tag chosen
+[2026-12-26T14:18:19.538Z] [STEP] Clicking Continue
+[2026-12-26T14:18:19.717Z] [INFO] Professional Background tab detected — completing required fields
+[2026-12-26T14:18:19.717Z] [STEP] Filling Professional Background tab
+[2026-12-26T14:18:19.717Z] [STEP] Uploading Profile Photo
+[2026-12-26T14:18:19.824Z] [SUCCESS] Profile photo uploaded
+[2026-12-26T14:18:19.824Z] [STEP] Selecting Professional Role
+[2026-12-26T14:18:20.148Z] [SUCCESS] Professional Role selected
+[2026-12-26T14:18:20.148Z] [STEP] Filling Professional Bio
+[2026-12-26T14:18:21.396Z] [SUCCESS] Professional Bio filled
+[2026-12-26T14:18:21.397Z] [STEP] Clicking Continue
+[2026-12-26T14:18:21.643Z] [INFO] Pricing Model tab detected — selecting "Free"
+[2026-12-26T14:18:21.643Z] [STEP] Selecting "Free" Pricing Model
+[2026-12-26T14:18:21.812Z] [SUCCESS] Free pricing model selected
+[2026-12-26T14:18:21.812Z] [STEP] Clicking Continue
+[2026-12-26T14:18:22.033Z] [STEP] Clicking Launch Group
+[2026-12-26T14:18:22.286Z] [SUCCESS] Group creation flow completed for: PW_Group_20261226_141727_w9r0646voo
+[2026-12-26T14:18:22.286Z] [STEP] Navigating to Sessions from Group Details
+[2026-12-26T14:18:22.286Z] [STEP] Navigating to Sessions tab
+[2026-12-26T14:18:28.785Z] [SUCCESS] Sessions tab active
+[2026-12-26T14:18:28.785Z] [SUCCESS] Leader ready with an active group on the Sessions tab
+[2026-12-26T14:18:28.789Z] [STEP] Opening Schedule Session modal
+[2026-12-26T14:18:29.617Z] [STEP] Waiting for Create Session modal
+[2026-12-26T14:18:29.717Z] [SUCCESS] Create Session modal visible
+[2026-12-26T14:18:29.717Z] [STEP] Filling Create Session form
+[2026-12-26T14:18:29.717Z] [STEP] Setting session date to next day
+[2026-12-26T14:18:32.275Z] [INFO] Session date set to 27 December, 2026
+[2026-12-26T14:18:32.275Z] [STEP] Ensuring timezone is selected
+[2026-12-26T14:18:32.735Z] [INFO] Searching for timezone "Pacific"
+[2026-12-26T14:18:33.616Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-26T14:18:33.616Z] [STEP] Setting session time
+[2026-12-26T14:18:35.068Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-26T14:18:35.100Z] [INFO] Filling description editor
+[2026-12-26T14:18:36.123Z] [STEP] Setting session visibility: Private
+[2026-12-26T14:18:36.258Z] [STEP] Setting session price: Free
+[2026-12-26T14:18:36.426Z] [SUCCESS] Form filling completed
+[2026-12-26T14:18:36.427Z] [INFO] Clearing title
+[2026-12-26T14:18:36.944Z] [STEP] Pressing Schedule Now on an invalid form — it must be refused
+[2026-12-26T14:18:39.128Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-26T14:18:39.167Z] [SUCCESS] Missing title refused
+[2026-12-26T14:18:39.169Z] [STEP] Closing Create Session modal
+[2026-12-26T14:18:39.280Z] [SUCCESS] Create Session modal closed
+[2026-12-26T14:18:39.281Z] [STEP] Opening Schedule Session modal
+[2026-12-26T14:18:39.733Z] [STEP] Waiting for Create Session modal
+[2026-12-26T14:18:39.849Z] [SUCCESS] Create Session modal visible
+[2026-12-26T14:18:39.849Z] [STEP] Filling Create Session form
+[2026-12-26T14:18:39.849Z] [STEP] Setting session date to next day
+[2026-12-26T14:18:42.116Z] [INFO] Session date set to 27 December, 2026
+[2026-12-26T14:18:42.116Z] [STEP] Ensuring timezone is selected
+[2026-12-26T14:18:42.572Z] [INFO] Searching for timezone "Pacific"
+[2026-12-26T14:18:43.606Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-26T14:18:43.606Z] [STEP] Setting session time
+[2026-12-26T14:18:45.229Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-26T14:18:45.244Z] [INFO] Filling description editor
+[2026-12-26T14:18:46.233Z] [STEP] Setting session visibility: Private
+[2026-12-26T14:18:46.409Z] [STEP] Setting session price: Free
+[2026-12-26T14:18:46.725Z] [SUCCESS] Form filling completed
+[2026-12-26T14:18:46.725Z] [INFO] Setting start time: 11:00 AM
+[2026-12-26T14:18:47.542Z] [INFO] Setting end time: 10:00 AM
+[2026-12-26T14:18:48.479Z] [STEP] Pressing Schedule Now on an invalid form — it must be refused
+[2026-12-26T14:18:50.566Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-26T14:18:50.578Z] [SUCCESS] Start after end refused
+[2026-12-26T14:18:50.578Z] [STEP] Closing Create Session modal
+[2026-12-26T14:18:50.669Z] [SUCCESS] Create Session modal closed
+[2026-12-26T14:18:50.672Z] [STEP] Opening Schedule Session modal
+[2026-12-26T14:18:51.107Z] [STEP] Waiting for Create Session modal
+[2026-12-26T14:18:51.196Z] [SUCCESS] Create Session modal visible
+[2026-12-26T14:18:51.197Z] [STEP] Filling Create Session form
+[2026-12-26T14:18:51.197Z] [STEP] Setting session date to next day
+[2026-12-26T14:18:52.713Z] [INFO] Session date set to 27 December, 2026
+[2026-12-26T14:18:52.713Z] [STEP] Ensuring timezone is selected
+[2026-12-26T14:18:53.010Z] [INFO] Searching for timezone "Pacific"
+[2026-12-26T14:18:53.665Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-26T14:18:53.665Z] [STEP] Setting session time
+[2026-12-26T14:18:55.159Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-26T14:18:55.212Z] [INFO] Filling description editor
+[2026-12-26T14:18:56.441Z] [STEP] Setting session visibility: Private
+[2026-12-26T14:18:56.831Z] [STEP] Setting session price: Free
+[2026-12-26T14:18:57.190Z] [SUCCESS] Form filling completed
+[2026-12-26T14:18:57.191Z] [INFO] Setting start time: 10:00 AM
+[2026-12-26T14:18:58.270Z] [INFO] Setting end time: 10:00 AM
+[2026-12-26T14:18:59.377Z] [STEP] Pressing Schedule Now on an invalid form — it must be refused
+[2026-12-26T14:19:01.431Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-26T14:19:01.441Z] [SUCCESS] Equal start and end refused
+[2026-12-26T14:19:01.441Z] [STEP] Closing Create Session modal
+[2026-12-26T14:19:01.485Z] [SUCCESS] Create Session modal closed
+[2026-12-26T14:19:01.486Z] [STEP] Opening Schedule Session modal
+[2026-12-26T14:19:01.980Z] [STEP] Waiting for Create Session modal
+[2026-12-26T14:19:02.257Z] [SUCCESS] Create Session modal visible
+[2026-12-26T14:19:02.258Z] [STEP] Filling Create Session form
+[2026-12-26T14:19:02.258Z] [STEP] Setting session date to next day
+[2026-12-26T14:19:04.113Z] [INFO] Session date set to 27 December, 2026
+[2026-12-26T14:19:04.113Z] [STEP] Ensuring timezone is selected
+[2026-12-26T14:19:04.576Z] [INFO] Searching for timezone "Pacific"
+[2026-12-26T14:19:05.362Z] [INFO] Timezone selection attempted via keyboard
+[2026-12-26T14:19:05.362Z] [STEP] Setting session time
+[2026-12-26T14:19:06.583Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-26T14:19:06.619Z] [INFO] Filling description editor
+[2026-12-26T14:19:07.632Z] [STEP] Setting session visibility: Private
+[2026-12-26T14:19:07.755Z] [STEP] Setting session price: Free
+[2026-12-26T14:19:07.949Z] [SUCCESS] Form filling completed
+[2026-12-26T14:19:07.950Z] [INFO] Clearing date
+[2026-12-26T14:19:08.370Z] [STEP] Pressing Schedule Now on an invalid form — it must be refused
+[2026-12-26T14:19:10.422Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-26T14:19:10.443Z] [SUCCESS] Cleared date refused
+[2026-12-26T14:19:10.443Z] [STEP] Closing Create Session modal
+[2026-12-26T14:19:10.530Z] [SUCCESS] Create Session modal closed
+[2026-12-26T14:19:10.531Z] [STEP] Opening Schedule Session modal
+[2026-12-26T14:19:10.949Z] [STEP] Waiting for Create Session modal
+[2026-12-26T14:19:11.056Z] [SUCCESS] Create Session modal visible
+[2026-12-26T14:19:11.056Z] [STEP] Filling Create Session form
+[2026-12-26T14:19:11.056Z] [STEP] Setting session date to next day
+[2026-12-26T14:19:13.323Z] [INFO] Session date set to 27 December, 2026
+[2026-12-26T14:19:13.324Z] [STEP] Selecting a timezone on the browser's offset
+[2026-12-26T14:19:15.251Z] [INFO] Timezone Africa/Abidjan (browser: UTC)
+[2026-12-26T14:19:15.251Z] [STEP] Setting session time
+[2026-12-26T14:19:16.957Z] [INFO] Session time set to 10:00 AM – 11:00 AM
+[2026-12-26T14:19:16.972Z] [INFO] Filling description editor
+[2026-12-26T14:19:18.645Z] [STEP] Setting session visibility: Private
+[2026-12-26T14:19:18.958Z] [STEP] Setting session price: Free
+[2026-12-26T14:19:19.368Z] [SUCCESS] Form filling completed
+[2026-12-26T14:19:23.468Z] [INFO] Session set to 26 December, 2026 1:50 PM–2:20 PM Africa/Abidjan (starts in -1763s)
+[2026-12-26T14:19:23.468Z] [STEP] Submitting session
+[2026-12-26T14:19:24.725Z] [ASSERT] Verifying Create Session modal remains open
+[2026-12-26T14:19:24.753Z] [STEP] Closing Create Session modal
+[2026-12-26T14:19:25.089Z] [SUCCESS] Create Session modal closed
+[2026-12-26T14:19:25.089Z] [ASSERT] Verifying session is no longer listed: PW_Session_20261226_141911_w9r0056ma7
+[2026-12-26T14:19:25.090Z] [ASSERT] Verifying session is absent: PW_Session_20261226_141911_w9r0056ma7
+[2026-12-26T14:19:25.090Z] [INFO] Checking sessions on: https://staging.mentalhappy.com/groups/pw_group_20261226_141727_w9r0646voo/room?tab=sessions
+[2026-12-26T14:19:25.090Z] [STEP] Opening Sessions tab
+[2026-12-26T14:19:25.381Z] [SUCCESS] Sessions tab is active
+[2026-12-26T14:19:25.381Z] [STEP] Waiting for session list to settle
+[2026-12-26T14:19:25.612Z] [SUCCESS] Session list settled — 0 session(s)
+[2026-12-26T14:19:25.697Z] [SUCCESS] Past-dated session rejected and not created

@@ -1,0 +1,216 @@
+# Page snapshot
+
+```yaml
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - link [ref=e5] [cursor=pointer]:
+          - /url: /groups
+          - img [ref=e6]
+          - paragraph [ref=e8]: All Groups
+        - button [ref=e10] [cursor=pointer]:
+          - generic:
+            - button:
+              - generic:
+                - img
+              - paragraph: AMActiveGroupV2
+              - img
+        - button [ref=e12] [cursor=pointer]:
+          - generic:
+            - generic:
+              - img
+      - tablist [ref=e13]:
+        - tab [ref=e14] [cursor=pointer]:
+          - img [ref=e15]
+          - paragraph [ref=e20]: Leader Space
+        - tab [ref=e21] [cursor=pointer]:
+          - img [ref=e22]
+          - paragraph [ref=e25]: Conversations
+        - tab [selected] [ref=e26] [cursor=pointer]:
+          - img [ref=e27]
+          - paragraph [ref=e29]: Sessions
+        - tab [ref=e30] [cursor=pointer]:
+          - img [ref=e31]
+          - paragraph [ref=e36]: Members
+        - tab [ref=e37] [cursor=pointer]:
+          - img [ref=e38]
+          - paragraph [ref=e40]: About
+        - tab [ref=e41] [cursor=pointer]:
+          - img [ref=e42]
+          - paragraph [ref=e45]: Settings
+    - generic [ref=e46]:
+      - navigation [ref=e47]:
+        - link [ref=e48] [cursor=pointer]:
+          - /url: /groups/amactivegroupv2/room
+      - generic [ref=e51]:
+        - generic [ref=e52]:
+          - generic [ref=e53]:
+            - button [pressed] [ref=e54] [cursor=pointer]:
+              - text: All Sessions
+              - generic [ref=e55]: (2)
+            - button [ref=e56] [cursor=pointer]:
+              - text: Starting Soon
+              - generic [ref=e57]: (0)
+            - button [ref=e58] [cursor=pointer]:
+              - text: Live
+              - generic [ref=e59]: (0)
+            - button [ref=e60] [cursor=pointer]:
+              - text: Upcoming
+              - generic [ref=e61]: (0)
+            - button [ref=e62] [cursor=pointer]:
+              - text: Ended
+              - generic [ref=e63]: (2)
+          - button [ref=e64] [cursor=pointer]:
+            - img [ref=e66]
+            - text: Schedule a Session
+        - generic [ref=e69]:
+          - generic [ref=e70] [cursor=pointer]:
+            - generic [ref=e71]:
+              - generic [ref=e72]:
+                - generic [ref=e73]: Ended
+                - img [ref=e75]
+              - img [ref=e78]:
+                - img [ref=e79]
+            - generic [ref=e81]:
+              - paragraph [ref=e82]: PW_Session_20261126_181026_w0r0041gob
+              - generic [ref=e83]:
+                - img [ref=e84]
+                - paragraph [ref=e86]: Sun, Nov 29, 2026 · 10:00 AM GMT-11
+            - generic [ref=e87]:
+              - paragraph [ref=e90]: Auto Leader
+              - generic [ref=e91]:
+                - img [ref=e92]
+                - paragraph [ref=e97]: "0"
+            - button [ref=e98]: View Dates
+          - generic [ref=e99] [cursor=pointer]:
+            - generic [ref=e100]:
+              - generic [ref=e101]:
+                - generic [ref=e102]: Ended
+                - img [ref=e104]
+              - img [ref=e107]:
+                - img [ref=e108]
+            - generic [ref=e110]:
+              - paragraph [ref=e111]: PW_Session_20261126_181026_w0r00425ps
+              - generic [ref=e112]:
+                - img [ref=e113]
+                - paragraph [ref=e115]: Thu, Nov 26, 2026 · 6:14 PM GMT
+            - generic [ref=e116]:
+              - paragraph [ref=e119]: Auto Leader
+              - generic [ref=e120]:
+                - img [ref=e121]
+                - paragraph [ref=e126]: "0"
+            - button [ref=e127]: View Dates
+  - alert [ref=e128]
+  - generic:
+    - region
+    - region
+    - region
+    - region
+    - region
+    - region
+  - dialog "Schedule Session" [ref=e131]:
+    - generic [ref=e132]:
+      - paragraph [ref=e134]: Schedule a session
+      - button "Close" [ref=e135] [cursor=pointer]:
+        - img [ref=e136]
+    - generic [ref=e139]:
+      - generic [ref=e142]:
+        - group [ref=e143]:
+          - generic [ref=e144]: Session Type*
+          - radiogroup [ref=e145]:
+            - generic [ref=e146]:
+              - generic [ref=e147] [cursor=pointer]:
+                - radio "One-time" [checked] [ref=e148]
+                - generic [ref=e150]: One-time
+              - generic [ref=e151] [cursor=pointer]:
+                - radio "Recurring" [ref=e152]
+                - generic [ref=e154]: Recurring
+        - group [ref=e155]:
+          - generic [ref=e156]: Sessions must be at least 30 minutes long. Times are scheduled in your local timezone
+          - generic [ref=e158]:
+            - generic [ref=e159]: Day*
+            - group [ref=e161]:
+              - generic [ref=e162]:
+                - generic [ref=e165]:
+                  - alert [ref=e166]
+                  - textbox [ref=e167]: 26 December, 2026
+                - img "date-picker" [ref=e169]
+              - generic [ref=e170]: Choose a date.
+          - generic [ref=e171]:
+            - generic [ref=e173]:
+              - generic [ref=e174]: From*
+              - group [ref=e176]:
+                - generic [ref=e180]:
+                  - alert [ref=e181]
+                  - textbox [ref=e182]: 3:00 PM
+            - generic [ref=e184]:
+              - generic [ref=e185]: To*
+              - group [ref=e187]:
+                - generic [ref=e191]:
+                  - alert [ref=e192]
+                  - textbox [ref=e193]: 4:00 PM
+          - group [ref=e194]:
+            - generic [ref=e195]:
+              - generic [ref=e196]: Time Zone
+              - generic [ref=e200]:
+                - generic [ref=e201]:
+                  - generic [ref=e202]: Select timezone
+                  - combobox "Session timezone" [ref=e204]
+                - img [ref=e208]
+        - group [ref=e210]:
+          - generic [ref=e211]: Session Title*
+          - textbox "Session Title" [ref=e212]:
+            - /placeholder: e.g. Saying no without guilt
+        - group [ref=e213]:
+          - generic [ref=e214]: Session Description*
+          - generic [ref=e216]:
+            - generic [ref=e217]:
+              - textbox [ref=e220]
+              - paragraph: Describe what this session will cover and what participants can expect.
+            - generic [ref=e222]:
+              - button "Bold" [ref=e223] [cursor=pointer]:
+                - img [ref=e224]
+              - button "Italic" [ref=e227] [cursor=pointer]:
+                - img [ref=e228]
+              - button "Unordered list" [ref=e230] [cursor=pointer]:
+                - img [ref=e231]
+              - button "Ordered list" [ref=e232] [cursor=pointer]:
+                - img [ref=e233]
+        - group [ref=e236]:
+          - generic [ref=e237]: Select Tags
+          - generic [ref=e238]: This helps make your group more Discoverable
+          - button "Select tags for session" [ref=e239] [cursor=pointer]:
+            - paragraph [ref=e240]: Select Tags
+          - generic:
+            - list
+        - group [ref=e242]:
+          - generic [ref=e243]: Who can see this session?
+          - generic [ref=e244]: Pick one to continue.
+          - radiogroup "Who can see this session?" [ref=e245]:
+            - radio "Private" [ref=e246] [cursor=pointer]:
+              - generic [ref=e247]:
+                - img [ref=e248]
+                - generic [ref=e251]:
+                  - paragraph [ref=e253]: Private
+                  - paragraph [ref=e254]: Only members of your group can see this session. It won't appear on Explore.
+            - radio "Discoverable" [ref=e256] [cursor=pointer]:
+              - generic [ref=e257]:
+                - img [ref=e258]
+                - generic [ref=e261]:
+                  - paragraph [ref=e263]: Discoverable
+                  - paragraph [ref=e264]: Anyone on MentalHappy can find this session on Explore and your group page. People must join your group to attend.
+        - group [ref=e267]:
+          - generic [ref=e268]: Is this session free or paid?
+          - generic [ref=e269]: Pick one to continue. It can't be changed after the session is created.
+          - radiogroup "Is this session free or paid?" [ref=e270]:
+            - radio "Free" [ref=e271] [cursor=pointer]:
+              - generic [ref=e273]:
+                - paragraph [ref=e274]: Free
+                - paragraph [ref=e275]: Free for group members.
+            - radio "Paid" [ref=e277] [cursor=pointer]:
+              - generic [ref=e279]:
+                - paragraph [ref=e280]: Paid
+                - paragraph [ref=e281]: Members pay to save their spot.
+      - button "Schedule session now" [disabled] [ref=e284]: Schedule Session
+```
