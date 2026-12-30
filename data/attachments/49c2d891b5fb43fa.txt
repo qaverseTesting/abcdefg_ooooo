@@ -1,0 +1,78 @@
+[2026-12-30T15:29:03.030Z] [INFO] [MEMBER] Registering "refund-recovery" member: pw_auto_mh_30152902xm14@mentalhappy.com
+[2026-12-30T15:29:03.033Z] [STEP] Submitting member registration form for: pw_auto_mh_30152902xm14@mentalhappy.com
+[2026-12-30T15:29:03.034Z] [STEP] Navigating to Registration Page
+[2026-12-30T15:29:04.397Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:04.755Z] [SUCCESS] Registration Page loaded
+[2026-12-30T15:29:04.755Z] [STEP] Filling registration form for: pw_auto_mh_30152902xm14@mentalhappy.com
+[2026-12-30T15:29:05.810Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:05.818Z] [STEP] Submitting registration form
+[2026-12-30T15:29:06.291Z] [SUCCESS] Registration form submitted
+[2026-12-30T15:29:06.291Z] [STEP] Waiting for OTP entry page to be ready
+[2026-12-30T15:29:09.116Z] [SUCCESS] OTP entry page is ready — registration email was sent
+[2026-12-30T15:29:09.116Z] [SUCCESS] Registration form submitted, OTP page reached
+[2026-12-30T15:29:09.117Z] [STEP] Verifying email for: pw_auto_mh_30152902xm14@mentalhappy.com
+[2026-12-30T15:29:09.117Z] [INFO] [OTP] Bypass active for pw_auto_mh_30152902xm14@mentalhappy.com. Returning fixed validation code: 456321
+[2026-12-30T15:29:09.120Z] [STEP] Entering OTP: 456321
+[2026-12-30T15:29:09.120Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:09.382Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:09.735Z] [SUCCESS] OTP entered
+[2026-12-30T15:29:09.735Z] [STEP] Submitting OTP and syncing Parallel UI Events
+[2026-12-30T15:29:09.740Z] [ASSERT] Verifying toast message matching: /Email Verified Successfully/i
+[2026-12-30T15:29:11.779Z] [SUCCESS] Email verification (OTP) successful
+[2026-12-30T15:29:11.779Z] [STEP] Selecting Member role on Welcome page
+[2026-12-30T15:29:11.780Z] [STEP] Verifying Welcome Page is displayed
+[2026-12-30T15:29:11.780Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:11.942Z] [SUCCESS] Welcome Page verification successful (Role buttons visible)
+[2026-12-30T15:29:11.942Z] [STEP] Selecting path: Explore Support Groups
+[2026-12-30T15:29:11.942Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:12.135Z] [INFO] Clicked Explore support groups
+[2026-12-30T15:29:12.162Z] [SUCCESS] Explore Support Groups path selected
+[2026-12-30T15:29:12.162Z] [STEP] Clicking Welcome Continue button
+[2026-12-30T15:29:12.162Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:12.473Z] [SUCCESS] Welcome Continue clicked
+[2026-12-30T15:29:12.473Z] [SUCCESS] Role selection completed
+[2026-12-30T15:29:12.473Z] [STEP] Completing Member onboarding via SKIP path
+[2026-12-30T15:29:12.506Z] [STEP] Completing Member onboarding via SKIP
+[2026-12-30T15:29:12.507Z] [STEP] Clicking Onboarding Skip button
+[2026-12-30T15:29:12.507Z] [STEP] Clearing 3rd-party overlays for clean interaction
+[2026-12-30T15:29:14.281Z] [SUCCESS] Redirected to Dashboard via Skip
+[2026-12-30T15:29:14.281Z] [SUCCESS] Member onboarding (Skip) completed
+[2026-12-30T15:29:14.281Z] [SUCCESS] [MEMBER] "refund-recovery" member ready: pw_auto_mh_30152902xm14@mentalhappy.com
+[2026-12-30T15:29:14.283Z] [STEP] Opening dashboard
+[2026-12-30T15:29:16.641Z] [STEP] Searching for "PW_Group_20261230_152340_w13r0715gb0" — up to 5 attempts (fresh groups index slowly)
+[2026-12-30T15:29:16.641Z] [STEP] Searching for group: PW_Group_20261230_152340_w13r0715gb0
+[2026-12-30T15:29:18.778Z] [INFO] Search "PW_Group_20261230_152340_w13r0715gb0" settled: explore-grid data-state="ready"
+[2026-12-30T15:29:18.958Z] [SUCCESS] Group "PW_Group_20261230_152340_w13r0715gb0" found in Explore search (attempt 1/5)
+[2026-12-30T15:29:18.958Z] [STEP] Verifying group card content for: PW_Group_20261230_152340_w13r0715gb0
+[2026-12-30T15:29:19.070Z] [SUCCESS] Group card content verified: PW_Group_20261230_152340_w13r0715gb0
+[2026-12-30T15:29:19.091Z] [INFO] Side panel not open — clicking card to open: PW_Group_20261230_152340_w13r0715gb0
+[2026-12-30T15:29:19.091Z] [STEP] Clicking group card: PW_Group_20261230_152340_w13r0715gb0
+[2026-12-30T15:29:19.708Z] [SUCCESS] Group card clicked: PW_Group_20261230_152340_w13r0715gb0
+[2026-12-30T15:29:20.222Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2026-12-30T15:29:20.276Z] [INFO] [CTA] Monthly $5: button "Join Group", price "$5/month"
+[2026-12-30T15:29:25.649Z] [INFO] [FOLLOW CHECK] PW_Group_20261230_152340_w13r0715gb0: isUpcoming=false · Follow=false · Unfollow=false · Join=true · https://staging.mentalhappy.com/groups/pw_group_20261230_152340_w13r0715gb0
+[2026-12-30T15:29:25.721Z] [STEP] Navigating to Profile → Earnings
+[2026-12-30T15:29:29.851Z] [SUCCESS] Earnings page loaded
+[2026-12-30T15:29:30.368Z] [INFO] Earnings — available: $5148.66, pending: $54.96
+[2026-12-30T15:29:30.368Z] [INFO] [REFUND] pending at run start $0, immediately before the monthly payment $54.96 — the difference is money the matrix block put there
+[2026-12-30T15:29:30.374Z] [STEP] Clicking join and waiting for payment redirect
+[2026-12-30T15:29:31.040Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2026-12-30T15:29:31.125Z] [SUCCESS] Redirected to payment page
+[2026-12-30T15:29:31.126Z] [STEP] Verifying $3 platform fee is disclosed and added to the total
+[2026-12-30T15:29:36.681Z] [SUCCESS] Platform fee verified: $3 disclosed and included in the $8 total
+[2026-12-30T15:29:36.682Z] [STEP] Verifying Stripe iframe is visible
+[2026-12-30T15:29:37.139Z] [SUCCESS] Stripe iframe verified
+[2026-12-30T15:29:37.139Z] [STEP] Filling Stripe payment details
+[2026-12-30T15:29:37.976Z] [STEP] Selecting country: US
+[2026-12-30T15:29:38.211Z] [SUCCESS] Country settled on US
+[2026-12-30T15:29:40.940Z] [SUCCESS] Stripe payment details filled
+[2026-12-30T15:29:40.942Z] [STEP] Submitting payment (attempt 1/3)
+[2026-12-30T15:29:45.237Z] [SUCCESS] Payment submitted
+[2026-12-30T15:29:45.247Z] [INFO] [PAYMENT] Stripe: succeeded, 800 usd cents, 1 confirm request(s)
+[2026-12-30T15:29:45.255Z] [SUCCESS] [CHARGED] Monthly join: Stripe took exactly $8.00
+[2026-12-30T15:29:45.257Z] [SUCCESS] Member paid $5/month (+ platform fee) for "PW_Group_20261230_152340_w13r0715gb0"
+[2026-12-30T15:29:45.258Z] [STEP] Navigating to Profile → Earnings
+[2026-12-30T15:29:48.844Z] [SUCCESS] Earnings page loaded
+[2026-12-30T15:29:48.983Z] [INFO] Earnings — available: $5148.66, pending: $59.43
+[2026-12-30T15:29:48.983Z] [INFO] [REFUND] attempt 1/6 — pending $59.43, available $5148.66
+[2026-12-30T15:29:48.983Z] [INFO] [REFUND] pending beforeThisPayment=$54.96 afterPayment=$59.43 (run start was $0)
