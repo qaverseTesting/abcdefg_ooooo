@@ -1,0 +1,26 @@
+[2026-12-31T15:34:22.725Z] [INFO] Attempting login for user: pw_auto_mh_leader@mailinator.com | Password: [hidden, 8 chars] (expectSuccess: true)
+[2026-12-31T15:34:27.015Z] [SUCCESS] Login successful. Landed on: https://staging.mentalhappy.com/groups
+[2026-12-31T15:34:27.015Z] [SUCCESS] [RECOVERY] Leader session rebuilt
+[2026-12-31T15:34:27.028Z] [STEP] Opening group Settings tab for: pw_group_20261231_153046_w13r0231kck
+[2026-12-31T15:34:33.216Z] [SUCCESS] Group Settings tab loaded
+[2026-12-31T15:34:33.216Z] [STEP] Clicking "Change Pricing Model"
+[2026-12-31T15:34:33.450Z] [SUCCESS] "Change Pricing Model" clicked
+[2026-12-31T15:34:33.450Z] [STEP] Verifying Update Group Pricing page loaded
+[2026-12-31T15:34:35.096Z] [SUCCESS] Update Group Pricing page loaded
+[2026-12-31T15:34:35.096Z] [STEP] Selecting "Monthly Subscription" pricing model
+[2026-12-31T15:34:35.413Z] [SUCCESS] Monthly Subscription selected
+[2026-12-31T15:34:35.413Z] [STEP] Entering monthly price: $5
+[2026-12-31T15:34:35.567Z] [SUCCESS] Monthly price set to $5
+[2026-12-31T15:34:35.567Z] [STEP] Clicking "Update Pricing"
+[2026-12-31T15:34:35.799Z] [SUCCESS] "Update Pricing" clicked — confirmation dialog opened
+[2026-12-31T15:34:35.799Z] [STEP] Clicking "Apply Changes"
+[2026-12-31T15:34:38.588Z] [SUCCESS] "Apply Changes" clicked — confirmation dialog closed
+[2026-12-31T15:34:38.590Z] [STEP] Opening group Settings tab for: pw_group_20261231_153046_w13r0231kck
+[2026-12-31T15:34:43.853Z] [SUCCESS] Group Settings tab loaded
+[2026-12-31T15:34:43.853Z] [STEP] Setting the group's free trial ON
+[2026-12-31T15:34:44.813Z] [SUCCESS] Free trial is ON
+[2026-12-31T15:34:44.813Z] [STEP] Opening group Settings tab for: pw_group_20261231_153046_w13r0231kck
+[2026-12-31T15:34:48.691Z] [SUCCESS] Group Settings tab loaded
+[2026-12-31T15:34:48.737Z] [SUCCESS] Free trial is ON
+[2026-12-31T15:34:48.737Z] [ASSERT] Verifying monthly pricing summary: Monthly Paid $5/Month
+[2026-12-31T15:34:48.797Z] [SUCCESS] Monthly pricing summary verified: $5/Month
