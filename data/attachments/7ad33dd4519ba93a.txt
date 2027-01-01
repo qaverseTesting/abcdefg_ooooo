@@ -1,0 +1,48 @@
+[2027-01-01T16:01:20.969Z] [STEP] Opening dashboard
+[2027-01-01T16:01:22.821Z] [STEP] Searching for "PW_Group_20270101_160029_w13r07819ns" — up to 5 attempts (fresh groups index slowly)
+[2027-01-01T16:01:22.821Z] [STEP] Searching for group: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:01:24.642Z] [INFO] Search "PW_Group_20270101_160029_w13r07819ns" settled: explore-grid data-state="ready"
+[2027-01-01T16:01:24.662Z] [SUCCESS] Group "PW_Group_20270101_160029_w13r07819ns" found in Explore search (attempt 1/5)
+[2027-01-01T16:01:24.663Z] [STEP] Verifying group card content for: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:01:24.700Z] [SUCCESS] Group card content verified: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:01:29.030Z] [INFO] [FOLLOW CHECK] PW_Group_20270101_160029_w13r07819ns: isUpcoming=false · Follow=false · Unfollow=false · Join=true · https://staging.mentalhappy.com/groups/pw_group_20270101_160029_w13r07819ns
+[2027-01-01T16:01:29.054Z] [STEP] Verifying join CTA is visible and enabled
+[2027-01-01T16:01:29.100Z] [INFO] Side panel not open — clicking card to open: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:01:29.101Z] [STEP] Clicking group card: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:01:29.709Z] [SUCCESS] Group card clicked: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:01:29.955Z] [SUCCESS] Join CTA verified
+[2027-01-01T16:01:30.054Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2027-01-01T16:01:30.066Z] [INFO] [CTA] Free: button "Join Group", price "Free"
+[2027-01-01T16:01:30.074Z] [ASSERT] Verifying side panel explains the price: "Monthly group fee set by the support group leader. Cancel anytime"
+[2027-01-01T16:01:40.076Z] [STEP] Clicking join on "PW_Group_20270101_160029_w13r07819ns" — detecting destination (checkout or group)
+[2027-01-01T16:01:40.515Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2027-01-01T16:01:40.668Z] [SUCCESS] Join destination for "PW_Group_20270101_160029_w13r07819ns": checkout
+[2027-01-01T16:01:40.681Z] [STEP] Verifying Stripe iframe is visible
+[2027-01-01T16:01:44.357Z] [SUCCESS] Stripe iframe verified
+[2027-01-01T16:01:44.357Z] [STEP] Filling Stripe payment details
+[2027-01-01T16:01:46.518Z] [STEP] Selecting country: US
+[2027-01-01T16:01:46.822Z] [SUCCESS] Country settled on US
+[2027-01-01T16:01:51.936Z] [SUCCESS] Stripe payment details filled
+[2027-01-01T16:01:51.936Z] [STEP] Submitting a card the bank should refuse — expecting "Your card has been declined."
+[2027-01-01T16:01:55.488Z] [SUCCESS] Refused as expected: "Your card has been declined." — no charge, still on the payment page
+[2027-01-01T16:01:56.156Z] [STEP] Verifying Stripe iframe is visible
+[2027-01-01T16:02:00.582Z] [SUCCESS] Stripe iframe verified
+[2027-01-01T16:02:00.582Z] [STEP] Filling Stripe payment details
+[2027-01-01T16:02:06.727Z] [STEP] Selecting country: US
+[2027-01-01T16:02:07.269Z] [SUCCESS] Country settled on US
+[2027-01-01T16:02:11.722Z] [SUCCESS] Stripe payment details filled
+[2027-01-01T16:02:11.722Z] [STEP] Submitting a card the bank should refuse — expecting "Your card has insufficient funds."
+[2027-01-01T16:02:14.688Z] [SUCCESS] Refused as expected: "Your card has insufficient funds." — no charge, still on the payment page
+[2027-01-01T16:02:15.208Z] [STEP] Verifying Stripe iframe is visible
+[2027-01-01T16:02:19.455Z] [SUCCESS] Stripe iframe verified
+[2027-01-01T16:02:19.455Z] [STEP] Filling Stripe payment details
+[2027-01-01T16:02:24.099Z] [STEP] Selecting country: US
+[2027-01-01T16:02:25.352Z] [SUCCESS] Country settled on US
+[2027-01-01T16:02:31.062Z] [SUCCESS] Stripe payment details filled
+[2027-01-01T16:02:31.062Z] [STEP] Submitting a card the bank should refuse — expecting "We are unable to authenticate your payment method."
+[2027-01-01T16:02:31.631Z] [STEP] Answering Stripe's 3D Secure page: fail
+[2027-01-01T16:02:39.455Z] [SUCCESS] 3D Secure answered: fail
+[2027-01-01T16:02:42.468Z] [SUCCESS] Refused as expected: "We are unable to authenticate your payment method." — no charge, still on the payment page
+[2027-01-01T16:02:43.458Z] [ASSERT] Verifying the room link of "PW_Group_20270101_160029_w13r07819ns" (tab=conversations) does not let this user in
+[2027-01-01T16:02:49.082Z] [SUCCESS] Refused: the room link of "PW_Group_20270101_160029_w13r07819ns" sent this user to /groups/pw_group_20270101_160029_w13r07819ns
+[2027-01-01T16:02:49.124Z] [STEP] Verifying checkout summary for: PW_Group_20270101_160029_w13r07819ns

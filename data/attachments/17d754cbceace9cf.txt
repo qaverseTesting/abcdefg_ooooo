@@ -1,0 +1,11 @@
+[2027-01-01T16:04:33.844Z] [STEP] Verifying session details page: PW_Session_20270101_155834_w0r08912im
+[2027-01-01T16:04:37.731Z] [ASSERT] Verifying the session page shows the member as not registered
+[2027-01-01T16:04:37.929Z] [STEP] Registering on the session page
+[2027-01-01T16:04:38.070Z] [ASSERT] Verifying toast message matching: successfully registered to the session
+[2027-01-01T16:04:38.996Z] [ASSERT] Verifying the session page shows the member as registered
+[2027-01-01T16:04:39.583Z] [ASSERT] Verifying the session page reads "1 registered"
+[2027-01-01T16:04:39.612Z] [STEP] Clicking Unregister on the session page
+[2027-01-01T16:04:41.526Z] [ASSERT] Verifying unregister confirmation for: PW_Session_20270101_155834_w0r08912im
+[2027-01-01T16:04:41.579Z] [STEP] Confirming unregister ("Yes, cancel")
+[2027-01-01T16:04:42.676Z] [ASSERT] Verifying the session page shows the member as not registered
+[2027-01-01T16:04:42.924Z] [ASSERT] Verifying the session page reads "0 registered"

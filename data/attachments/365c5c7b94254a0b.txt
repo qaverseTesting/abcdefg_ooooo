@@ -1,0 +1,15 @@
+[2027-01-01T16:08:05.097Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:08:10.128Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:08:10.129Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:08:10.518Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:08:10.518Z] [STEP] "Subscription options" → "Keep My Plan"
+[2027-01-01T16:08:12.023Z] [SUCCESS] KP-01 PASSED: plan kept
+[2027-01-01T16:08:12.025Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:08:14.905Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:08:14.905Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:08:15.053Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:08:15.085Z] [INFO] Next billing date: February 1, 2027
+[2027-01-01T16:08:15.086Z] [ASSERT] "Subscription options" lists ["Cancel Subscription"]
+[2027-01-01T16:08:15.695Z] [ASSERT] "Group options" for "PW_Group_20270101_155241_w5r0910jaf" lists ["Cancel & Delete Group","Downgrade to Listing"]
+[2027-01-01T16:08:15.695Z] [STEP] Opening "Group options" menu for group "PW_Group_20270101_155241_w5r0910jaf"
+[2027-01-01T16:08:16.202Z] [SUCCESS] KP-02 PASSED: no change scheduled any more

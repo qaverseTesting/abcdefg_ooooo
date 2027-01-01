@@ -1,0 +1,51 @@
+[2027-01-01T16:07:03.731Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:07:08.505Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:07:08.505Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:07:08.958Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:07:08.958Z] [STEP] Verifying subscription with price $19 is visible
+[2027-01-01T16:07:09.010Z] [SUCCESS] Subscription details verified
+[2027-01-01T16:07:09.010Z] [SUCCESS] U-01 PASSED: $19 Active Plan confirmed — ready to upgrade
+[2027-01-01T16:07:09.011Z] [STEP] Clicking Change Plan → navigating to Hosting Plan page
+[2027-01-01T16:07:09.417Z] [SUCCESS] Redirected to Hosting Plan page
+[2027-01-01T16:07:09.417Z] [STEP] Verifying Hosting Plan page content
+[2027-01-01T16:07:09.890Z] [SUCCESS] Hosting Plan page verification successful
+[2027-01-01T16:07:09.890Z] [SUCCESS] U-02 PASSED: Redirected to Hosting Plan page
+[2027-01-01T16:07:09.891Z] [STEP] Verifying current plan card shows "Current Plan" (disabled state)
+[2027-01-01T16:07:09.914Z] [SUCCESS] "Current Plan" label verified
+[2027-01-01T16:07:09.914Z] [SUCCESS] U-03 PASSED: "Current Plan" label on Active Plan card confirmed
+[2027-01-01T16:07:09.915Z] [STEP] Verifying Multi-Group Plan CTA is visible
+[2027-01-01T16:07:09.935Z] [SUCCESS] Multi-Group Plan CTA verified visible
+[2027-01-01T16:07:09.935Z] [SUCCESS] U-04 PASSED: "Upgrade to Multi-Group" CTA visible and available
+[2027-01-01T16:07:09.935Z] [STEP] Selecting Multi-Group Plan
+[2027-01-01T16:07:10.011Z] [STEP] Verifying Pay Now button is visible after plan selection
+[2027-01-01T16:07:10.861Z] [SUCCESS] Pay Now button verified visible
+[2027-01-01T16:07:10.861Z] [SUCCESS] U-05 PASSED: "Pay Now" button appeared after Multi-Group selection
+[2027-01-01T16:07:10.861Z] [STEP] Verifying the plan selection landed on the checkout
+[2027-01-01T16:07:10.863Z] [SUCCESS] Checkout page reached
+[2027-01-01T16:07:10.863Z] [ASSERT] Upgrade checkout charges the difference to the card on file (then $49 a month)
+[2027-01-01T16:07:10.948Z] [SUCCESS] Upgrade checkout: $29.99 due today on the card ending in 4242
+[2027-01-01T16:07:10.948Z] [SUCCESS] U-06 PASSED: upgrade checkout verified
+[2027-01-01T16:07:10.948Z] [STEP] Paying the upgrade with the card on file
+[2027-01-01T16:07:11.054Z] [STEP] Verifying Plan Change Payment — waiting for the app to finish and return
+[2027-01-01T16:07:18.303Z] [SUCCESS] App returned to Plan & Billing after payment
+[2027-01-01T16:07:18.303Z] [ASSERT] Verifying toast message matching: /successfully upgraded to the .*plan/i
+[2027-01-01T16:07:18.338Z] [INFO] Post-payment landing: https://staging.mentalhappy.com/user/profile/plan-billing
+[2027-01-01T16:07:18.346Z] [SUCCESS] Plan change payment confirmed
+[2027-01-01T16:07:18.346Z] [SUCCESS] U-07 PASSED: Payment complete — redirected back to app
+[2027-01-01T16:07:18.347Z] [ASSERT] Verifying $49 subscription is active after payment
+[2027-01-01T16:07:18.347Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:07:21.029Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:07:21.029Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:07:21.124Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:07:21.138Z] [SUCCESS] $49 subscription confirmed active
+[2027-01-01T16:07:21.138Z] [SUCCESS] U-08 PASSED: $49 Multi-Group Plan confirmed on Plan & Billing
+[2027-01-01T16:07:21.138Z] [STEP] Navigating to Hosting Plan Page
+[2027-01-01T16:07:21.604Z] [SUCCESS] Hosting Plan Page loaded
+[2027-01-01T16:07:21.604Z] [STEP] Verifying Downgrade CTA is visible on Free plan card
+[2027-01-01T16:07:22.828Z] [SUCCESS] Downgrade CTA verified visible
+[2027-01-01T16:07:22.828Z] [STEP] Verifying current plan card shows "Current Plan" (disabled state)
+[2027-01-01T16:07:22.869Z] [SUCCESS] "Current Plan" label verified
+[2027-01-01T16:07:22.869Z] [SUCCESS] U-09 PASSED: "Downgrade" CTA + "Current Plan" confirmed — Multi-Group upgrade verified
+[2027-01-01T16:07:22.870Z] [STEP] Verifying Downgrade CTA is visible on Free plan card
+[2027-01-01T16:07:22.910Z] [SUCCESS] Downgrade CTA verified visible
+[2027-01-01T16:07:22.910Z] [SUCCESS] U-10 PASSED: "Downgrade" CTA visible — Multi-Group Plan fully active

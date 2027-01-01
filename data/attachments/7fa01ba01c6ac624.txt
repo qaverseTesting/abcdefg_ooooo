@@ -1,0 +1,32 @@
+[2027-01-01T16:08:16.222Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:08:18.771Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:08:18.772Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:08:18.852Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:08:18.852Z] [STEP] Verifying subscription with price $19 is visible
+[2027-01-01T16:08:18.862Z] [SUCCESS] Subscription details verified
+[2027-01-01T16:08:18.893Z] [INFO] Next billing date: February 1, 2027
+[2027-01-01T16:08:18.894Z] [SUCCESS] CD-01 PASSED: Active Plan confirmed as starting point
+[2027-01-01T16:08:18.894Z] [STEP] Clicking "Cancel & Delete Group" for group "PW_Group_20270101_155241_w5r0910jaf"
+[2027-01-01T16:08:18.894Z] [STEP] Opening "Group options" menu for group "PW_Group_20270101_155241_w5r0910jaf"
+[2027-01-01T16:08:19.367Z] [ASSERT] Outer Cancel & Delete modal (2-button) is visible
+[2027-01-01T16:08:19.692Z] [ASSERT] Outer modal says: "This is your only active group, so your plan ends on February 1, 2027. You will not be charged again."
+[2027-01-01T16:08:19.722Z] [SUCCESS] CD-02 PASSED: outer modal with [Downgrade to Listing] + [Delete Group] and the plan-end warning
+[2027-01-01T16:08:19.722Z] [STEP] Outer modal: clicking "Delete Group" to open Reason modal
+[2027-01-01T16:08:19.862Z] [ASSERT] Reason-selection modal is visible
+[2027-01-01T16:08:20.099Z] [SUCCESS] CD-03 PASSED: Reason-selection modal opened with "Why Are You Leaving?"
+[2027-01-01T16:08:20.100Z] [ASSERT] "Continue to Delete" is disabled before a reason is selected
+[2027-01-01T16:08:20.120Z] [SUCCESS] CD-04 PASSED: "Continue to Delete" disabled before reason selection
+[2027-01-01T16:08:20.121Z] [STEP] Selecting first reason checkbox to enable Continue to Delete
+[2027-01-01T16:08:20.181Z] [ASSERT] "Continue to Delete" is enabled after a reason is selected
+[2027-01-01T16:08:20.219Z] [SUCCESS] CD-05 PASSED: "Continue to Delete" enabled after reason selection
+[2027-01-01T16:08:20.224Z] [STEP] Clicking "Continue to Delete" — confirming destructive delete
+[2027-01-01T16:08:20.406Z] [ASSERT] "PW_Group_20270101_155241_w5r0910jaf" is deleted ("The group has been deleted." toast, or gone from Plan & Billing)
+[2027-01-01T16:08:22.313Z] [SUCCESS] "The group has been deleted." toast confirmed
+[2027-01-01T16:08:22.313Z] [SUCCESS] CD-06 PASSED: group deleted
+[2027-01-01T16:08:22.314Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:08:24.901Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:08:24.901Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:08:25.060Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:08:25.086Z] [ASSERT] Plan card reads "Your plan ends on February 1, 2027 because no group is active. Make a group active before then to keep it."
+[2027-01-01T16:08:25.109Z] [ASSERT] "Subscription options" lists ["Keep My Plan"]
+[2027-01-01T16:08:25.749Z] [SUCCESS] CD-07 PASSED: group deleted; plan set to end at the period end

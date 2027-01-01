@@ -1,0 +1,44 @@
+[2027-01-01T16:06:39.701Z] [INFO] [LIFECYCLE] Shared context initialised — Active Plan ($19) starting state
+[2027-01-01T16:06:39.752Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:06:41.581Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2027-01-01T16:06:43.134Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:06:43.134Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:06:43.249Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:06:43.249Z] [STEP] Verifying subscription with price $19 is visible
+[2027-01-01T16:06:43.260Z] [SUCCESS] Subscription details verified
+[2027-01-01T16:06:43.343Z] [INFO] Next billing date: February 1, 2027
+[2027-01-01T16:06:43.343Z] [SUCCESS] D-01 PASSED: $19 Active Plan, next billing February 1, 2027
+[2027-01-01T16:06:43.344Z] [STEP] Clicking Change Plan → navigating to Hosting Plan page
+[2027-01-01T16:06:43.821Z] [SUCCESS] Redirected to Hosting Plan page
+[2027-01-01T16:06:43.821Z] [STEP] Verifying Hosting Plan page content
+[2027-01-01T16:06:44.137Z] [SUCCESS] Hosting Plan page verification successful
+[2027-01-01T16:06:44.137Z] [SUCCESS] D-02 PASSED: Redirected to Hosting Plan page
+[2027-01-01T16:06:44.138Z] [STEP] Verifying current plan card shows "Current Plan" (disabled state)
+[2027-01-01T16:06:44.206Z] [SUCCESS] "Current Plan" label verified
+[2027-01-01T16:06:44.206Z] [STEP] Verifying Downgrade CTA is visible on Free plan card
+[2027-01-01T16:06:44.258Z] [SUCCESS] Downgrade CTA verified visible
+[2027-01-01T16:06:44.258Z] [SUCCESS] D-03 PASSED: Active is current; Downgrade offered
+[2027-01-01T16:06:44.259Z] [STEP] Clicking Downgrade on Free plan card
+[2027-01-01T16:06:44.302Z] [SUCCESS] Downgrade clicked — expecting confirmation page
+[2027-01-01T16:06:44.302Z] [STEP] Verifying the "Move to Group Listing" page loaded
+[2027-01-01T16:06:44.716Z] [SUCCESS] "Move to Group Listing" page verified
+[2027-01-01T16:06:44.745Z] [INFO] Plan changes on: February 1, 2027
+[2027-01-01T16:06:44.746Z] [STEP] Verifying the page says what happens on that date
+[2027-01-01T16:06:44.754Z] [SUCCESS] Consequences (sessions canceled, members stop paying) are stated
+[2027-01-01T16:06:44.754Z] [SUCCESS] D-04 PASSED: change scheduled for February 1, 2027; nothing charged today
+[2027-01-01T16:06:44.755Z] [STEP] Clicking Downgrade — expecting the "Downgrade Plan" confirmation
+[2027-01-01T16:06:44.847Z] [STEP] Verifying the "Downgrade Plan" dialog (1 group(s) to Listing on February 1, 2027)
+[2027-01-01T16:06:45.080Z] [SUCCESS] "Downgrade Plan" dialog verified
+[2027-01-01T16:06:45.080Z] [SUCCESS] D-05 PASSED: confirmation dialog verified
+[2027-01-01T16:06:45.081Z] [STEP] Clicking Downgrade — scheduling the plan change
+[2027-01-01T16:06:46.924Z] [SUCCESS] Plan change scheduled — back on Plan & Billing
+[2027-01-01T16:06:49.730Z] [SUCCESS] D-06 PASSED: plan end scheduled
+[2027-01-01T16:06:49.731Z] [STEP] Navigating to Profile → Plan & Billing
+[2027-01-01T16:06:52.871Z] [SUCCESS] Profile Plan & Billing page loaded
+[2027-01-01T16:06:52.871Z] [STEP] Verifying Plan & Billing page content
+[2027-01-01T16:06:52.950Z] [SUCCESS] Plan & Billing page verified
+[2027-01-01T16:06:52.950Z] [STEP] Verifying subscription with price $19 is visible
+[2027-01-01T16:06:52.960Z] [SUCCESS] Subscription details verified
+[2027-01-01T16:06:52.960Z] [ASSERT] Plan card reads "Your plan ends on February 1, 2027. You will not be charged again."
+[2027-01-01T16:06:52.978Z] [ASSERT] "Subscription options" lists ["Keep My Plan"]
+[2027-01-01T16:06:53.511Z] [SUCCESS] D-07 PASSED: plan runs to the period end, then ends

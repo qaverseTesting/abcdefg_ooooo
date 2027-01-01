@@ -1,0 +1,30 @@
+[2027-01-01T16:04:36.130Z] [STEP] Exiting group "PW_Group_20270101_160029_w13r07819ns" as a member
+[2027-01-01T16:04:36.130Z] [STEP] Opening group room "pw_group_20270101_160029_w13r07819ns" on tab=settings
+[2027-01-01T16:04:37.169Z] [SUCCESS] Group room open on tab=settings
+[2027-01-01T16:04:41.513Z] [SUCCESS] Exited "PW_Group_20270101_160029_w13r07819ns"
+[2027-01-01T16:04:41.513Z] [STEP] Navigating to My Groups page
+[2027-01-01T16:04:42.698Z] [STEP] Waiting for My Groups page content
+[2027-01-01T16:04:43.737Z] [STEP] Clicking filter: Joined
+[2027-01-01T16:04:45.424Z] [SUCCESS] Filter "Joined" selected
+[2027-01-01T16:04:45.424Z] [ASSERT] Verifying "PW_Group_20270101_160029_w13r07819ns" is not listed on the active tab
+[2027-01-01T16:04:45.424Z] [STEP] Waiting for group list to settle
+[2027-01-01T16:04:46.120Z] [SUCCESS] Group list settled — 0 card(s) on the active tab
+[2027-01-01T16:04:46.158Z] [SUCCESS] Confirmed absent: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:04:46.159Z] [ASSERT] Verifying the room link of "PW_Group_20270101_160029_w13r07819ns" (tab=conversations) does not let this user in
+[2027-01-01T16:04:48.075Z] [SUCCESS] Refused: the room link of "PW_Group_20270101_160029_w13r07819ns" sent this user to /groups/pw_group_20270101_160029_w13r07819ns
+[2027-01-01T16:04:48.075Z] [SUCCESS] [SL-4 VERIFIED] pw_auto_mh_01160407owz6@mentalhappy.com exited "PW_Group_20270101_160029_w13r07819ns" (priced free trial) and lost access
+[2027-01-01T16:04:50.312Z] [INFO] [MEMBERSHIP] {"groupId":"6b37cdb7737a3360d162b811","isMember":false,"status":null,"isFollowing":false,"joinRequestStatus":null,"trial":{"available":false,"days":0.0104167},"openCheckout":null}
+[2027-01-01T16:04:50.315Z] [STEP] Opening dashboard
+[2027-01-01T16:04:52.685Z] [STEP] Searching for "PW_Group_20270101_160029_w13r07819ns" — up to 5 attempts (fresh groups index slowly)
+[2027-01-01T16:04:52.686Z] [STEP] Searching for group: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:04:55.941Z] [INFO] Search "PW_Group_20270101_160029_w13r07819ns" settled: explore-grid data-state="ready"
+[2027-01-01T16:04:55.950Z] [SUCCESS] Group "PW_Group_20270101_160029_w13r07819ns" found in Explore search (attempt 1/5)
+[2027-01-01T16:04:55.960Z] [INFO] Side panel not open — clicking card to open: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:04:55.960Z] [STEP] Clicking group card: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:04:56.772Z] [SUCCESS] Group card clicked: PW_Group_20270101_160029_w13r07819ns
+[2027-01-01T16:04:57.064Z] [INFO] [CTA PANEL BUTTONS] [{"text":"","aria":"Close"},{"text":"","aria":"Close"},{"text":"","aria":"Share group"},{"text":"","aria":"Show price details"},{"text":"Join Group","aria":"Join Group"}]
+[2027-01-01T16:04:57.114Z] [INFO] [CTA] Monthly $5, trial used: button "Join Group", price "$5/month"
+[2027-01-01T16:04:57.129Z] [STEP] Clicking join and waiting for payment redirect
+[2027-01-01T16:04:57.938Z] [INFO] [STRIPE] Stripe's script files are served from the shared cache (storage/stripe-cache)
+[2027-01-01T16:04:57.967Z] [SUCCESS] Redirected to payment page
+[2027-01-01T16:04:58.943Z] [STEP] Verifying checkout summary for: PW_Group_20270101_160029_w13r07819ns
